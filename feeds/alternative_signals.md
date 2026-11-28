@@ -1,22 +1,22 @@
 # alternative_signals research feed
 
-Generated: 2026-11-28T16:12:23.746817Z · Status: **degraded**
+Generated: 2026-11-28T22:29:53.984146Z · Status: **degraded**
 
-Source commit: `5dba461ec16231a633213e3b6e98d1c231b081a7`
+Source commit: `99c55efa796d5ad8b08e467b90075f4068fe6337`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
 | Section | Record | Observation | Quality | Values |
 |---|---|---|---|---|
-| OpenRouter usage economics | completion_tokens_per_request/all_models (1d window) | 2026-11-26 | current | value: 617.9727615171403 tokens_per_request |
-| OpenRouter usage economics | completion_tokens_per_request/all_models (7d window) | 2026-11-26 | current | value: 620.4773679038703 tokens_per_request |
-| OpenRouter usage economics | prompt_tokens_per_request/all_models (1d window) | 2026-11-26 | current | value: 33814.965751782845 tokens_per_request |
-| OpenRouter usage economics | prompt_tokens_per_request/all_models (7d window) | 2026-11-26 | current | value: 34533.35126966322 tokens_per_request |
-| OpenRouter usage economics | realized_market_average/all_models (7d window) | 2026-11-26 | degraded (partial_pricing_coverage) | value: 0.3708766182109791 USD_per_million_tokens |
-| OpenRouter usage economics | realized_sota_price/sota (7d window) | 2026-11-26 | current | value: 3.1927151020888975 USD_per_million_tokens |
-| OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-11-26 | current | value: 1.638 USD_per_million_tokens |
-| OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-11-26 | current | value: 34432.93851329998 tokens_per_request |
-| OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-11-26 | current | value: 35153.82863756709 tokens_per_request |
+| OpenRouter usage economics | completion_tokens_per_request/all_models (1d window) | 2026-11-27 | current | value: 652.1838213940672 tokens_per_request |
+| OpenRouter usage economics | completion_tokens_per_request/all_models (7d window) | 2026-11-27 | current | value: 622.1581050699718 tokens_per_request |
+| OpenRouter usage economics | prompt_tokens_per_request/all_models (1d window) | 2026-11-27 | current | value: 36116.698454303674 tokens_per_request |
+| OpenRouter usage economics | prompt_tokens_per_request/all_models (7d window) | 2026-11-27 | current | value: 33979.78159253142 tokens_per_request |
+| OpenRouter usage economics | realized_market_average/all_models (7d window) | 2026-11-27 | degraded (partial_pricing_coverage) | value: 0.39105697592459715 USD_per_million_tokens |
+| OpenRouter usage economics | realized_sota_price/sota (7d window) | 2026-11-27 | current | value: 3.1987761470475555 USD_per_million_tokens |
+| OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-11-27 | current | value: 1.638 USD_per_million_tokens |
+| OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-11-27 | current | value: 36768.88227569774 tokens_per_request |
+| OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-11-27 | current | value: 34601.93969760139 tokens_per_request |
 | PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-11-27 | current | downloads: 6131535 downloads |
 | PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-11-27 | current | downloads: 5049368 downloads |
 | PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-11-27 | current | downloads: 212745 downloads |
@@ -50,12 +50,6 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- new_observation: developer_adoption/anthropic/anthropic
-- new_observation: developer_adoption/google/google-genai
-- new_observation: developer_adoption/google/google-generativeai
-- new_observation: developer_adoption/mistral/mistralai
-- new_observation: developer_adoption/openai/openai
-- new_observation: developer_adoption/qwen/dashscope
 - new_observation: openrouter_economics/completion_tokens_per_request/all_models/1
 - new_observation: openrouter_economics/completion_tokens_per_request/all_models/7
 - new_observation: openrouter_economics/prompt_tokens_per_request/all_models/1

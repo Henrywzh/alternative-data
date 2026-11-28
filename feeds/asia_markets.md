@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-11-28T16:12:23.746817Z · Status: **degraded**
+Generated: 2026-11-28T22:29:53.984146Z · Status: **degraded**
 
-Source commit: `5dba461ec16231a633213e3b6e98d1c231b081a7`
+Source commit: `99c55efa796d5ad8b08e467b90075f4068fe6337`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,9 +39,6 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- new_observation: hk-transport/fleet_card
-- new_observation: hk-transport/journeys_card
-- new_observation: hk-transport/private_car_first_reg_card
 
 ## Excluded coverage
 
