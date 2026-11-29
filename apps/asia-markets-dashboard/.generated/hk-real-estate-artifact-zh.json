@@ -5,7 +5,7 @@
     "surface": "dashboard",
     "title": "香港房地产市场监测",
     "description": "基于来源的住宅价格、租金和市场信心指标快照。",
-    "generatedAt": "2026-11-28T15:39:40.327534Z",
+    "generatedAt": "2026-11-29T15:38:40.027159Z",
     "cards": [
       {
         "id": "ccl_card",
@@ -1868,7 +1868,7 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `00517d82599bd488` · 生成于 2026-11-28T15:39:40.327534Z。这是已发布快照，不是实时连接；RVD 标记为 provisional 的观测可能会修订。"
+        "body": "**数据快照：** `2a3e3ba5b7617d14` · 生成于 2026-11-29T15:38:40.027159Z。这是已发布快照，不是实时连接；RVD 标记为 provisional 的观测可能会修订。"
       },
       {
         "id": "market_regime_intro",
@@ -2132,7 +2132,7 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-11-28T15:39:40.327534Z",
+    "generatedAt": "2026-11-29T15:38:40.027159Z",
     "status": "ready",
     "datasets": {
       "kpi_ccl": [
@@ -47591,7 +47591,7 @@
           "event_type": "sales_response",
           "asset_class": "residential",
           "geography": "hong_kong",
-          "project": "Sierra Sea",
+          "project": "SIERRA SEA",
           "title": "Phase 2A and Phase 2B of Sai Sha Residences “SIERRA SEA” attract overwhelming market responses",
           "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_12-15.pdf",
           "date_semantics": "quarter_end_label_proxy"
@@ -47690,7 +47690,7 @@
           "event_type": "completion_or_opening",
           "asset_class": "residential",
           "geography": "hong_kong",
-          "project": "Sierra Sea",
+          "project": "SIERRA SEA",
           "title": "Completion and handover of SIERRA SEA",
           "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2025q4/tc/PDF/SHKPQTY_2025q4_ENTC_9-13.pdf",
           "date_semantics": "quarter_end_label_proxy"
@@ -47767,7 +47767,7 @@
           "event_type": "project_update",
           "asset_class": "residential",
           "geography": "hong_kong",
-          "project": "Sierra Sea",
+          "project": "SIERRA SEA",
           "title": "SIERRA SEA – the first batch of SHKP’s largest private residential development to date",
           "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2025q2/tc/PDF/SHKPQTY_2025q2_ENTC_2-9.pdf",
           "date_semantics": "quarter_end_label_proxy"
@@ -47778,7 +47778,7 @@
           "event_type": "project_update",
           "asset_class": "residential",
           "geography": "hong_kong",
-          "project": "Sierra Sea",
+          "project": "SIERRA SEA",
           "title": "Phase 1A(2) of Sai Sha private residential development officially named SIERRA SEA",
           "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2025q1/tc/PDF/SHKPQTY_2025q1_ENTC_10-13.pdf",
           "date_semantics": "quarter_end_label_proxy"
@@ -48499,6 +48499,383 @@
           "fact_text": "10 11 Garden Regency offers a total of 566 units and an approximately 33-metre Diverse layouts cater to various landscaped swimming pool 13 (rendering) 17 residents’ needs 芊御共提供566個住宅單位及約33米長的園林泳池13（模擬效果圖）17 Garden Regency’s three residential towers contain estled in Kam Tin, Yuen Long, the Group’s N 566 units in six different unit types10.",
           "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q3/tc/PDF/SHKPQTY_2026q3_ENTC_10.pdf",
           "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 1,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "過萬基層市民受惠 In addition, the Group has contributed land at a nominal rent of HK$1 for the development of 集團秉持「以心建家」的理念，積極配合政府政策，著力解決 United Court in Yuen Long, one of the largest 基層住屋需求。新地無償借出近960,000平方呎已平整土地 transitional housing projects in Hong Kong.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_19.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "—",
+          "asset_class": "office",
+          "fact_type": "area_sqft",
+          "value": 2600000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "Their strategic move to IGC reflects 合共提供約260萬平方呎甲級寫字樓空間。西班牙桑坦德 a shared belief in the district’s long-term growth and 銀行租用其中一座的全層，樓面面積約37,000平方呎。 global relevance.” Located above the High Speed Rail West Kowloon Terminus, IGC comprises four Grade-A office blocks of approximately 2.6 million square feet.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_8.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "Lime Spark",
+          "asset_class": "residential",
+          "fact_type": "area_sqft",
+          "value": 20000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "an impressive private clubhouse spanning more than 20,000 square feet2 of indoor and outdoor space Diverse layouts to meet market demand across the ground and second floors.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_2-7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "Lime Spark",
+          "asset_class": "residential",
+          "fact_type": "area_sqft",
+          "value": 3939,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "The name, area (including an indoor residents' clubhouse of approximately 3,939 square feet 何何其其他他業業權權契契據據中中顯顯示示。。住住客客會會所所及及//或或康康樂樂設設施施之之名名稱稱、、面面積積（（包包括括面面 a ap nd p r a o n x im ou a t t d e o ly o 2 r 0 re ,1 s 9 id 5 e s n q t u s' a c re lu f b e h e o t) u a s n e d , c o o t m he m r o in n f o g r a m rd a e ti n o , n o r r e p g l a a r y d g in ro g u t n h d e ( r c e o s v id e e re n d ts ' a c n lu d b u h n o c u o s v e e a re n d d ) / o o r f 積積 會會所所 約約 、、 33,, 公公 9933 用用 99平平 花花 方方 園園 呎呎 或或 的的 遊遊 室室 樂樂 內內 地地 住住 方方 客客 （（ 會會 有有上上 所所，， 蓋蓋 以以 及及 及及 沒沒 面面 有有 積積 上上 近近 蓋蓋 22 遮遮 00,,11 蓋蓋 9955 ）） 平平 ））及及 方方 其其 呎呎 他他 的的 資資 室室 料料 外外 僅僅 住住客客 供供 recreational facilities are for refere",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_2-7.pdf",
+          "page": 5
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "—",
+          "asset_class": "office",
+          "fact_type": "area_sqft",
+          "value": 37000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "Banco Santander occupies an entire floor in one of the towers, spanning a GFA of approximately 37,000 square feet.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_8.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "property_rate_pct",
+          "value": 103.5,
+          "unit": "percent",
+          "confidence": "medium",
+          "fact_text": "The 夏寶龍，早前到訪由新地無償借出地塊的元朗攸壆路簡 project provides 2,156 units and has achieved a 約公屋，了解項目如何改善基層居住環境。 turnover rate of 103.5%.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_19.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "unit_count",
+          "value": 1800,
+          "unit": "units",
+          "confidence": "high",
+          "fact_text": "The 用作興建元朗攸壆路簡約公屋，是首個且唯一響應此計劃的 project provides 1,800 units and has seen a 私營發展商。項目提供2,156個單位，流轉率達103.5%。 usage rate of 150%.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_19.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "unit_count",
+          "value": 2156,
+          "unit": "units",
+          "confidence": "high",
+          "fact_text": "The 夏寶龍，早前到訪由新地無償借出地塊的元朗攸壆路簡 project provides 2,156 units and has achieved a 約公屋，了解項目如何改善基層居住環境。 turnover rate of 103.5%.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_19.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-06-30",
+          "quarter": "2026Q2",
+          "project": "Lime Spark",
+          "asset_class": "residential",
+          "fact_type": "unit_count",
+          "value": 462,
+          "unit": "units",
+          "confidence": "high",
+          "fact_text": "Located within Primary School Net 62 and the Tsuen Wan secondary school district7, Lime Spark offers 462 units (rendering8) the Development benefits from its proximity to many 形瑨提供462伙單位（模擬效果圖8） prestigious schools.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q2/tc/PDF/SHKPQTY_2026q2_ENTC_2-7.pdf",
+          "page": 2
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 4885000000,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "ventures and associates, remained flat year on year at HK$12,285 million, while net For the period under review, the Group’s profit rental income decreased by 1% year on year from property sales reached HK$4,885 million, to HK$8,950 million.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 18900000000,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "Contracted sales during the substantial and stable recurring income, and will period totalled about HK$18,900 million in be further expanded as new projects come on attributable terms, including about HK$17,400 stream in the coming few years.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 2506000000,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "The Group’s property compared to HK$2,506 million during the same investment portfolio continued to generate a period last year.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 12285000000,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "ventures and associates, remained flat year on year at HK$12,285 million, while net For the period under review, the Group’s profit rental income decreased by 1% year on year from property sales reached HK$4,885 million, to HK$8,950 million.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 17400,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "Contracted sales during the substantial and stable recurring income, and will period totalled about HK$18,900 million in be further expanded as new projects come on attributable terms, including about HK$17,400 stream in the coming few years.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 8950000000,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "ventures and associates, remained flat year on year at HK$12,285 million, while net For the period under review, the Group’s profit rental income decreased by 1% year on year from property sales reached HK$4,885 million, to HK$8,950 million.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "amount_hkd",
+          "value": 12213000000,
+          "unit": "HKD",
+          "confidence": "medium",
+          "fact_text": "In January T to the Company’s shareholders for the six 2026, the Group launched SIERRA SEA months ended 31 December 2025, excluding Phase 2A and 2B in Sai Sha, achieving an the effect of fair-value changes on investment overwhelming market response with a record- properties, amounted to HK$12,213 million, an high subscription and contracted sales of more increase of approximately 17% year on year.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Cullinan Harbour",
+          "asset_class": "residential",
+          "fact_type": "area_sqft",
+          "value": 2200,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "With its unique 1,100 to 2,200 square feet2.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_8-11.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Cullinan Harbour",
+          "asset_class": "residential",
+          "fact_type": "area_sqft",
+          "value": 80000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "80,000 square feet5 including the communal gardens and recreation area.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_8-11.pdf",
+          "page": 2
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Artist Square Towers",
+          "asset_class": "office",
+          "fact_type": "area_sqft",
+          "value": 27000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "The project comprises three harbourfront 成，設有三幢臨海優質寫字樓，包括東座、 blocks – East Tower, West Tower and South Tower – off ering 西座及南座，總樓面約672,000平方呎，另 6 approximately 672,000 square feet of premium offi ce space 有約27,000平方呎零售空間。項目提供低 7 and 27,000 square feet of retail space.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Artist Square Towers",
+          "asset_class": "office",
+          "fact_type": "area_sqft",
+          "value": 250000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "Morgan has committed to leasing top six connected fl oors 最高的六層相連層，總樓面面積約25萬平 in AST’s East and West Towers, totalling approximately 250,000 square feet, under a 10-year lease.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Artist Square Towers",
+          "asset_class": "office",
+          "fact_type": "area_sqft",
+          "value": 672000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "The project comprises three harbourfront 成，設有三幢臨海優質寫字樓，包括東座、 blocks – East Tower, West Tower and South Tower – off ering 西座及南座，總樓面約672,000平方呎，另 6 approximately 672,000 square feet of premium offi ce space 有約27,000平方呎零售空間。項目提供低 7 and 27,000 square feet of retail space.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "contracted_sales_attributable_hkd_m",
+          "value": 18900,
+          "unit": "HKD_m",
+          "confidence": "high",
+          "fact_text": "Contracted sales during the substantial and stable recurring income, and will period totalled about HK$18,900 million in be further expanded as new projects come on attributable terms",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "—",
+          "asset_class": null,
+          "fact_type": "contracted_sales_attributable_hkd_m",
+          "value": 17400,
+          "unit": "HKD_m",
+          "confidence": "high",
+          "fact_text": "按所佔權益計算，集團期內錄得的合約銷 completion in early 2026. Office Tower B, 售總額約189億港元，包括在香港合約銷售174億港元",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_20-21.pdf",
+          "page": 2
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Artist Square Towers",
+          "asset_class": "office",
+          "fact_type": "lease_term_years",
+          "value": 10,
+          "unit": "years",
+          "confidence": "medium",
+          "fact_text": "Morgan has committed to leasing top six connected fl oors 最高的六層相連層，總樓面面積約25萬平 in AST’s East and West Towers, totalling approximately 250,000 square feet, under a 10-year lease.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Cullinan Harbour",
+          "asset_class": "residential",
+          "fact_type": "property_rate_pct",
+          "value": 90,
+          "unit": "percent",
+          "confidence": "medium",
+          "fact_text": "The development saw units (including Phase 1: 256 units; Phase 2A: 43 enthusiastic take-up by the market, and units in units), with approximately 90% commanding views Phase 1 and Phase 2A are now being handed over of Victoria Harbour1.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_8-11.pdf",
+          "page": 1
+        },
+        {
+          "date": "2026-03-31",
+          "quarter": "2026Q1",
+          "project": "Cullinan Harbour",
+          "asset_class": "residential",
+          "fact_type": "unit_count",
+          "value": 256,
+          "unit": "units",
+          "confidence": "high",
+          "fact_text": "The development saw units (including Phase 1: 256 units; Phase 2A: 43 enthusiastic take-up by the market, and units in units), with approximately 90% commanding views Phase 1 and Phase 2A are now being handed over of Victoria Harbour1.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2026q1/tc/PDF/SHKPQTY_2026q1_ENTC_8-11.pdf",
+          "page": 1
+        },
+        {
+          "date": "2025-12-31",
+          "quarter": "2025Q4",
+          "project": "Cullinan Sky",
+          "asset_class": "residential",
+          "fact_type": "area_sqft",
+          "value": 100000,
+          "unit": "sqft",
+          "confidence": "high",
+          "fact_text": "In addition, the newly opened Central Cullinan Sky elevates daily living with two spectacular Kowloon Line further enhances connectivity to the clubhouses and extensive outdoor landscape areas, West Kowloon district, providing residents with a spanning over 100,000 square feet in total, providing smoother and more convenient daily commute.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2025q4/tc/PDF/SHKPQTY_2025q4_ENTC_2-8.pdf",
+          "page": 3
+        },
+        {
+          "date": "2025-12-31",
+          "quarter": "2025Q4",
+          "project": "Cullinan Sky",
+          "asset_class": "residential",
+          "fact_type": "unit_count",
+          "value": 62,
+          "unit": "units",
+          "confidence": "high",
+          "fact_text": "6 8 The development project features a separate exclusive lobby for the 62 units of Sky Tower 1 (floors 99 會會所所、、會會所所各各區區域域及及設設施施之之名名稱稱僅僅作作推推廣廣之之用用，，將將不不會會在在公公契契、、臨臨時時買買賣賣合合約約、、正正式式買買賣賣合合約約、、 7 32-33, 35-43, and 45-50) on the first floor, providing direct access to all floors of Sky Tower 1; and a 轉轉讓讓契契或或任任何何其其他他業業權權契契據據中中顯顯示示。。會會所所及及//或或康康樂樂設設施施部部份份設設施施及及 // 或或服服務務的的使使用用或或操操作作可可能能 separate exclusive lobby for the 60 units of Summit Tower 2 (floors 32-33, 35-43, and 45-50) on the first 受受制制於於會會所所守守則則及及設設施施的的使使用用守守則則及及政政府府有有關關部部門門發發出出之之同同意意書書或或許許可可證證或或需需額額外外付付款款。。 floor, providing direct access to all floors of Summit Tower 2.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2025q4/tc/PDF/SHKPQTY_2025q4_ENTC_2-8.pdf",
+          "page": 6
+        },
+        {
+          "date": "2025-12-31",
+          "quarter": "2025Q4",
+          "project": "Cullinan Sky",
+          "asset_class": "residential",
+          "fact_type": "unit_count",
+          "value": 60,
+          "unit": "units",
+          "confidence": "high",
+          "fact_text": "6 8 The development project features a separate exclusive lobby for the 62 units of Sky Tower 1 (floors 99 會會所所、、會會所所各各區區域域及及設設施施之之名名稱稱僅僅作作推推廣廣之之用用，，將將不不會會在在公公契契、、臨臨時時買買賣賣合合約約、、正正式式買買賣賣合合約約、、 7 32-33, 35-43, and 45-50) on the first floor, providing direct access to all floors of Sky Tower 1; and a 轉轉讓讓契契或或任任何何其其他他業業權權契契據據中中顯顯示示。。會會所所及及//或或康康樂樂設設施施部部份份設設施施及及 // 或或服服務務的的使使用用或或操操作作可可能能 separate exclusive lobby for the 60 units of Summit Tower 2 (floors 32-33, 35-43, and 45-50) on the first 受受制制於於會會所所守守則則及及設設施施的的使使用用守守則則及及政政府府有有關關部部門門發發出出之之同同意意書書或或許許可可證證或或需需額額外外付付款款。。 floor, providing direct access to all floors of Summit Tower 2.",
+          "source_url": "https://www.shkp.com/Content/Uploads/SHKPQuarterly/2025q4/tc/PDF/SHKPQTY_2025q4_ENTC_2-8.pdf",
+          "page": 6
         }
       ],
       "shkp_hk_commercial_asset_master": [
@@ -55146,11 +55523,6 @@
       ],
       "rebased_five_year": [
         {
-          "date": "2021-11",
-          "series": "MHPI",
-          "value": 100
-        },
-        {
           "date": "2021-12",
           "series": "CCL",
           "value": 100
@@ -55158,7 +55530,7 @@
         {
           "date": "2021-12",
           "series": "MHPI",
-          "value": 99.4807
+          "value": 100
         },
         {
           "date": "2021-12",
@@ -55178,7 +55550,7 @@
         {
           "date": "2022-01",
           "series": "MHPI",
-          "value": 98.2112
+          "value": 98.7239
         },
         {
           "date": "2022-01",
@@ -55198,7 +55570,7 @@
         {
           "date": "2022-02",
           "series": "MHPI",
-          "value": 97.5188
+          "value": 98.0278
         },
         {
           "date": "2022-02",
@@ -55218,7 +55590,7 @@
         {
           "date": "2022-03",
           "series": "MHPI",
-          "value": 96.0762
+          "value": 96.5777
         },
         {
           "date": "2022-03",
@@ -55238,7 +55610,7 @@
         {
           "date": "2022-04",
           "series": "MHPI",
-          "value": 96.4224
+          "value": 96.9258
         },
         {
           "date": "2022-04",
@@ -55258,7 +55630,7 @@
         {
           "date": "2022-05",
           "series": "MHPI",
-          "value": 97.5188
+          "value": 98.0278
         },
         {
           "date": "2022-05",
@@ -55278,7 +55650,7 @@
         {
           "date": "2022-06",
           "series": "MHPI",
-          "value": 96.9417
+          "value": 97.4478
         },
         {
           "date": "2022-06",
@@ -55298,7 +55670,7 @@
         {
           "date": "2022-07",
           "series": "MHPI",
-          "value": 96.1916
+          "value": 96.6937
         },
         {
           "date": "2022-07",
@@ -55318,7 +55690,7 @@
         {
           "date": "2022-08",
           "series": "MHPI",
-          "value": 94.2874
+          "value": 94.7796
         },
         {
           "date": "2022-08",
@@ -55338,7 +55710,7 @@
         {
           "date": "2022-09",
           "series": "MHPI",
-          "value": 91.4599
+          "value": 91.9374
         },
         {
           "date": "2022-09",
@@ -55358,7 +55730,7 @@
         {
           "date": "2022-10",
           "series": "MHPI",
-          "value": 89.9019
+          "value": 90.3712
         },
         {
           "date": "2022-10",
@@ -55378,7 +55750,7 @@
         {
           "date": "2022-11",
           "series": "MHPI",
-          "value": 86.7859
+          "value": 87.239
         },
         {
           "date": "2022-11",
@@ -55398,7 +55770,7 @@
         {
           "date": "2022-12",
           "series": "MHPI",
-          "value": 84.4201
+          "value": 84.8608
         },
         {
           "date": "2022-12",
@@ -55418,7 +55790,7 @@
         {
           "date": "2023-01",
           "series": "MHPI",
-          "value": 84.8817
+          "value": 85.3248
         },
         {
           "date": "2023-01",
@@ -55438,7 +55810,7 @@
         {
           "date": "2023-02",
           "series": "MHPI",
-          "value": 86.6128
+          "value": 87.065
         },
         {
           "date": "2023-02",
@@ -55458,7 +55830,7 @@
         {
           "date": "2023-03",
           "series": "MHPI",
-          "value": 88.6324
+          "value": 89.0951
         },
         {
           "date": "2023-03",
@@ -55478,7 +55850,7 @@
         {
           "date": "2023-04",
           "series": "MHPI",
-          "value": 89.5557
+          "value": 90.0232
         },
         {
           "date": "2023-04",
@@ -55498,7 +55870,7 @@
         {
           "date": "2023-05",
           "series": "MHPI",
-          "value": 89.3826
+          "value": 89.8492
         },
         {
           "date": "2023-05",
@@ -55518,7 +55890,7 @@
         {
           "date": "2023-06",
           "series": "MHPI",
-          "value": 89.0364
+          "value": 89.5012
         },
         {
           "date": "2023-06",
@@ -55538,7 +55910,7 @@
         {
           "date": "2023-07",
           "series": "MHPI",
-          "value": 87.5938
+          "value": 88.051
         },
         {
           "date": "2023-07",
@@ -55558,7 +55930,7 @@
         {
           "date": "2023-08",
           "series": "MHPI",
-          "value": 86.9013
+          "value": 87.355
         },
         {
           "date": "2023-08",
@@ -55578,7 +55950,7 @@
         {
           "date": "2023-09",
           "series": "MHPI",
-          "value": 85.2279
+          "value": 85.6729
         },
         {
           "date": "2023-09",
@@ -55598,7 +55970,7 @@
         {
           "date": "2023-10",
           "series": "MHPI",
-          "value": 82.8621
+          "value": 83.2947
         },
         {
           "date": "2023-10",
@@ -55618,7 +55990,7 @@
         {
           "date": "2023-11",
           "series": "MHPI",
-          "value": 82.1696
+          "value": 82.5986
         },
         {
           "date": "2023-11",
@@ -55638,7 +56010,7 @@
         {
           "date": "2023-12",
           "series": "MHPI",
-          "value": 80.0923
+          "value": 80.5104
         },
         {
           "date": "2023-12",
@@ -55658,7 +56030,7 @@
         {
           "date": "2024-01",
           "series": "MHPI",
-          "value": 78.3035
+          "value": 78.7123
         },
         {
           "date": "2024-01",
@@ -55678,7 +56050,7 @@
         {
           "date": "2024-02",
           "series": "MHPI",
-          "value": 77.6688
+          "value": 78.0742
         },
         {
           "date": "2024-02",
@@ -55698,7 +56070,7 @@
         {
           "date": "2024-03",
           "series": "MHPI",
-          "value": 77.1495
+          "value": 77.5522
         },
         {
           "date": "2024-03",
@@ -55718,7 +56090,7 @@
         {
           "date": "2024-04",
           "series": "MHPI",
-          "value": 78.4189
+          "value": 78.8283
         },
         {
           "date": "2024-04",
@@ -55738,7 +56110,7 @@
         {
           "date": "2024-05",
           "series": "MHPI",
-          "value": 77.8419
+          "value": 78.2483
         },
         {
           "date": "2024-05",
@@ -55758,7 +56130,7 @@
         {
           "date": "2024-06",
           "series": "MHPI",
-          "value": 77.3226
+          "value": 77.7262
         },
         {
           "date": "2024-06",
@@ -55778,7 +56150,7 @@
         {
           "date": "2024-07",
           "series": "MHPI",
-          "value": 76.0531
+          "value": 76.4501
         },
         {
           "date": "2024-07",
@@ -55798,7 +56170,7 @@
         {
           "date": "2024-08",
           "series": "MHPI",
-          "value": 75.2452
+          "value": 75.6381
         },
         {
           "date": "2024-08",
@@ -55818,7 +56190,7 @@
         {
           "date": "2024-09",
           "series": "MHPI",
-          "value": 73.6872
+          "value": 74.0719
         },
         {
           "date": "2024-09",
@@ -55838,7 +56210,7 @@
         {
           "date": "2024-10",
           "series": "MHPI",
-          "value": 73.6295
+          "value": 74.0139
         },
         {
           "date": "2024-10",
@@ -55858,7 +56230,7 @@
         {
           "date": "2024-11",
           "series": "MHPI",
-          "value": 73.8027
+          "value": 74.1879
         },
         {
           "date": "2024-11",
@@ -55878,7 +56250,7 @@
         {
           "date": "2024-12",
           "series": "MHPI",
-          "value": 73.9181
+          "value": 74.3039
         },
         {
           "date": "2024-12",
@@ -55898,7 +56270,7 @@
         {
           "date": "2025-01",
           "series": "MHPI",
-          "value": 74.2643
+          "value": 74.652
         },
         {
           "date": "2025-01",
@@ -55918,7 +56290,7 @@
         {
           "date": "2025-02",
           "series": "MHPI",
-          "value": 73.5718
+          "value": 73.9559
         },
         {
           "date": "2025-02",
@@ -55938,7 +56310,7 @@
         {
           "date": "2025-03",
           "series": "MHPI",
-          "value": 72.9371
+          "value": 73.3179
         },
         {
           "date": "2025-03",
@@ -55958,7 +56330,7 @@
         {
           "date": "2025-04",
           "series": "MHPI",
-          "value": 73.4564
+          "value": 73.8399
         },
         {
           "date": "2025-04",
@@ -55978,7 +56350,7 @@
         {
           "date": "2025-05",
           "series": "MHPI",
-          "value": 73.2833
+          "value": 73.6659
         },
         {
           "date": "2025-05",
@@ -55998,7 +56370,7 @@
         {
           "date": "2025-06",
           "series": "MHPI",
-          "value": 73.4564
+          "value": 73.8399
         },
         {
           "date": "2025-06",
@@ -56018,7 +56390,7 @@
         {
           "date": "2025-07",
           "series": "MHPI",
-          "value": 73.9758
+          "value": 74.3619
         },
         {
           "date": "2025-07",
@@ -56038,7 +56410,7 @@
         {
           "date": "2025-08",
           "series": "MHPI",
-          "value": 74.4951
+          "value": 74.884
         },
         {
           "date": "2025-08",
@@ -56058,7 +56430,7 @@
         {
           "date": "2025-09",
           "series": "MHPI",
-          "value": 75.0721
+          "value": 75.464
         },
         {
           "date": "2025-09",
@@ -56078,7 +56450,7 @@
         {
           "date": "2025-10",
           "series": "MHPI",
-          "value": 76.2262
+          "value": 76.6241
         },
         {
           "date": "2025-10",
@@ -56098,7 +56470,7 @@
         {
           "date": "2025-11",
           "series": "MHPI",
-          "value": 76.1108
+          "value": 76.5081
         },
         {
           "date": "2025-11",
@@ -56118,7 +56490,7 @@
         {
           "date": "2025-12",
           "series": "MHPI",
-          "value": 77.7265
+          "value": 78.1323
         },
         {
           "date": "2025-12",
@@ -56138,7 +56510,7 @@
         {
           "date": "2026-01",
           "series": "MHPI",
-          "value": 78.7651
+          "value": 79.1763
         },
         {
           "date": "2026-01",
@@ -56158,7 +56530,7 @@
         {
           "date": "2026-02",
           "series": "MHPI",
-          "value": 80.0346
+          "value": 80.4524
         },
         {
           "date": "2026-02",
@@ -56178,7 +56550,7 @@
         {
           "date": "2026-03",
           "series": "MHPI",
-          "value": 81.3041
+          "value": 81.7285
         },
         {
           "date": "2026-03",
@@ -56198,7 +56570,7 @@
         {
           "date": "2026-04",
           "series": "MHPI",
-          "value": 83.0929
+          "value": 83.5267
         },
         {
           "date": "2026-04",
@@ -56218,7 +56590,7 @@
         {
           "date": "2026-05",
           "series": "MHPI",
-          "value": 84.1316
+          "value": 84.5708
         },
         {
           "date": "2026-05",
@@ -56238,7 +56610,7 @@
         {
           "date": "2026-06",
           "series": "MHPI",
-          "value": 85.401
+          "value": 85.8469
         },
         {
           "date": "2026-06",
@@ -56258,7 +56630,7 @@
         {
           "date": "2026-07",
           "series": "MHPI",
-          "value": 86.0358
+          "value": 86.4849
         },
         {
           "date": "2026-07",
@@ -56278,7 +56650,7 @@
         {
           "date": "2026-08",
           "series": "MHPI",
-          "value": 85.7473
+          "value": 86.1949
         },
         {
           "date": "2026-08",
@@ -56298,7 +56670,7 @@
         {
           "date": "2026-09",
           "series": "MHPI",
-          "value": 86.0358
+          "value": 86.4849
         },
         {
           "date": "2026-09",
@@ -56318,7 +56690,7 @@
         {
           "date": "2026-10",
           "series": "MHPI",
-          "value": 85.8627
+          "value": 86.3109
         },
         {
           "date": "2026-10",
@@ -56338,15 +56710,10 @@
         {
           "date": "2026-11",
           "series": "MHPI",
-          "value": 84.9971
+          "value": 85.4408
         }
       ],
       "residential_price_rebased": [
-        {
-          "date": "2021-11",
-          "series": "MHPI",
-          "value": 100
-        },
         {
           "date": "2021-12",
           "series": "CCL",
@@ -56360,7 +56727,7 @@
         {
           "date": "2021-12",
           "series": "MHPI",
-          "value": 99.4807
+          "value": 100
         },
         {
           "date": "2022-01",
@@ -56375,7 +56742,7 @@
         {
           "date": "2022-01",
           "series": "MHPI",
-          "value": 98.2112
+          "value": 98.7239
         },
         {
           "date": "2022-02",
@@ -56390,7 +56757,7 @@
         {
           "date": "2022-02",
           "series": "MHPI",
-          "value": 97.5188
+          "value": 98.0278
         },
         {
           "date": "2022-03",
@@ -56405,7 +56772,7 @@
         {
           "date": "2022-03",
           "series": "MHPI",
-          "value": 96.0762
+          "value": 96.5777
         },
         {
           "date": "2022-04",
@@ -56420,7 +56787,7 @@
         {
           "date": "2022-04",
           "series": "MHPI",
-          "value": 96.4224
+          "value": 96.9258
         },
         {
           "date": "2022-05",
@@ -56435,7 +56802,7 @@
         {
           "date": "2022-05",
           "series": "MHPI",
-          "value": 97.5188
+          "value": 98.0278
         },
         {
           "date": "2022-06",
@@ -56450,7 +56817,7 @@
         {
           "date": "2022-06",
           "series": "MHPI",
-          "value": 96.9417
+          "value": 97.4478
         },
         {
           "date": "2022-07",
@@ -56465,7 +56832,7 @@
         {
           "date": "2022-07",
           "series": "MHPI",
-          "value": 96.1916
+          "value": 96.6937
         },
         {
           "date": "2022-08",
@@ -56480,7 +56847,7 @@
         {
           "date": "2022-08",
           "series": "MHPI",
-          "value": 94.2874
+          "value": 94.7796
         },
         {
           "date": "2022-09",
@@ -56495,7 +56862,7 @@
         {
           "date": "2022-09",
           "series": "MHPI",
-          "value": 91.4599
+          "value": 91.9374
         },
         {
           "date": "2022-10",
@@ -56510,7 +56877,7 @@
         {
           "date": "2022-10",
           "series": "MHPI",
-          "value": 89.9019
+          "value": 90.3712
         },
         {
           "date": "2022-11",
@@ -56525,7 +56892,7 @@
         {
           "date": "2022-11",
           "series": "MHPI",
-          "value": 86.7859
+          "value": 87.239
         },
         {
           "date": "2022-12",
@@ -56540,7 +56907,7 @@
         {
           "date": "2022-12",
           "series": "MHPI",
-          "value": 84.4201
+          "value": 84.8608
         },
         {
           "date": "2023-01",
@@ -56555,7 +56922,7 @@
         {
           "date": "2023-01",
           "series": "MHPI",
-          "value": 84.8817
+          "value": 85.3248
         },
         {
           "date": "2023-02",
@@ -56570,7 +56937,7 @@
         {
           "date": "2023-02",
           "series": "MHPI",
-          "value": 86.6128
+          "value": 87.065
         },
         {
           "date": "2023-03",
@@ -56585,7 +56952,7 @@
         {
           "date": "2023-03",
           "series": "MHPI",
-          "value": 88.6324
+          "value": 89.0951
         },
         {
           "date": "2023-04",
@@ -56600,7 +56967,7 @@
         {
           "date": "2023-04",
           "series": "MHPI",
-          "value": 89.5557
+          "value": 90.0232
         },
         {
           "date": "2023-05",
@@ -56615,7 +56982,7 @@
         {
           "date": "2023-05",
           "series": "MHPI",
-          "value": 89.3826
+          "value": 89.8492
         },
         {
           "date": "2023-06",
@@ -56630,7 +56997,7 @@
         {
           "date": "2023-06",
           "series": "MHPI",
-          "value": 89.0364
+          "value": 89.5012
         },
         {
           "date": "2023-07",
@@ -56645,7 +57012,7 @@
         {
           "date": "2023-07",
           "series": "MHPI",
-          "value": 87.5938
+          "value": 88.051
         },
         {
           "date": "2023-08",
@@ -56660,7 +57027,7 @@
         {
           "date": "2023-08",
           "series": "MHPI",
-          "value": 86.9013
+          "value": 87.355
         },
         {
           "date": "2023-09",
@@ -56675,7 +57042,7 @@
         {
           "date": "2023-09",
           "series": "MHPI",
-          "value": 85.2279
+          "value": 85.6729
         },
         {
           "date": "2023-10",
@@ -56690,7 +57057,7 @@
         {
           "date": "2023-10",
           "series": "MHPI",
-          "value": 82.8621
+          "value": 83.2947
         },
         {
           "date": "2023-11",
@@ -56705,7 +57072,7 @@
         {
           "date": "2023-11",
           "series": "MHPI",
-          "value": 82.1696
+          "value": 82.5986
         },
         {
           "date": "2023-12",
@@ -56720,7 +57087,7 @@
         {
           "date": "2023-12",
           "series": "MHPI",
-          "value": 80.0923
+          "value": 80.5104
         },
         {
           "date": "2024-01",
@@ -56735,7 +57102,7 @@
         {
           "date": "2024-01",
           "series": "MHPI",
-          "value": 78.3035
+          "value": 78.7123
         },
         {
           "date": "2024-02",
@@ -56750,7 +57117,7 @@
         {
           "date": "2024-02",
           "series": "MHPI",
-          "value": 77.6688
+          "value": 78.0742
         },
         {
           "date": "2024-03",
@@ -56765,7 +57132,7 @@
         {
           "date": "2024-03",
           "series": "MHPI",
-          "value": 77.1495
+          "value": 77.5522
         },
         {
           "date": "2024-04",
@@ -56780,7 +57147,7 @@
         {
           "date": "2024-04",
           "series": "MHPI",
-          "value": 78.4189
+          "value": 78.8283
         },
         {
           "date": "2024-05",
@@ -56795,7 +57162,7 @@
         {
           "date": "2024-05",
           "series": "MHPI",
-          "value": 77.8419
+          "value": 78.2483
         },
         {
           "date": "2024-06",
@@ -56810,7 +57177,7 @@
         {
           "date": "2024-06",
           "series": "MHPI",
-          "value": 77.3226
+          "value": 77.7262
         },
         {
           "date": "2024-07",
@@ -56825,7 +57192,7 @@
         {
           "date": "2024-07",
           "series": "MHPI",
-          "value": 76.0531
+          "value": 76.4501
         },
         {
           "date": "2024-08",
@@ -56840,7 +57207,7 @@
         {
           "date": "2024-08",
           "series": "MHPI",
-          "value": 75.2452
+          "value": 75.6381
         },
         {
           "date": "2024-09",
@@ -56855,7 +57222,7 @@
         {
           "date": "2024-09",
           "series": "MHPI",
-          "value": 73.6872
+          "value": 74.0719
         },
         {
           "date": "2024-10",
@@ -56870,7 +57237,7 @@
         {
           "date": "2024-10",
           "series": "MHPI",
-          "value": 73.6295
+          "value": 74.0139
         },
         {
           "date": "2024-11",
@@ -56885,7 +57252,7 @@
         {
           "date": "2024-11",
           "series": "MHPI",
-          "value": 73.8027
+          "value": 74.1879
         },
         {
           "date": "2024-12",
@@ -56900,7 +57267,7 @@
         {
           "date": "2024-12",
           "series": "MHPI",
-          "value": 73.9181
+          "value": 74.3039
         },
         {
           "date": "2025-01",
@@ -56915,7 +57282,7 @@
         {
           "date": "2025-01",
           "series": "MHPI",
-          "value": 74.2643
+          "value": 74.652
         },
         {
           "date": "2025-02",
@@ -56930,7 +57297,7 @@
         {
           "date": "2025-02",
           "series": "MHPI",
-          "value": 73.5718
+          "value": 73.9559
         },
         {
           "date": "2025-03",
@@ -56945,7 +57312,7 @@
         {
           "date": "2025-03",
           "series": "MHPI",
-          "value": 72.9371
+          "value": 73.3179
         },
         {
           "date": "2025-04",
@@ -56960,7 +57327,7 @@
         {
           "date": "2025-04",
           "series": "MHPI",
-          "value": 73.4564
+          "value": 73.8399
         },
         {
           "date": "2025-05",
@@ -56975,7 +57342,7 @@
         {
           "date": "2025-05",
           "series": "MHPI",
-          "value": 73.2833
+          "value": 73.6659
         },
         {
           "date": "2025-06",
@@ -56990,7 +57357,7 @@
         {
           "date": "2025-06",
           "series": "MHPI",
-          "value": 73.4564
+          "value": 73.8399
         },
         {
           "date": "2025-07",
@@ -57005,7 +57372,7 @@
         {
           "date": "2025-07",
           "series": "MHPI",
-          "value": 73.9758
+          "value": 74.3619
         },
         {
           "date": "2025-08",
@@ -57020,7 +57387,7 @@
         {
           "date": "2025-08",
           "series": "MHPI",
-          "value": 74.4951
+          "value": 74.884
         },
         {
           "date": "2025-09",
@@ -57035,7 +57402,7 @@
         {
           "date": "2025-09",
           "series": "MHPI",
-          "value": 75.0721
+          "value": 75.464
         },
         {
           "date": "2025-10",
@@ -57050,7 +57417,7 @@
         {
           "date": "2025-10",
           "series": "MHPI",
-          "value": 76.2262
+          "value": 76.6241
         },
         {
           "date": "2025-11",
@@ -57065,7 +57432,7 @@
         {
           "date": "2025-11",
           "series": "MHPI",
-          "value": 76.1108
+          "value": 76.5081
         },
         {
           "date": "2025-12",
@@ -57080,7 +57447,7 @@
         {
           "date": "2025-12",
           "series": "MHPI",
-          "value": 77.7265
+          "value": 78.1323
         },
         {
           "date": "2026-01",
@@ -57095,7 +57462,7 @@
         {
           "date": "2026-01",
           "series": "MHPI",
-          "value": 78.7651
+          "value": 79.1763
         },
         {
           "date": "2026-02",
@@ -57110,7 +57477,7 @@
         {
           "date": "2026-02",
           "series": "MHPI",
-          "value": 80.0346
+          "value": 80.4524
         },
         {
           "date": "2026-03",
@@ -57125,7 +57492,7 @@
         {
           "date": "2026-03",
           "series": "MHPI",
-          "value": 81.3041
+          "value": 81.7285
         },
         {
           "date": "2026-04",
@@ -57140,7 +57507,7 @@
         {
           "date": "2026-04",
           "series": "MHPI",
-          "value": 83.0929
+          "value": 83.5267
         },
         {
           "date": "2026-05",
@@ -57155,7 +57522,7 @@
         {
           "date": "2026-05",
           "series": "MHPI",
-          "value": 84.1316
+          "value": 84.5708
         },
         {
           "date": "2026-06",
@@ -57170,7 +57537,7 @@
         {
           "date": "2026-06",
           "series": "MHPI",
-          "value": 85.401
+          "value": 85.8469
         },
         {
           "date": "2026-07",
@@ -57185,7 +57552,7 @@
         {
           "date": "2026-07",
           "series": "MHPI",
-          "value": 86.0358
+          "value": 86.4849
         },
         {
           "date": "2026-08",
@@ -57200,7 +57567,7 @@
         {
           "date": "2026-08",
           "series": "MHPI",
-          "value": 85.7473
+          "value": 86.1949
         },
         {
           "date": "2026-09",
@@ -57215,7 +57582,7 @@
         {
           "date": "2026-09",
           "series": "MHPI",
-          "value": 86.0358
+          "value": 86.4849
         },
         {
           "date": "2026-10",
@@ -57230,7 +57597,7 @@
         {
           "date": "2026-10",
           "series": "MHPI",
-          "value": 85.8627
+          "value": 86.3109
         },
         {
           "date": "2026-11",
@@ -57245,7 +57612,7 @@
         {
           "date": "2026-11",
           "series": "MHPI",
-          "value": 84.9971
+          "value": 85.4408
         }
       ],
       "residential_rent_rebased": [
@@ -82016,10 +82383,19 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "嘉峯匯",
-          "saleable_area_sqft": 461,
-          "price_hkd": 10150000,
-          "unit_price_hkd_sqft": 22017,
+          "estate_name": "1期",
+          "saleable_area_sqft": 496,
+          "price_hkd": 7180000,
+          "unit_price_hkd_sqft": 14476,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "悅麗苑",
+          "saleable_area_sqft": 421,
+          "price_hkd": 4100000,
+          "unit_price_hkd_sqft": 9739,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82034,190 +82410,10 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "欣明苑",
-          "saleable_area_sqft": 554,
-          "price_hkd": 3900000,
-          "unit_price_hkd_sqft": 7040,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "2A期",
-          "saleable_area_sqft": 433,
-          "price_hkd": 6380000,
-          "unit_price_hkd_sqft": 14734,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "2A期",
-          "saleable_area_sqft": 422,
-          "price_hkd": 7080000,
-          "unit_price_hkd_sqft": 16777,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "景盛苑",
-          "saleable_area_sqft": 606,
-          "price_hkd": 4430000,
-          "unit_price_hkd_sqft": 7310,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "2期",
-          "saleable_area_sqft": 1232,
-          "price_hkd": 12800000,
-          "unit_price_hkd_sqft": 10390,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "樂賢閣",
-          "saleable_area_sqft": 684,
-          "price_hkd": 12220000,
-          "unit_price_hkd_sqft": 17865,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "豐寓",
-          "saleable_area_sqft": 252,
-          "price_hkd": 4480000,
-          "unit_price_hkd_sqft": 17778,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "1期",
-          "saleable_area_sqft": 496,
-          "price_hkd": 7180000,
-          "unit_price_hkd_sqft": 14476,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "2期",
-          "saleable_area_sqft": 441,
-          "price_hkd": 6000000,
-          "unit_price_hkd_sqft": 13605,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "荃灣中心",
-          "saleable_area_sqft": 378,
-          "price_hkd": 3750000,
-          "unit_price_hkd_sqft": 9921,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "1期",
-          "saleable_area_sqft": null,
-          "price_hkd": 5950000,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "2A期",
-          "saleable_area_sqft": 530,
-          "price_hkd": 13880000,
-          "unit_price_hkd_sqft": 26189,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "3期",
-          "saleable_area_sqft": 597,
-          "price_hkd": 6300000,
-          "unit_price_hkd_sqft": 10553,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "1期",
-          "saleable_area_sqft": 610,
-          "price_hkd": 13800000,
-          "unit_price_hkd_sqft": 22623,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "II",
-          "saleable_area_sqft": 648,
-          "price_hkd": 12400000,
-          "unit_price_hkd_sqft": 19136,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "1期",
-          "saleable_area_sqft": 815,
-          "price_hkd": 10830000,
-          "unit_price_hkd_sqft": 13288,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "全．城匯",
-          "saleable_area_sqft": 839,
-          "price_hkd": 15500000,
-          "unit_price_hkd_sqft": 18474,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "映日灣",
-          "saleable_area_sqft": 216,
-          "price_hkd": 4380000,
-          "unit_price_hkd_sqft": 20278,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
           "estate_name": "2期",
           "saleable_area_sqft": 447,
           "price_hkd": 3630000,
           "unit_price_hkd_sqft": 8121,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "雅都花園",
-          "saleable_area_sqft": 426,
-          "price_hkd": 4200000,
-          "unit_price_hkd_sqft": 9859,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "1期",
-          "saleable_area_sqft": 379,
-          "price_hkd": 4800000,
-          "unit_price_hkd_sqft": 12665,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82232,10 +82428,82 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "寶馬花園",
-          "saleable_area_sqft": 470,
-          "price_hkd": 6520000,
-          "unit_price_hkd_sqft": 13872,
+          "estate_name": "2期",
+          "saleable_area_sqft": 1232,
+          "price_hkd": 12800000,
+          "unit_price_hkd_sqft": 10390,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "1期",
+          "saleable_area_sqft": 815,
+          "price_hkd": 10830000,
+          "unit_price_hkd_sqft": 13288,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "2A期",
+          "saleable_area_sqft": 530,
+          "price_hkd": 13880000,
+          "unit_price_hkd_sqft": 26189,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "II",
+          "saleable_area_sqft": 648,
+          "price_hkd": 12400000,
+          "unit_price_hkd_sqft": 19136,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "3期",
+          "saleable_area_sqft": 597,
+          "price_hkd": 6300000,
+          "unit_price_hkd_sqft": 10553,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "寶靈大廈",
+          "saleable_area_sqft": 401,
+          "price_hkd": 4230000,
+          "unit_price_hkd_sqft": 10549,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "景盛苑",
+          "saleable_area_sqft": 606,
+          "price_hkd": 4430000,
+          "unit_price_hkd_sqft": 7310,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "映日灣",
+          "saleable_area_sqft": 216,
+          "price_hkd": 4380000,
+          "unit_price_hkd_sqft": 20278,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "8期 Sea To Sky",
+          "saleable_area_sqft": 786,
+          "price_hkd": 11480000,
+          "unit_price_hkd_sqft": 14606,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82259,235 +82527,10 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "朗庭園",
-          "saleable_area_sqft": 583,
-          "price_hkd": 6500000,
-          "unit_price_hkd_sqft": 11149,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "8期 Sea To Sky",
-          "saleable_area_sqft": 786,
-          "price_hkd": 11480000,
-          "unit_price_hkd_sqft": 14606,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "悅麗苑",
-          "saleable_area_sqft": 421,
-          "price_hkd": 4100000,
-          "unit_price_hkd_sqft": 9739,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "6期",
-          "saleable_area_sqft": 509,
-          "price_hkd": 6380000,
-          "unit_price_hkd_sqft": 12534,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "樂雅苑",
-          "saleable_area_sqft": 431,
-          "price_hkd": 4238000,
-          "unit_price_hkd_sqft": 9833,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "顯徑邨",
-          "saleable_area_sqft": 381,
-          "price_hkd": 2430000,
-          "unit_price_hkd_sqft": 6378,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "青怡花園",
-          "saleable_area_sqft": 547,
-          "price_hkd": 6000000,
-          "unit_price_hkd_sqft": 10969,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "昇悅居",
-          "saleable_area_sqft": 491,
-          "price_hkd": 7600000,
-          "unit_price_hkd_sqft": 15479,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "海悅豪園",
-          "saleable_area_sqft": 441,
-          "price_hkd": 6850000,
-          "unit_price_hkd_sqft": 15533,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "全．城匯",
-          "saleable_area_sqft": 763,
-          "price_hkd": 13250000,
-          "unit_price_hkd_sqft": 17366,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "碧海藍天",
-          "saleable_area_sqft": 501,
-          "price_hkd": 8880000,
-          "unit_price_hkd_sqft": 17725,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "譽．東",
-          "saleable_area_sqft": 490,
-          "price_hkd": 8500000,
-          "unit_price_hkd_sqft": 17347,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "葵賢苑",
-          "saleable_area_sqft": 401,
-          "price_hkd": 4000000,
-          "unit_price_hkd_sqft": 9975,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "大埔廣場",
-          "saleable_area_sqft": 474,
-          "price_hkd": 5300000,
-          "unit_price_hkd_sqft": 11181,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "粉嶺名都",
-          "saleable_area_sqft": 454,
-          "price_hkd": 5030000,
-          "unit_price_hkd_sqft": 11079,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "君豪峰",
-          "saleable_area_sqft": 290,
-          "price_hkd": 5700000,
-          "unit_price_hkd_sqft": 19655,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "海翩滙",
-          "saleable_area_sqft": 518,
-          "price_hkd": 8280000,
-          "unit_price_hkd_sqft": 15985,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "翠麗花園",
-          "saleable_area_sqft": null,
-          "price_hkd": 3650000,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "麗晶花園",
-          "saleable_area_sqft": null,
-          "price_hkd": 4001900,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "杏花邨",
-          "saleable_area_sqft": 499,
-          "price_hkd": 6930000,
-          "unit_price_hkd_sqft": 13888,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "皓畋",
-          "saleable_area_sqft": 539,
-          "price_hkd": 11500000,
-          "unit_price_hkd_sqft": 21336,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
           "estate_name": "3期 悅濤軒",
-          "saleable_area_sqft": 552,
-          "price_hkd": 5850000,
-          "unit_price_hkd_sqft": 10598,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "1期",
-          "saleable_area_sqft": 496,
-          "price_hkd": 5850000,
-          "unit_price_hkd_sqft": 11794,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "C期 The Yoho Hub II",
-          "saleable_area_sqft": 436,
-          "price_hkd": 7980000,
-          "unit_price_hkd_sqft": 18303,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "2期",
-          "saleable_area_sqft": 789,
-          "price_hkd": 15500000,
-          "unit_price_hkd_sqft": 19645,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-27",
-          "estate_name": "山水盈",
-          "saleable_area_sqft": 936,
-          "price_hkd": 9380000,
-          "unit_price_hkd_sqft": 10021,
+          "saleable_area_sqft": 757,
+          "price_hkd": 7550000,
+          "unit_price_hkd_sqft": 9974,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82502,37 +82545,73 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "3期 悅濤軒",
-          "saleable_area_sqft": 757,
-          "price_hkd": 7550000,
-          "unit_price_hkd_sqft": 9974,
+          "estate_name": "1期",
+          "saleable_area_sqft": 379,
+          "price_hkd": 4800000,
+          "unit_price_hkd_sqft": 12665,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "4期",
-          "saleable_area_sqft": 284,
-          "price_hkd": 4080000,
-          "unit_price_hkd_sqft": 14366,
+          "estate_name": "雅都花園",
+          "saleable_area_sqft": 426,
+          "price_hkd": 4200000,
+          "unit_price_hkd_sqft": 9859,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "寶靈大廈",
-          "saleable_area_sqft": 401,
-          "price_hkd": 4230000,
-          "unit_price_hkd_sqft": 10549,
+          "estate_name": "現崇山",
+          "saleable_area_sqft": 764,
+          "price_hkd": 14700000,
+          "unit_price_hkd_sqft": 19241,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "皓畋",
-          "saleable_area_sqft": 586,
-          "price_hkd": 10650000,
-          "unit_price_hkd_sqft": 18174,
+          "estate_name": "全．城匯",
+          "saleable_area_sqft": 839,
+          "price_hkd": 15500000,
+          "unit_price_hkd_sqft": 18474,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "6期",
+          "saleable_area_sqft": 509,
+          "price_hkd": 6380000,
+          "unit_price_hkd_sqft": 12534,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "C期 The Yoho Hub II",
+          "saleable_area_sqft": 436,
+          "price_hkd": 7980000,
+          "unit_price_hkd_sqft": 18303,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "1期",
+          "saleable_area_sqft": null,
+          "price_hkd": 5950000,
+          "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "豐寓",
+          "saleable_area_sqft": 252,
+          "price_hkd": 4480000,
+          "unit_price_hkd_sqft": 17778,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82547,6 +82626,177 @@
         },
         {
           "transaction_date": "2026-11-27",
+          "estate_name": "樂賢閣",
+          "saleable_area_sqft": 684,
+          "price_hkd": 12220000,
+          "unit_price_hkd_sqft": 17865,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "樂雅苑",
+          "saleable_area_sqft": 431,
+          "price_hkd": 4238000,
+          "unit_price_hkd_sqft": 9833,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "嘉峯匯",
+          "saleable_area_sqft": 461,
+          "price_hkd": 10150000,
+          "unit_price_hkd_sqft": 22017,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "寶馬花園",
+          "saleable_area_sqft": 470,
+          "price_hkd": 6520000,
+          "unit_price_hkd_sqft": 13872,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "朗庭園",
+          "saleable_area_sqft": 583,
+          "price_hkd": 6500000,
+          "unit_price_hkd_sqft": 11149,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "顯徑邨",
+          "saleable_area_sqft": 381,
+          "price_hkd": 2430000,
+          "unit_price_hkd_sqft": 6378,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "欣明苑",
+          "saleable_area_sqft": 554,
+          "price_hkd": 3900000,
+          "unit_price_hkd_sqft": 7040,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "全．城匯",
+          "saleable_area_sqft": 763,
+          "price_hkd": 13250000,
+          "unit_price_hkd_sqft": 17366,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "山水盈",
+          "saleable_area_sqft": 936,
+          "price_hkd": 9380000,
+          "unit_price_hkd_sqft": 10021,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "皓畋",
+          "saleable_area_sqft": 539,
+          "price_hkd": 11500000,
+          "unit_price_hkd_sqft": 21336,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "麗晶花園",
+          "saleable_area_sqft": null,
+          "price_hkd": 4001900,
+          "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "2期",
+          "saleable_area_sqft": 441,
+          "price_hkd": 6000000,
+          "unit_price_hkd_sqft": 13605,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "粉嶺名都",
+          "saleable_area_sqft": 454,
+          "price_hkd": 5030000,
+          "unit_price_hkd_sqft": 11079,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "2A期",
+          "saleable_area_sqft": 422,
+          "price_hkd": 7080000,
+          "unit_price_hkd_sqft": 16777,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "3期 悅濤軒",
+          "saleable_area_sqft": 552,
+          "price_hkd": 5850000,
+          "unit_price_hkd_sqft": 10598,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "翠麗花園",
+          "saleable_area_sqft": null,
+          "price_hkd": 3650000,
+          "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "海翩滙",
+          "saleable_area_sqft": 518,
+          "price_hkd": 8280000,
+          "unit_price_hkd_sqft": 15985,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "2A期",
+          "saleable_area_sqft": 422,
+          "price_hkd": 7200000,
+          "unit_price_hkd_sqft": 17062,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "1A期",
+          "saleable_area_sqft": 424,
+          "price_hkd": 5800000,
+          "unit_price_hkd_sqft": 13679,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
           "estate_name": "1期",
           "saleable_area_sqft": 365,
           "price_hkd": 3180000,
@@ -82556,10 +82806,19 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "現崇山",
-          "saleable_area_sqft": 764,
-          "price_hkd": 14700000,
-          "unit_price_hkd_sqft": 19241,
+          "estate_name": "大埔廣場",
+          "saleable_area_sqft": 474,
+          "price_hkd": 5300000,
+          "unit_price_hkd_sqft": 11181,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "4期",
+          "saleable_area_sqft": 284,
+          "price_hkd": 4080000,
+          "unit_price_hkd_sqft": 14366,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82583,37 +82842,145 @@
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "2A期",
-          "saleable_area_sqft": 422,
-          "price_hkd": 7200000,
-          "unit_price_hkd_sqft": 17062,
+          "estate_name": "葵賢苑",
+          "saleable_area_sqft": 401,
+          "price_hkd": 4000000,
+          "unit_price_hkd_sqft": 9975,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-27",
-          "estate_name": "1A期",
-          "saleable_area_sqft": 424,
-          "price_hkd": 5800000,
-          "unit_price_hkd_sqft": 13679,
+          "estate_name": "君豪峰",
+          "saleable_area_sqft": 290,
+          "price_hkd": 5700000,
+          "unit_price_hkd_sqft": 19655,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "荃灣中心",
+          "saleable_area_sqft": 378,
+          "price_hkd": 3750000,
+          "unit_price_hkd_sqft": 9921,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "皓畋",
+          "saleable_area_sqft": 586,
+          "price_hkd": 10650000,
+          "unit_price_hkd_sqft": 18174,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "2A期",
+          "saleable_area_sqft": 433,
+          "price_hkd": 6380000,
+          "unit_price_hkd_sqft": 14734,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "青怡花園",
+          "saleable_area_sqft": 547,
+          "price_hkd": 6000000,
+          "unit_price_hkd_sqft": 10969,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "2期",
+          "saleable_area_sqft": 789,
+          "price_hkd": 15500000,
+          "unit_price_hkd_sqft": 19645,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "1期",
+          "saleable_area_sqft": 610,
+          "price_hkd": 13800000,
+          "unit_price_hkd_sqft": 22623,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "譽．東",
+          "saleable_area_sqft": 490,
+          "price_hkd": 8500000,
+          "unit_price_hkd_sqft": 17347,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "杏花邨",
+          "saleable_area_sqft": 499,
+          "price_hkd": 6930000,
+          "unit_price_hkd_sqft": 13888,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "碧海藍天",
+          "saleable_area_sqft": 501,
+          "price_hkd": 8880000,
+          "unit_price_hkd_sqft": 17725,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "1期",
+          "saleable_area_sqft": 496,
+          "price_hkd": 5850000,
+          "unit_price_hkd_sqft": 11794,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "海悅豪園",
+          "saleable_area_sqft": 441,
+          "price_hkd": 6850000,
+          "unit_price_hkd_sqft": 15533,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-27",
+          "estate_name": "昇悅居",
+          "saleable_area_sqft": 491,
+          "price_hkd": 7600000,
+          "unit_price_hkd_sqft": 15479,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "J段第三街",
-          "saleable_area_sqft": 1245,
-          "price_hkd": 13130000,
-          "unit_price_hkd_sqft": 10546,
+          "estate_name": "慧景軒",
+          "saleable_area_sqft": 680,
+          "price_hkd": 7300000,
+          "unit_price_hkd_sqft": 10735,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "3期",
-          "saleable_area_sqft": 742,
-          "price_hkd": 9180000,
-          "unit_price_hkd_sqft": 12372,
+          "estate_name": "金禧花園",
+          "saleable_area_sqft": 340,
+          "price_hkd": 5228000,
+          "unit_price_hkd_sqft": 15376,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82628,10 +82995,28 @@
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "2期 Yoho West Parkside",
-          "saleable_area_sqft": 303,
-          "price_hkd": 4120000,
-          "unit_price_hkd_sqft": 13597,
+          "estate_name": "1A期",
+          "saleable_area_sqft": 236,
+          "price_hkd": 3450000,
+          "unit_price_hkd_sqft": 14619,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-26",
+          "estate_name": "耀星華庭",
+          "saleable_area_sqft": 332,
+          "price_hkd": 5150000,
+          "unit_price_hkd_sqft": 15512,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-26",
+          "estate_name": "形品．星寓",
+          "saleable_area_sqft": 469,
+          "price_hkd": 8168000,
+          "unit_price_hkd_sqft": 17416,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82655,19 +83040,10 @@
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "南豐新邨",
-          "saleable_area_sqft": 391,
-          "price_hkd": 5500000,
-          "unit_price_hkd_sqft": 14066,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-26",
-          "estate_name": "耀星華庭",
-          "saleable_area_sqft": 332,
-          "price_hkd": 5150000,
-          "unit_price_hkd_sqft": 15512,
+          "estate_name": "花都廣場",
+          "saleable_area_sqft": 413,
+          "price_hkd": 4500000,
+          "unit_price_hkd_sqft": 10896,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82682,10 +83058,37 @@
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "花都廣場",
-          "saleable_area_sqft": 413,
-          "price_hkd": 4500000,
-          "unit_price_hkd_sqft": 10896,
+          "estate_name": "2期 Yoho West Parkside",
+          "saleable_area_sqft": 303,
+          "price_hkd": 4120000,
+          "unit_price_hkd_sqft": 13597,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-26",
+          "estate_name": "南豐新邨",
+          "saleable_area_sqft": 391,
+          "price_hkd": 5500000,
+          "unit_price_hkd_sqft": 14066,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-26",
+          "estate_name": "1期",
+          "saleable_area_sqft": 490,
+          "price_hkd": 5968000,
+          "unit_price_hkd_sqft": 12180,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-26",
+          "estate_name": "利奧坊．凱岸",
+          "saleable_area_sqft": 253,
+          "price_hkd": 5150000,
+          "unit_price_hkd_sqft": 20356,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82709,46 +83112,10 @@
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "慧景軒",
-          "saleable_area_sqft": 680,
-          "price_hkd": 7300000,
-          "unit_price_hkd_sqft": 10735,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-26",
-          "estate_name": "景新臺",
-          "saleable_area_sqft": 476,
-          "price_hkd": 3480000,
-          "unit_price_hkd_sqft": 7311,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-26",
-          "estate_name": "利奧坊．凱岸",
-          "saleable_area_sqft": 253,
-          "price_hkd": 5150000,
-          "unit_price_hkd_sqft": 20356,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-26",
-          "estate_name": "形品．星寓",
-          "saleable_area_sqft": 469,
-          "price_hkd": 8168000,
-          "unit_price_hkd_sqft": 17416,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-26",
-          "estate_name": "裕泰苑",
-          "saleable_area_sqft": 381,
-          "price_hkd": 3140000,
-          "unit_price_hkd_sqft": 8241,
+          "estate_name": "3期",
+          "saleable_area_sqft": 742,
+          "price_hkd": 9180000,
+          "unit_price_hkd_sqft": 12372,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82763,46 +83130,28 @@
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "1A期",
-          "saleable_area_sqft": 236,
-          "price_hkd": 3450000,
-          "unit_price_hkd_sqft": 14619,
+          "estate_name": "J段第三街",
+          "saleable_area_sqft": 1245,
+          "price_hkd": 13130000,
+          "unit_price_hkd_sqft": 10546,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "金禧花園",
-          "saleable_area_sqft": 340,
-          "price_hkd": 5228000,
-          "unit_price_hkd_sqft": 15376,
+          "estate_name": "裕泰苑",
+          "saleable_area_sqft": 381,
+          "price_hkd": 3140000,
+          "unit_price_hkd_sqft": 8241,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-26",
-          "estate_name": "1期",
-          "saleable_area_sqft": 490,
-          "price_hkd": 5968000,
-          "unit_price_hkd_sqft": 12180,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "estate_name": "5期 匯璽III",
-          "saleable_area_sqft": 461,
-          "price_hkd": 10900000,
-          "unit_price_hkd_sqft": 23644,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-23",
-          "estate_name": "金殿台",
-          "saleable_area_sqft": 489,
-          "price_hkd": 8000000,
-          "unit_price_hkd_sqft": 16360,
+          "estate_name": "景新臺",
+          "saleable_area_sqft": 476,
+          "price_hkd": 3480000,
+          "unit_price_hkd_sqft": 7311,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82817,6 +83166,15 @@
         },
         {
           "transaction_date": "2026-11-23",
+          "estate_name": "金殿台",
+          "saleable_area_sqft": 489,
+          "price_hkd": 8000000,
+          "unit_price_hkd_sqft": 16360,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-23",
           "estate_name": "宏福苑",
           "saleable_area_sqft": null,
           "price_hkd": 3864000,
@@ -82826,10 +83184,19 @@
         },
         {
           "transaction_date": "2026-11-20",
-          "estate_name": "杏花邨",
-          "saleable_area_sqft": 659,
-          "price_hkd": 9300000,
-          "unit_price_hkd_sqft": 14112,
+          "estate_name": "朗城滙",
+          "saleable_area_sqft": 490,
+          "price_hkd": 7160000,
+          "unit_price_hkd_sqft": 14612,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "1期",
+          "saleable_area_sqft": null,
+          "price_hkd": 1000000,
+          "unit_price_hkd_sqft": null,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82844,73 +83211,10 @@
         },
         {
           "transaction_date": "2026-11-20",
-          "estate_name": "4期 迎海．駿岸",
-          "saleable_area_sqft": 496,
-          "price_hkd": 7100000,
-          "unit_price_hkd_sqft": 14315,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "1期",
-          "saleable_area_sqft": 668,
-          "price_hkd": 7600000,
-          "unit_price_hkd_sqft": 11377,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "1期",
-          "saleable_area_sqft": 680,
-          "price_hkd": 10280000,
-          "unit_price_hkd_sqft": 15118,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
           "estate_name": "全．城匯",
           "saleable_area_sqft": 469,
           "price_hkd": 8280000,
           "unit_price_hkd_sqft": 17655,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "6期 Lp6",
-          "saleable_area_sqft": 460,
-          "price_hkd": 6300000,
-          "unit_price_hkd_sqft": 13696,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "荃灣中心",
-          "saleable_area_sqft": 374,
-          "price_hkd": 3838000,
-          "unit_price_hkd_sqft": 10262,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "2期",
-          "saleable_area_sqft": 589,
-          "price_hkd": 5650000,
-          "unit_price_hkd_sqft": 9593,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "爾巒",
-          "saleable_area_sqft": 774,
-          "price_hkd": 8357800,
-          "unit_price_hkd_sqft": 10798,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82925,37 +83229,19 @@
         },
         {
           "transaction_date": "2026-11-20",
+          "estate_name": "爾巒",
+          "saleable_area_sqft": 774,
+          "price_hkd": 8357800,
+          "unit_price_hkd_sqft": 10798,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
           "estate_name": "大同新邨",
           "saleable_area_sqft": 326,
           "price_hkd": 3180000,
           "unit_price_hkd_sqft": 9755,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "駱克道252號",
-          "saleable_area_sqft": 299,
-          "price_hkd": 2480000,
-          "unit_price_hkd_sqft": 8294,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "兆安苑",
-          "saleable_area_sqft": 563,
-          "price_hkd": 4100000,
-          "unit_price_hkd_sqft": 7282,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-20",
-          "estate_name": "6期 Lp6",
-          "saleable_area_sqft": 423,
-          "price_hkd": 5958000,
-          "unit_price_hkd_sqft": 14085,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -82970,10 +83256,55 @@
         },
         {
           "transaction_date": "2026-11-20",
+          "estate_name": "4期 迎海．駿岸",
+          "saleable_area_sqft": 496,
+          "price_hkd": 7100000,
+          "unit_price_hkd_sqft": 14315,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "2期",
+          "saleable_area_sqft": 589,
+          "price_hkd": 5650000,
+          "unit_price_hkd_sqft": 9593,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
           "estate_name": "1期",
-          "saleable_area_sqft": null,
-          "price_hkd": 1000000,
-          "unit_price_hkd_sqft": null,
+          "saleable_area_sqft": 680,
+          "price_hkd": 10280000,
+          "unit_price_hkd_sqft": 15118,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "杏花邨",
+          "saleable_area_sqft": 659,
+          "price_hkd": 9300000,
+          "unit_price_hkd_sqft": 14112,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "6期 Lp6",
+          "saleable_area_sqft": 423,
+          "price_hkd": 5958000,
+          "unit_price_hkd_sqft": 14085,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "荃灣中心",
+          "saleable_area_sqft": 374,
+          "price_hkd": 3838000,
+          "unit_price_hkd_sqft": 10262,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83006,10 +83337,37 @@
         },
         {
           "transaction_date": "2026-11-20",
-          "estate_name": "朗城滙",
-          "saleable_area_sqft": 490,
-          "price_hkd": 7160000,
-          "unit_price_hkd_sqft": 14612,
+          "estate_name": "兆安苑",
+          "saleable_area_sqft": 563,
+          "price_hkd": 4100000,
+          "unit_price_hkd_sqft": 7282,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "駱克道252號",
+          "saleable_area_sqft": 299,
+          "price_hkd": 2480000,
+          "unit_price_hkd_sqft": 8294,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-20",
+          "estate_name": "6期 Lp6",
+          "saleable_area_sqft": 460,
+          "price_hkd": 6300000,
+          "unit_price_hkd_sqft": 13696,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "estate_name": "2期 Yoho Midtown",
+          "saleable_area_sqft": 507,
+          "price_hkd": 7900000,
+          "unit_price_hkd_sqft": 15582,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83032,47 +83390,11 @@
           "matched_agency_count": 1
         },
         {
-          "transaction_date": "2026-11-19",
-          "estate_name": "2期 Yoho Midtown",
-          "saleable_area_sqft": 507,
-          "price_hkd": 7900000,
-          "unit_price_hkd_sqft": 15582,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
           "transaction_date": "2026-11-18",
-          "estate_name": "3期",
-          "saleable_area_sqft": 191,
-          "price_hkd": 3304300,
-          "unit_price_hkd_sqft": 17300,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-18",
-          "estate_name": "1期",
-          "saleable_area_sqft": 447,
-          "price_hkd": 6800000,
-          "unit_price_hkd_sqft": 15213,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-18",
-          "estate_name": "美居中心",
-          "saleable_area_sqft": 280,
-          "price_hkd": 3820000,
-          "unit_price_hkd_sqft": 13643,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-18",
-          "estate_name": "景惠花園",
-          "saleable_area_sqft": 478,
-          "price_hkd": 5000000,
-          "unit_price_hkd_sqft": 10460,
+          "estate_name": "聯友新樓",
+          "saleable_area_sqft": 330,
+          "price_hkd": 3600000,
+          "unit_price_hkd_sqft": 10909,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83087,6 +83409,24 @@
         },
         {
           "transaction_date": "2026-11-18",
+          "estate_name": "美居中心",
+          "saleable_area_sqft": 280,
+          "price_hkd": 3820000,
+          "unit_price_hkd_sqft": 13643,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-18",
+          "estate_name": "3期",
+          "saleable_area_sqft": 191,
+          "price_hkd": 3304300,
+          "unit_price_hkd_sqft": 17300,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-18",
           "estate_name": "太子壹號",
           "saleable_area_sqft": 271,
           "price_hkd": 5293000,
@@ -83096,28 +83436,28 @@
         },
         {
           "transaction_date": "2026-11-18",
-          "estate_name": "尚譽",
-          "saleable_area_sqft": 194,
-          "price_hkd": 3700000,
-          "unit_price_hkd_sqft": 19072,
+          "estate_name": "景惠花園",
+          "saleable_area_sqft": 478,
+          "price_hkd": 5000000,
+          "unit_price_hkd_sqft": 10460,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-18",
-          "estate_name": "聯友新樓",
-          "saleable_area_sqft": 330,
-          "price_hkd": 3600000,
-          "unit_price_hkd_sqft": 10909,
+          "estate_name": "1期",
+          "saleable_area_sqft": 447,
+          "price_hkd": 6800000,
+          "unit_price_hkd_sqft": 15213,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-17",
-          "estate_name": "2期",
-          "saleable_area_sqft": 323,
-          "price_hkd": 2843000,
-          "unit_price_hkd_sqft": 8802,
+          "estate_name": "1期",
+          "saleable_area_sqft": 714,
+          "price_hkd": 12495000,
+          "unit_price_hkd_sqft": 17500,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83132,19 +83472,19 @@
         },
         {
           "transaction_date": "2026-11-17",
-          "estate_name": "1期",
-          "saleable_area_sqft": 714,
-          "price_hkd": 12495000,
-          "unit_price_hkd_sqft": 17500,
+          "estate_name": "2期",
+          "saleable_area_sqft": 323,
+          "price_hkd": 2843000,
+          "unit_price_hkd_sqft": 8802,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-16",
-          "estate_name": "景峰花園",
-          "saleable_area_sqft": 423,
-          "price_hkd": 3500000,
-          "unit_price_hkd_sqft": 8274,
+          "estate_name": "南豐廣場",
+          "saleable_area_sqft": 375,
+          "price_hkd": 5630000,
+          "unit_price_hkd_sqft": 15013,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83168,19 +83508,10 @@
         },
         {
           "transaction_date": "2026-11-16",
-          "estate_name": "4期A 晉海",
-          "saleable_area_sqft": 700,
-          "price_hkd": 10600000,
-          "unit_price_hkd_sqft": 15143,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-16",
-          "estate_name": "南豐廣場",
-          "saleable_area_sqft": 375,
-          "price_hkd": 5630000,
-          "unit_price_hkd_sqft": 15013,
+          "estate_name": "景峰花園",
+          "saleable_area_sqft": 423,
+          "price_hkd": 3500000,
+          "unit_price_hkd_sqft": 8274,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83190,15 +83521,6 @@
           "saleable_area_sqft": 690,
           "price_hkd": 7080000,
           "unit_price_hkd_sqft": 10261,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-13",
-          "estate_name": "兆山苑",
-          "saleable_area_sqft": 546,
-          "price_hkd": 3750000,
-          "unit_price_hkd_sqft": 6868,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83222,19 +83544,19 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "瑅海",
-          "saleable_area_sqft": 456,
-          "price_hkd": 9844200,
-          "unit_price_hkd_sqft": 21588,
+          "estate_name": "2期",
+          "saleable_area_sqft": 495,
+          "price_hkd": 3927000,
+          "unit_price_hkd_sqft": 7933,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "宏福苑",
-          "saleable_area_sqft": null,
-          "price_hkd": 3736000,
-          "unit_price_hkd_sqft": null,
+          "estate_name": "兆山苑",
+          "saleable_area_sqft": 546,
+          "price_hkd": 3750000,
+          "unit_price_hkd_sqft": 6868,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83249,15 +83571,6 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "瑅海",
-          "saleable_area_sqft": 384,
-          "price_hkd": 6818900,
-          "unit_price_hkd_sqft": 17758,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-13",
           "estate_name": "金華大廈",
           "saleable_area_sqft": 314,
           "price_hkd": 3180000,
@@ -83267,10 +83580,10 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "車位",
-          "saleable_area_sqft": null,
-          "price_hkd": 2380000,
-          "unit_price_hkd_sqft": null,
+          "estate_name": "瑅海",
+          "saleable_area_sqft": 456,
+          "price_hkd": 9844200,
+          "unit_price_hkd_sqft": 21588,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83294,10 +83607,10 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "2期",
-          "saleable_area_sqft": 389,
-          "price_hkd": 7596600,
-          "unit_price_hkd_sqft": 19529,
+          "estate_name": "瑅海",
+          "saleable_area_sqft": 384,
+          "price_hkd": 6818900,
+          "unit_price_hkd_sqft": 17758,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83312,10 +83625,19 @@
         },
         {
           "transaction_date": "2026-11-13",
+          "estate_name": "宏福苑",
+          "saleable_area_sqft": null,
+          "price_hkd": 3736000,
+          "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-13",
           "estate_name": "2期",
-          "saleable_area_sqft": 495,
-          "price_hkd": 3927000,
-          "unit_price_hkd_sqft": 7933,
+          "saleable_area_sqft": 389,
+          "price_hkd": 7596600,
+          "unit_price_hkd_sqft": 19529,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83330,28 +83652,10 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "錦豐苑",
-          "saleable_area_sqft": 433,
-          "price_hkd": 4970000,
-          "unit_price_hkd_sqft": 11478,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-13",
           "estate_name": "瑅海",
           "saleable_area_sqft": 456,
           "price_hkd": 9174100,
           "unit_price_hkd_sqft": 20119,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-13",
-          "estate_name": "瑅海",
-          "saleable_area_sqft": 385,
-          "price_hkd": 7855000,
-          "unit_price_hkd_sqft": 20403,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83366,10 +83670,10 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "1期",
-          "saleable_area_sqft": null,
-          "price_hkd": 2230000,
-          "unit_price_hkd_sqft": null,
+          "estate_name": "瑅海",
+          "saleable_area_sqft": 385,
+          "price_hkd": 7855000,
+          "unit_price_hkd_sqft": 20403,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83384,46 +83688,10 @@
         },
         {
           "transaction_date": "2026-11-13",
-          "estate_name": "南豐新邨",
-          "saleable_area_sqft": 391,
-          "price_hkd": 4838000,
-          "unit_price_hkd_sqft": 12373,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-13",
-          "estate_name": "怡康大廈",
-          "saleable_area_sqft": 302,
-          "price_hkd": 4000000,
-          "unit_price_hkd_sqft": 13245,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-12",
-          "estate_name": "奕翠園",
-          "saleable_area_sqft": 942,
-          "price_hkd": 9575000,
-          "unit_price_hkd_sqft": 10165,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-12",
-          "estate_name": "3期",
-          "saleable_area_sqft": 532,
-          "price_hkd": 6300000,
-          "unit_price_hkd_sqft": 11842,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-12",
-          "estate_name": "碧瑤灣",
-          "saleable_area_sqft": null,
-          "price_hkd": 618000,
-          "unit_price_hkd_sqft": null,
+          "estate_name": "錦豐苑",
+          "saleable_area_sqft": 433,
+          "price_hkd": 4970000,
+          "unit_price_hkd_sqft": 11478,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83438,10 +83706,10 @@
         },
         {
           "transaction_date": "2026-11-12",
-          "estate_name": "傲玟",
-          "saleable_area_sqft": 1251,
-          "price_hkd": 28711000,
-          "unit_price_hkd_sqft": 22950,
+          "estate_name": "奕翠園",
+          "saleable_area_sqft": 942,
+          "price_hkd": 9575000,
+          "unit_price_hkd_sqft": 10165,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83451,6 +83719,33 @@
           "saleable_area_sqft": 430,
           "price_hkd": 4471000,
           "unit_price_hkd_sqft": 10398,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-12",
+          "estate_name": "傲玟",
+          "saleable_area_sqft": 1251,
+          "price_hkd": 28711000,
+          "unit_price_hkd_sqft": 22950,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-12",
+          "estate_name": "碧瑤灣",
+          "saleable_area_sqft": null,
+          "price_hkd": 618000,
+          "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-12",
+          "estate_name": "3期",
+          "saleable_area_sqft": 532,
+          "price_hkd": 6300000,
+          "unit_price_hkd_sqft": 11842,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83465,19 +83760,19 @@
         },
         {
           "transaction_date": "2026-11-11",
-          "estate_name": "昌耀大廈",
-          "saleable_area_sqft": 461,
-          "price_hkd": 4338000,
-          "unit_price_hkd_sqft": 9410,
+          "estate_name": "2期",
+          "saleable_area_sqft": 434,
+          "price_hkd": 3752000,
+          "unit_price_hkd_sqft": 8645,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-11",
-          "estate_name": "2期",
-          "saleable_area_sqft": 434,
-          "price_hkd": 3752000,
-          "unit_price_hkd_sqft": 8645,
+          "estate_name": "昌耀大廈",
+          "saleable_area_sqft": 461,
+          "price_hkd": 4338000,
+          "unit_price_hkd_sqft": 9410,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83501,10 +83796,10 @@
         },
         {
           "transaction_date": "2026-11-10",
-          "estate_name": "瑅海",
-          "saleable_area_sqft": 384,
-          "price_hkd": 6612000,
-          "unit_price_hkd_sqft": 17219,
+          "estate_name": "康田苑",
+          "saleable_area_sqft": 420,
+          "price_hkd": 4780000,
+          "unit_price_hkd_sqft": 11381,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83519,19 +83814,19 @@
         },
         {
           "transaction_date": "2026-11-10",
-          "estate_name": "康田苑",
-          "saleable_area_sqft": 420,
-          "price_hkd": 4780000,
-          "unit_price_hkd_sqft": 11381,
+          "estate_name": "瑅海",
+          "saleable_area_sqft": 384,
+          "price_hkd": 6612000,
+          "unit_price_hkd_sqft": 17219,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-09",
-          "estate_name": "油塘中心",
-          "saleable_area_sqft": 536,
-          "price_hkd": 5020000,
-          "unit_price_hkd_sqft": 9366,
+          "estate_name": "盛緻苑",
+          "saleable_area_sqft": null,
+          "price_hkd": 2921700,
+          "unit_price_hkd_sqft": null,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83573,46 +83868,10 @@
         },
         {
           "transaction_date": "2026-11-09",
-          "estate_name": "盛緻苑",
-          "saleable_area_sqft": null,
-          "price_hkd": 2921700,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-06",
-          "estate_name": "盛緻苑",
-          "saleable_area_sqft": null,
-          "price_hkd": 1889900,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-06",
-          "estate_name": "富麗花園",
-          "saleable_area_sqft": null,
-          "price_hkd": 3980000,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-06",
-          "estate_name": "美寧中心",
-          "saleable_area_sqft": 267,
-          "price_hkd": 3400000,
-          "unit_price_hkd_sqft": 12734,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-06",
-          "estate_name": "2期",
-          "saleable_area_sqft": 482,
-          "price_hkd": 4491000,
-          "unit_price_hkd_sqft": 9317,
+          "estate_name": "油塘中心",
+          "saleable_area_sqft": 536,
+          "price_hkd": 5020000,
+          "unit_price_hkd_sqft": 9366,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83627,10 +83886,19 @@
         },
         {
           "transaction_date": "2026-11-06",
-          "estate_name": "樂雅苑",
-          "saleable_area_sqft": 467,
-          "price_hkd": 4500000,
-          "unit_price_hkd_sqft": 9636,
+          "estate_name": "2期",
+          "saleable_area_sqft": 482,
+          "price_hkd": 4491000,
+          "unit_price_hkd_sqft": 9317,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-06",
+          "estate_name": "盛緻苑",
+          "saleable_area_sqft": null,
+          "price_hkd": 1889900,
+          "unit_price_hkd_sqft": null,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83644,38 +83912,20 @@
           "matched_agency_count": 1
         },
         {
-          "transaction_date": "2026-11-05",
-          "estate_name": "2期",
-          "saleable_area_sqft": 472,
-          "price_hkd": 4140000,
-          "unit_price_hkd_sqft": 8771,
+          "transaction_date": "2026-11-06",
+          "estate_name": "美寧中心",
+          "saleable_area_sqft": 267,
+          "price_hkd": 3400000,
+          "unit_price_hkd_sqft": 12734,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
-          "transaction_date": "2026-11-05",
-          "estate_name": "昌桂樓",
+          "transaction_date": "2026-11-06",
+          "estate_name": "富麗花園",
           "saleable_area_sqft": null,
-          "price_hkd": 1810000,
+          "price_hkd": 3980000,
           "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-05",
-          "estate_name": "順景大廈",
-          "saleable_area_sqft": 222,
-          "price_hkd": 2800000,
-          "unit_price_hkd_sqft": 12613,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-05",
-          "estate_name": "廣東道1033號",
-          "saleable_area_sqft": 196,
-          "price_hkd": 2000000,
-          "unit_price_hkd_sqft": 10204,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83690,9 +83940,36 @@
         },
         {
           "transaction_date": "2026-11-05",
-          "estate_name": "欣雅苑",
+          "estate_name": "盛緻苑",
           "saleable_area_sqft": null,
-          "price_hkd": 3507200,
+          "price_hkd": 2655900,
+          "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-05",
+          "estate_name": "廣東道1033號",
+          "saleable_area_sqft": 196,
+          "price_hkd": 2000000,
+          "unit_price_hkd_sqft": 10204,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-05",
+          "estate_name": "2期",
+          "saleable_area_sqft": 472,
+          "price_hkd": 4140000,
+          "unit_price_hkd_sqft": 8771,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-05",
+          "estate_name": "盛緻苑",
+          "saleable_area_sqft": null,
+          "price_hkd": 1936800,
           "unit_price_hkd_sqft": null,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
@@ -83708,46 +83985,19 @@
         },
         {
           "transaction_date": "2026-11-05",
-          "estate_name": "盛緻苑",
+          "estate_name": "欣雅苑",
           "saleable_area_sqft": null,
-          "price_hkd": 1936800,
+          "price_hkd": 3507200,
           "unit_price_hkd_sqft": null,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
         {
           "transaction_date": "2026-11-05",
-          "estate_name": "盛緻苑",
-          "saleable_area_sqft": null,
-          "price_hkd": 2706700,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-05",
-          "estate_name": "盛緻苑",
-          "saleable_area_sqft": null,
-          "price_hkd": 2655900,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-04",
-          "estate_name": "華都花園",
-          "saleable_area_sqft": 533,
-          "price_hkd": 4500000,
-          "unit_price_hkd_sqft": 8443,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-04",
-          "estate_name": "南珍閣",
-          "saleable_area_sqft": 517,
-          "price_hkd": 8750000,
-          "unit_price_hkd_sqft": 16925,
+          "estate_name": "順景大廈",
+          "saleable_area_sqft": 222,
+          "price_hkd": 2800000,
+          "unit_price_hkd_sqft": 12613,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83757,6 +84007,15 @@
           "saleable_area_sqft": null,
           "price_hkd": 2039100,
           "unit_price_hkd_sqft": null,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
+          "transaction_date": "2026-11-04",
+          "estate_name": "南珍閣",
+          "saleable_area_sqft": 517,
+          "price_hkd": 8750000,
+          "unit_price_hkd_sqft": 16925,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83780,9 +84039,9 @@
         },
         {
           "transaction_date": "2026-11-03",
-          "estate_name": "麗晶花園",
+          "estate_name": "盛緻苑",
           "saleable_area_sqft": null,
-          "price_hkd": 5400000,
+          "price_hkd": 1873300,
           "unit_price_hkd_sqft": null,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
@@ -83797,24 +84056,6 @@
           "matched_agency_count": 1
         },
         {
-          "transaction_date": "2026-11-03",
-          "estate_name": "盛緻苑",
-          "saleable_area_sqft": null,
-          "price_hkd": 1873300,
-          "unit_price_hkd_sqft": null,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-11-02",
-          "estate_name": "薈淳",
-          "saleable_area_sqft": 324,
-          "price_hkd": 8088000,
-          "unit_price_hkd_sqft": 24963,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
           "transaction_date": "2026-11-02",
           "estate_name": "2期",
           "saleable_area_sqft": 456,
@@ -83824,11 +84065,11 @@
           "matched_agency_count": 1
         },
         {
-          "transaction_date": "2026-10-30",
-          "estate_name": "1期",
-          "saleable_area_sqft": 748,
-          "price_hkd": 18000000,
-          "unit_price_hkd_sqft": 24064,
+          "transaction_date": "2026-11-02",
+          "estate_name": "薈淳",
+          "saleable_area_sqft": 324,
+          "price_hkd": 8088000,
+          "unit_price_hkd_sqft": 24963,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83843,10 +84084,10 @@
         },
         {
           "transaction_date": "2026-10-30",
-          "estate_name": "尚豪庭",
-          "saleable_area_sqft": 519,
-          "price_hkd": 6768000,
-          "unit_price_hkd_sqft": 13040,
+          "estate_name": "1期",
+          "saleable_area_sqft": 748,
+          "price_hkd": 18000000,
+          "unit_price_hkd_sqft": 24064,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83878,29 +84119,20 @@
           "matched_agency_count": 1
         },
         {
+          "transaction_date": "2026-10-30",
+          "estate_name": "尚豪庭",
+          "saleable_area_sqft": 519,
+          "price_hkd": 6768000,
+          "unit_price_hkd_sqft": 13040,
+          "primary_source_agency": "中原地产",
+          "matched_agency_count": 1
+        },
+        {
           "transaction_date": "2026-10-29",
           "estate_name": "2期 The Henley II",
           "saleable_area_sqft": 550,
           "price_hkd": 17600000,
           "unit_price_hkd_sqft": 32000,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-10-28",
-          "estate_name": "駿嶺薈",
-          "saleable_area_sqft": 3754,
-          "price_hkd": 74820000,
-          "unit_price_hkd_sqft": 19931,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-10-28",
-          "estate_name": "3期",
-          "saleable_area_sqft": 760,
-          "price_hkd": 19456000,
-          "unit_price_hkd_sqft": 25600,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -83914,20 +84146,11 @@
           "matched_agency_count": 1
         },
         {
-          "transaction_date": "2026-10-26",
-          "estate_name": "1期 柏蔚森I",
-          "saleable_area_sqft": 512,
-          "price_hkd": 11593000,
-          "unit_price_hkd_sqft": 22643,
-          "primary_source_agency": "中原地产",
-          "matched_agency_count": 1
-        },
-        {
-          "transaction_date": "2026-09-30",
-          "estate_name": "成德大廈",
-          "saleable_area_sqft": null,
-          "price_hkd": 7614600,
-          "unit_price_hkd_sqft": null,
+          "transaction_date": "2026-10-28",
+          "estate_name": "3期",
+          "saleable_area_sqft": 760,
+          "price_hkd": 19456000,
+          "unit_price_hkd_sqft": 25600,
           "primary_source_agency": "中原地产",
           "matched_agency_count": 1
         },
@@ -84011,7 +84234,7 @@
           "status": "健康",
           "latest_observation": "2026-11-22",
           "records": 1717,
-          "freshness": "6 天前",
+          "freshness": "7 天前",
           "notes": "最新观察值已发布，未标注为临时值。"
         },
         {
@@ -84021,7 +84244,7 @@
           "status": "健康",
           "latest_observation": "2026-11-23",
           "records": 559,
-          "freshness": "5 天前",
+          "freshness": "6 天前",
           "notes": "最新观察值已发布，未标注为临时值。"
         },
         {
@@ -84031,7 +84254,7 @@
           "status": "健康",
           "latest_observation": "2026-11-23",
           "records": 461,
-          "freshness": "5 天前",
+          "freshness": "6 天前",
           "notes": "最新观察值已发布，未标注为临时值。"
         },
         {
@@ -84041,7 +84264,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 406,
-          "freshness": "58 天前",
+          "freshness": "59 天前",
           "notes": "最新观察值为临时值。"
         },
         {
@@ -84051,7 +84274,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 406,
-          "freshness": "58 天前",
+          "freshness": "59 天前",
           "notes": "最新观察值为临时值。"
         },
         {
@@ -84061,7 +84284,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 118,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "Official monthly residential mortgage survey; the source may revise the latest month."
         },
         {
@@ -84071,7 +84294,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 393,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "标准化的月度住宅价格指数历史。"
         },
         {
@@ -84081,7 +84304,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 715,
-          "freshness": "58 天前",
+          "freshness": "59 天前",
           "notes": "标准化的月度住宅租金指数历史。"
         },
         {
@@ -84091,7 +84314,7 @@
           "status": "健康",
           "latest_observation": "2026-11-23",
           "records": 1150,
-          "freshness": "5 天前",
+          "freshness": "6 天前",
           "notes": "周度市场情绪历史，不是成交或价格指数。"
         },
         {
@@ -84101,7 +84324,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 1620,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "按等级划分的官方写字楼月度租金指数。"
         },
         {
@@ -84111,7 +84334,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 810,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "Official retail rental/price indices; provisional flags are retained."
         },
         {
@@ -84121,7 +84344,7 @@
           "status": "健康",
           "latest_observation": "2026-09-30",
           "records": 247,
-          "freshness": "59 天前",
+          "freshness": "60 天前",
           "notes": "Issuer headline events; property relevance and project aliases are heuristic."
         },
         {
@@ -84130,8 +84353,8 @@
           "type": "指标",
           "status": "健康",
           "latest_observation": "2026-09-30",
-          "records": 11,
-          "freshness": "59 天前",
+          "records": 40,
+          "freshness": "60 天前",
           "notes": "Bounded PDF text extraction of explicit units/areas/rates/milestones; not revenue or ownership."
         },
         {
@@ -84141,7 +84364,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 13200,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "Economy-wide retail value/volume indices; not SHKP tenant sales."
         },
         {
@@ -84151,7 +84374,7 @@
           "status": "健康",
           "latest_observation": "2026-07-01",
           "records": 180,
-          "freshness": "150 天前",
+          "freshness": "151 天前",
           "notes": "Rolling five-year hotel-category occupancy; not SHKP hotel occupancy."
         },
         {
@@ -84161,7 +84384,7 @@
           "status": "健康",
           "latest_observation": "2026-07-01",
           "records": 180,
-          "freshness": "150 天前",
+          "freshness": "151 天前",
           "notes": "Rolling five-year industry average room rate; not SHKP ADR."
         },
         {
@@ -84171,7 +84394,7 @@
           "status": "Stale",
           "latest_observation": "2024-06-01",
           "records": 140,
-          "freshness": "910 天前",
+          "freshness": "911 天前",
           "notes": "The public file currently ends at 2024-06; retained as a stale catalog/control input until the publisher updates it."
         },
         {
@@ -84181,7 +84404,7 @@
           "status": "健康",
           "latest_observation": "2025-12-31",
           "records": 328,
-          "freshness": "332 天前",
+          "freshness": "333 天前",
           "notes": "Historical year-end grade-level office vacancy; market control only."
         },
         {
@@ -84191,7 +84414,7 @@
           "status": "健康",
           "latest_observation": "2024-12-31",
           "records": 118,
-          "freshness": "697 天前",
+          "freshness": "698 天前",
           "notes": "Latest annual district snapshot; source does not provide a monthly history here."
         },
         {
@@ -84201,7 +84424,7 @@
           "status": "Catalog",
           "latest_observation": "2026-12-31",
           "records": 45,
-          "freshness": "forecast +33d",
+          "freshness": "forecast +32d",
           "notes": "Latest annual district forecast snapshot; future-dated by design and not SHKP pipeline."
         },
         {
@@ -84223,7 +84446,7 @@
           "status": "健康",
           "latest_observation": "2026-11-22",
           "records": 1717,
-          "freshness": "6 天前",
+          "freshness": "7 天前",
           "notes": "最新观察值已发布，未标注为临时值。"
         },
         {
@@ -84233,7 +84456,7 @@
           "status": "健康",
           "latest_observation": "2026-11-23",
           "records": 559,
-          "freshness": "5 天前",
+          "freshness": "6 天前",
           "notes": "最新观察值已发布，未标注为临时值。"
         },
         {
@@ -84243,7 +84466,7 @@
           "status": "健康",
           "latest_observation": "2026-11-23",
           "records": 461,
-          "freshness": "5 天前",
+          "freshness": "6 天前",
           "notes": "最新观察值已发布，未标注为临时值。"
         },
         {
@@ -84253,7 +84476,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 406,
-          "freshness": "58 天前",
+          "freshness": "59 天前",
           "notes": "最新观察值为临时值。"
         },
         {
@@ -84263,7 +84486,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 406,
-          "freshness": "58 天前",
+          "freshness": "59 天前",
           "notes": "最新观察值为临时值。"
         },
         {
@@ -84273,7 +84496,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 118,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "Official monthly residential mortgage survey; the source may revise the latest month."
         },
         {
@@ -84283,7 +84506,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 393,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "标准化的月度住宅价格指数历史。"
         },
         {
@@ -84293,7 +84516,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 715,
-          "freshness": "58 天前",
+          "freshness": "59 天前",
           "notes": "标准化的月度住宅租金指数历史。"
         },
         {
@@ -84303,7 +84526,7 @@
           "status": "健康",
           "latest_observation": "2026-11-23",
           "records": 1150,
-          "freshness": "5 天前",
+          "freshness": "6 天前",
           "notes": "周度市场情绪历史，不是成交或价格指数。"
         },
         {
@@ -84313,7 +84536,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 1620,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "按等级划分的官方写字楼月度租金指数。"
         },
         {
@@ -84323,7 +84546,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 810,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "Official retail rental/price indices; provisional flags are retained."
         },
         {
@@ -84333,7 +84556,7 @@
           "status": "健康",
           "latest_observation": "2026-09-30",
           "records": 247,
-          "freshness": "59 天前",
+          "freshness": "60 天前",
           "notes": "Issuer headline events; property relevance and project aliases are heuristic."
         },
         {
@@ -84342,8 +84565,8 @@
           "type": "指标",
           "status": "健康",
           "latest_observation": "2026-09-30",
-          "records": 11,
-          "freshness": "59 天前",
+          "records": 40,
+          "freshness": "60 天前",
           "notes": "Bounded PDF text extraction of explicit units/areas/rates/milestones; not revenue or ownership."
         },
         {
@@ -84353,7 +84576,7 @@
           "status": "健康",
           "latest_observation": "2026-09-01",
           "records": 13200,
-          "freshness": "88 天前",
+          "freshness": "89 天前",
           "notes": "Economy-wide retail value/volume indices; not SHKP tenant sales."
         },
         {
@@ -84363,7 +84586,7 @@
           "status": "健康",
           "latest_observation": "2026-07-01",
           "records": 180,
-          "freshness": "150 天前",
+          "freshness": "151 天前",
           "notes": "Rolling five-year hotel-category occupancy; not SHKP hotel occupancy."
         },
         {
@@ -84373,7 +84596,7 @@
           "status": "健康",
           "latest_observation": "2026-07-01",
           "records": 180,
-          "freshness": "150 天前",
+          "freshness": "151 天前",
           "notes": "Rolling five-year industry average room rate; not SHKP ADR."
         },
         {
@@ -84383,7 +84606,7 @@
           "status": "Stale",
           "latest_observation": "2024-06-01",
           "records": 140,
-          "freshness": "910 天前",
+          "freshness": "911 天前",
           "notes": "The public file currently ends at 2024-06; retained as a stale catalog/control input until the publisher updates it."
         },
         {
@@ -84393,7 +84616,7 @@
           "status": "健康",
           "latest_observation": "2025-12-31",
           "records": 328,
-          "freshness": "332 天前",
+          "freshness": "333 天前",
           "notes": "Historical year-end grade-level office vacancy; market control only."
         },
         {
@@ -84403,7 +84626,7 @@
           "status": "健康",
           "latest_observation": "2024-12-31",
           "records": 118,
-          "freshness": "697 天前",
+          "freshness": "698 天前",
           "notes": "Latest annual district snapshot; source does not provide a monthly history here."
         },
         {
@@ -84413,7 +84636,7 @@
           "status": "Catalog",
           "latest_observation": "2026-12-31",
           "records": 45,
-          "freshness": "forecast +33d",
+          "freshness": "forecast +32d",
           "notes": "Latest annual district forecast snapshot; future-dated by design and not SHKP pipeline."
         },
         {
@@ -84442,7 +84665,7 @@
           "type": "指标",
           "status": "Partial",
           "latest_observation": "—",
-          "records": 217,
+          "records": 201,
           "freshness": "构建时实时",
           "notes": "已去重的代理行成交数据；详见上方图表/表格。"
         },
@@ -84539,7 +84762,7 @@
         "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 香港金管局住宅按揭统计调查。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84551,7 +84774,7 @@
         "url": "https://www.censtatd.gov.hk/api/get.php?id=615-66001&lang=en&full_series=1",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 政府统计处建筑工程总值统计。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84563,7 +84786,7 @@
         "url": "https://www.censtatd.gov.hk/en/data/stat_report/product/D7000004/att/D7000004.xlsx",
         "language": "XLSX",
         "description": "构建时从公开来源读取并校验 政府统计处表 E704 — 政府卖地统计。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84579,7 +84802,7 @@
           "CCL latest is the most recent published weekly Centaline City Leading Index observation.",
           "Weekly and yearly movements are latest divided by the prior observation or latest observation on/before one year earlier, minus one."
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84591,7 +84814,7 @@
         "url": "https://hk.centanet.com/CCI/api/Index/CCI",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 中原 CCI — 住宅价格指数。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84603,7 +84826,7 @@
         "url": "https://hk.centanet.com/CCI/api/Index/CRI",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 中原 CRI — 住宅租金指数。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84615,7 +84838,7 @@
         "url": "https://hk.centanet.com/CCI/api/Index/CSI",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 中原 CSI — 市场情绪。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84631,7 +84854,7 @@
           "MHPI latest is the most recent published overall weekly Midland Hong Kong Property Price Index observation.",
           "Weekly and yearly movements are latest divided by the prior observation or latest observation on/before one year earlier, minus one."
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84646,7 +84869,7 @@
         "metric_definitions": [
           "The confidence series is a supporting market-sentiment measure published by Midland Realty."
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84662,7 +84885,7 @@
           "RVD price latest is the All Classes monthly private domestic price index.",
           "Monthly and yearly movements are latest divided by the prior month or observation twelve months earlier, minus one."
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84678,7 +84901,7 @@
           "RVD rent latest is the All Classes monthly private domestic rental index.",
           "Monthly and yearly movements are latest divided by the prior month or observation twelve months earlier, minus one."
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84690,7 +84913,7 @@
         "url": "https://www.rvd.gov.hk/datagovhk/2.3M.csv",
         "language": "CSV",
         "description": "构建时从公开来源读取并校验 差饷物业估价署 — 写字楼租金指数。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84702,7 +84925,7 @@
         "url": "https://www.rvd.gov.hk/datagovhk/3.2M.csv",
         "language": "CSV",
         "description": "构建时从公开来源读取并校验 差饷物业估价署 — 零售租金／价格指数。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84714,7 +84937,7 @@
         "url": "https://www.rvd.gov.hk/datagovhk/Com_Stock_Completions_and_Vacancy_by_District_Eng.csv",
         "language": "CSV",
         "description": "构建时从公开来源读取并校验 Rating and Valuation Department — Commercial stock / vacancy / completions。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84726,7 +84949,7 @@
         "url": "https://www.censtatd.gov.hk/data/MDT_75_620-67002_VAL_IDX_RS_Raw_1dp_idx_n.csv",
         "language": "CSV",
         "description": "构建时从公开来源读取并校验 C&SD — Monthly Retail Sales Control。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84738,7 +84961,7 @@
         "url": "https://www.tourism.gov.hk/datagovhk/hotelroomoccupancy/hotel_room_occupancy_rate_monthly_by_cat_en.csv",
         "language": "CSV",
         "description": "构建时从公开来源读取并校验 Culture, Sports and Tourism Bureau — Hotel occupancy / room-rate controls。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84750,7 +84973,7 @@
         "url": "https://www.shkp.com/en-US/investor-relations/shkp-quarterly",
         "language": "HTML/PDF",
         "description": "构建时从公开来源读取并校验 SHKP Quarterly — issuer project and commercial events。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84762,7 +84985,7 @@
         "url": "https://www.shkp.com/en-US/our-business/hong-kong-properties",
         "language": "Python",
         "description": "构建时从公开来源读取并校验 SHKP — Hong Kong commercial asset observation master。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84774,7 +84997,7 @@
         "url": "https://www.shkp.com/en-US/investor-relations/financial-results-reports",
         "language": "PDF/Parquet/DuckDB",
         "description": "构建时从公开来源读取并校验 新鸿基香港业务财务桥接。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84786,7 +85009,7 @@
         "url": "https://www.srpe.gov.hk/opip/all_development",
         "language": "Parquet/Python",
         "description": "构建时从公开来源读取并校验 新鸿基销售／交付／收入时序桥接。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84805,7 +85028,7 @@
           "RVD 1.4M.csv",
           "RVD 1.3M.csv"
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84817,7 +85040,7 @@
         "url": "https://www.28hse.com/epi/historical_data/doaction",
         "language": "HTML (embedded in a JSON envelope)",
         "description": "构建时从公开来源读取并校验 28Hse 屋苑价格及租金指数。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84829,7 +85052,7 @@
         "url": "https://www.28hse.com/new-properties",
         "language": "HTML",
         "description": "构建时从公开来源读取并校验 28Hse 新盘目录。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84844,7 +85067,7 @@
           "Midland data.midland.com.hk/info/v1/transactions/buildings",
           "Centaline hk.centanet.com/findproperty/api/Transaction/Search"
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84856,7 +85079,7 @@
         "url": "https://www.landreg.gov.hk/json/monthly_stat/monthly/t1.json",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 土地注册处月度统计。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84868,7 +85091,7 @@
         "url": "https://www.bd.gov.hk/doc/en/whats-new/monthly-digests/Md11.xls",
         "language": "XLS",
         "description": "构建时从公开来源读取并校验 屋宇署月报摘要。",
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84887,7 +85110,7 @@
           "Md55.xls",
           "Md56.xls"
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84907,7 +85130,7 @@
           "Table 1.6",
           "Table 1.7"
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84923,7 +85146,7 @@
           "Monthly attributable contract sales are gross transaction price multiplied by the listed-company ownership percentage in the phase registry.",
           "Sell-through uses unique active units from the transaction-register history divided by the phase's published total residential properties."
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     },
     {
@@ -84937,13 +85160,13 @@
           "Validated core measure frames",
           "Declared future-source registry"
         ],
-        "executed_at": "2026-11-28T15:39:40.327534Z"
+        "executed_at": "2026-11-29T15:38:40.027159Z"
       }
     }
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-real-estate/",
-    "snapshotId": "00517d82599bd488",
+    "snapshotId": "2a3e3ba5b7617d14",
     "dataAsOf": "2026-11-23"
   }
 }
