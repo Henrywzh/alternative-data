@@ -903,9 +903,11 @@ def test_switch_to_ramp_index_is_recorded_and_older_prints_keep_their_unit(tmp_p
     pipeline.run_tokenomics()
     current = pipeline.storage.load_dataset("ramp_ai_token_activity")
     assert metric_unit(current, "token_spend") == INDEX_UNIT
-    manifests = [json.loads(p.read_text()) for p in sorted(pipeline.storage.raw_root.glob("*/manifest.json"))]
-    entry = next(d for d in manifests[-1]["datasets"] if d["dataset_id"] == "ramp_ai_token_activity")
-    assert entry["unit_change"] == {"token_spend": f"usd -> {INDEX_UNIT}", "token_volume": f"tokens -> {INDEX_UNIT}"}
+    # Run ids in the same second sort by a random suffix, so find the entry rather than the last file.
+    entries = [d for p in pipeline.storage.raw_root.glob("*/manifest.json")
+               for d in json.loads(p.read_text())["datasets"] if d["dataset_id"] == "ramp_ai_token_activity"]
+    changes = [d["unit_change"] for d in entries if "unit_change" in d]
+    assert changes == [{"token_spend": f"usd -> {INDEX_UNIT}", "token_volume": f"tokens -> {INDEX_UNIT}"}]
 
     vintages = with_value_unit(pipeline.storage.load_dataset("ramp_ai_token_activity_vintages"))
     by_capture = vintages.groupby(["vintage_scraped_at", "metric_key"])["value_unit"].agg(set)
