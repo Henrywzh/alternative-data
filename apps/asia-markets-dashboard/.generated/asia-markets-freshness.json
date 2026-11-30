@@ -1,6 +1,6 @@
 {
   "version": "asia-markets-freshness.v1",
-  "auditedAt": "2026-11-30T12:09:51.553531Z",
+  "auditedAt": "2026-11-30T19:23:40.469434Z",
   "asOf": "2026-11-30",
   "status": "degraded",
   "requiredFailures": [
@@ -84,7 +84,7 @@
       "required": true,
       "status": "healthy",
       "expected_latest_period": "2026-11-28",
-      "latest_observation": "2026-11-28",
+      "latest_observation": "2026-11-29",
       "notes": "Immigration passenger clearance is daily; allow a two-day publication/holiday lag."
     },
     {
@@ -94,7 +94,7 @@
       "required": true,
       "status": "healthy",
       "expected_latest_period": "2026-11-28",
-      "latest_observation": "2026-11-29",
+      "latest_observation": "2026-11-30",
       "notes": "Consumer Council pump-price snapshot is fetched daily; allow a two-day publication lag."
     },
     {
@@ -163,8 +163,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-11-29T15:37:51.699794Z",
-      "latest_observation": "2026-11-29T15:37:51.699794Z",
+      "expected_latest_period": "2026-11-30T19:13:40.478840Z",
+      "latest_observation": "2026-11-30T19:13:40.478840Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -173,8 +173,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-11-29T15:37:51.932240Z",
-      "latest_observation": "2026-11-29T15:37:51.932240Z",
+      "expected_latest_period": "2026-11-30T19:13:40.534002Z",
+      "latest_observation": "2026-11-30T19:13:40.534002Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -183,8 +183,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-11-29T15:37:52.105378Z",
-      "latest_observation": "2026-11-29T15:37:52.105378Z",
+      "expected_latest_period": "2026-11-30T19:13:40.462614Z",
+      "latest_observation": "2026-11-30T19:13:40.462614Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -193,8 +193,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-11-29T15:38:40.027159Z",
-      "latest_observation": "2026-11-29T15:38:40.027159Z",
+      "expected_latest_period": "2026-11-30T19:14:16.104881Z",
+      "latest_observation": "2026-11-30T19:14:16.104881Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -203,8 +203,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-11-29T15:37:52.195585Z",
-      "latest_observation": "2026-11-29T15:37:52.195585Z",
+      "expected_latest_period": "2026-11-30T19:13:40.746574Z",
+      "latest_observation": "2026-11-30T19:13:40.746574Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
