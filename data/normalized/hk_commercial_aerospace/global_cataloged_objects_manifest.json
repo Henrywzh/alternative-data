@@ -2,7 +2,7 @@
   "dataset": "global_cataloged_objects_monthly",
   "source": "CelesTrak SATCAT",
   "source_url": "https://celestrak.org/pub/satcat.csv",
-  "fetched_at": "2026-11-29T15:38:26.709334+00:00",
+  "fetched_at": "2026-11-30T11:11:26.503679+00:00",
   "grain": "launch-month × CelesTrak object type",
   "lookback_months": 120,
   "caveat": "Cataloged objects with known launch dates; not equivalent to UNOOSA registered objects and includes rocket bodies, debris and unknown objects.",
