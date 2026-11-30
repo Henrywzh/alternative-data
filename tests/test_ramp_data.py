@@ -840,3 +840,79 @@ def test_tokenomics_updates_healthy_sibling_when_other_feed_fails(tmp_path, monk
     else:
         current = pipeline.storage.load_dataset("ramp_ai_token_prices")
         assert current["usage_date"].max() == (start + timedelta(days=7)).isoformat()
+
+
+def _indexed(rows: list[dict]) -> list[dict]:
+    """Ramp's 2026-11-24 republication: each metric rescaled so its largest model-week is 100."""
+    peaks = {}
+    for row in rows:
+        peaks[row["metric_key"]] = max(peaks.get(row["metric_key"], 0.0), row["metric_value"])
+    return [{**row, "metric_value": row["metric_value"] / peaks[row["metric_key"]] * 100} for row in rows]
+
+
+def test_tokenomics_labels_each_metric_with_its_unit_per_capture():
+    from datetime import date, timedelta
+    from ramp_data.sources.tokenomics import RampTokenomicsSource
+    from ramp_data.units import INDEX_UNIT
+
+    start = (date.fromisoformat(_recent_saturday()) - timedelta(weeks=39)).isoformat()
+    absolute = _token_rows(start, 40, models=40)
+    prices = _price_rows(_recent_saturday(), 30)
+    source = RampTokenomicsSource()
+
+    rows = source.extract(_token_snapshots(absolute, prices), _context())["ramp_ai_token_activity"]
+    assert {(r.payload["metric_key"], r.payload["value_unit"]) for r in rows} == {
+        ("token_spend", "usd"), ("token_volume", "tokens")}
+
+    extracted = source.extract(_token_snapshots(_indexed(absolute), prices), _context())
+    assert {r.payload["value_unit"] for r in extracted["ramp_ai_token_activity"]} == {INDEX_UNIT}
+    report = RampPipeline._assert_tokenomics_quality([], extracted)
+    assert report["ramp_ai_token_activity"]["value_unit_by_metric"] == {
+        "token_spend": INDEX_UNIT, "token_volume": INDEX_UNIT}
+
+
+def test_tokenomics_gate_rejects_an_activity_row_without_a_known_unit():
+    from datetime import date, timedelta
+    from ramp_data.sources.tokenomics import RampTokenomicsSource
+
+    start = (date.fromisoformat(_recent_saturday()) - timedelta(weeks=39)).isoformat()
+    extracted = RampTokenomicsSource().extract(
+        _token_snapshots(_token_rows(start, 40, models=40), _price_rows(_recent_saturday(), 30)), _context())
+    extracted["ramp_ai_token_activity"][0].payload["value_unit"] = "gbp"
+    with pytest.raises(ValidationError, match="no single known value_unit"):
+        RampPipeline._assert_tokenomics_quality([], extracted)
+
+
+def test_switch_to_ramp_index_is_recorded_and_older_prints_keep_their_unit(tmp_path, monkeypatch):
+    from datetime import date, timedelta
+    from ramp_data.units import INDEX_UNIT, metric_unit, with_value_unit
+
+    pipeline = RampPipeline(tmp_path)
+    start = (date.fromisoformat(_recent_saturday()) - timedelta(weeks=39)).isoformat()
+    absolute = _token_rows(start, 40, models=40)
+    prices = _price_rows(_recent_saturday(), 30)
+    feed = {"activity": absolute}
+    monkeypatch.setattr(pipeline.tokenomics_source, "fetch_snapshots",
+                        lambda: _token_snapshots(feed["activity"], prices))
+    pipeline.run_tokenomics()
+    # A table written before value_unit existed: drop the column, as on main today.
+    path = pipeline.storage.normalized_root / "ramp_ai_token_activity.parquet"
+    pd.read_parquet(path).drop(columns="value_unit").to_parquet(path, index=False)
+
+    feed["activity"] = _indexed(absolute)
+    pipeline.run_tokenomics()
+    current = pipeline.storage.load_dataset("ramp_ai_token_activity")
+    assert metric_unit(current, "token_spend") == INDEX_UNIT
+    manifests = [json.loads(p.read_text()) for p in sorted(pipeline.storage.raw_root.glob("*/manifest.json"))]
+    entry = next(d for d in manifests[-1]["datasets"] if d["dataset_id"] == "ramp_ai_token_activity")
+    assert entry["unit_change"] == {"token_spend": f"usd -> {INDEX_UNIT}", "token_volume": f"tokens -> {INDEX_UNIT}"}
+
+    vintages = with_value_unit(pipeline.storage.load_dataset("ramp_ai_token_activity_vintages"))
+    by_capture = vintages.groupby(["vintage_scraped_at", "metric_key"])["value_unit"].agg(set)
+    assert sorted(map(tuple, by_capture.tolist())) == sorted(
+        [("usd",), ("tokens",), (INDEX_UNIT,), (INDEX_UNIT,)])
+
+    # The same index publication again adds no vintage rows: the unit is not a revision.
+    count = len(vintages)
+    pipeline.run_tokenomics()
+    assert len(pipeline.storage.load_dataset("ramp_ai_token_activity_vintages")) == count

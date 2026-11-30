@@ -11,6 +11,7 @@ import streamlit as st
 from dashboard.components import dataframe_for_display, make_line_chart
 from dashboard.data import DatasetLoadResult
 from ramp_data.prices import effective_token_prices
+from ramp_data.units import INDEX_UNIT, UNIT_LABELS, metric_unit
 
 ACTIVITY_ID = "ramp_ai_token_activity"
 PRICES_ID = "ramp_ai_token_prices"
@@ -100,6 +101,14 @@ def render_tokenomics(datasets: dict[str, DatasetLoadResult]) -> None:
             total = pivot.sum(axis=1, min_count=1)
             pivot = pivot.div(total.where(total.gt(0)), axis=0) * 100
             unit, scale = "Share of reported sample (%)", 1
+        elif metric_unit(source_rows, metric) == INDEX_UNIT:
+            unit, scale = UNIT_LABELS[INDEX_UNIT], 1
+            st.caption(
+                "Since the 2026-11-24 capture Ramp publishes volume and spend as an index: the whole history "
+                "is rescaled so the largest model-week is 100. Shares and growth are unaffected; tokens and USD "
+                "are not available. Ramp revises history as businesses connect providers, so no fixed factor "
+                "converts the index to USD, and earlier USD captures (in the vintages) are never joined to it."
+            )
         else:
             unit, scale = ("Tokens (billions)", 1e9) if metric == "token_volume" else ("Spend (USD millions)", 1e6)
         st.caption(
