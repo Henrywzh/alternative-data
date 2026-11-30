@@ -14,6 +14,7 @@ from ramp_data.models import GenericRecord, RunContext, Snapshot
 from ramp_data.schemas import TOKENOMICS_DATASETS, TOKENOMICS_ENDPOINT_BASE
 from ramp_data.sources import rsc
 from ramp_data.sources.filter_mode import AI_INDEX_URL, RampFilterModeSource, find_version
+from ramp_data.units import unit_for
 
 
 class RampTokenomicsSource(RampFilterModeSource):
@@ -59,4 +60,17 @@ class RampTokenomicsSource(RampFilterModeSource):
                     scraped_at=context.scraped_at_iso,
                     payload=payload,
                 ))
+        # Ramp publishes no unit; decide it per metric over the whole capture.
+        activity = extracted.get("ramp_ai_token_activity", [])
+        by_metric: dict[object, list] = {}
+        for record in activity:
+            by_metric.setdefault(record.payload.get("metric_key"), []).append(record.payload.get("metric_value"))
+        units = {}
+        for metric, values in by_metric.items():
+            try:
+                units[metric] = unit_for(metric, values) if isinstance(metric, str) else None
+            except ValueError:
+                units[metric] = None      # the quality gate rejects the unexpected metric
+        for record in activity:
+            record.payload["value_unit"] = units.get(record.payload.get("metric_key"))
         return extracted

@@ -30,7 +30,7 @@ loader and remote data SHA cache key. Code deployment continues through
 
 | Dataset | Observation grain | Values and units |
 | --- | --- | --- |
-| `ramp_ai_token_activity` | Source-defined week × metric × maker × raw model series | `metric_key=token_volume`: tokens; `token_spend`: USD |
+| `ramp_ai_token_activity` | Source-defined week × metric × maker × raw model series | `value_unit` per row: `tokens` / `usd` until the 2026-11-24 capture, `ramp_index_peak_100` from it (see below) |
 | `ramp_ai_token_prices` | Daily window-end date × series × token type | `price_per_million`: Ramp's published effective price in USD per million tokens; legacy captures expose rolling seven-day cost and count |
 | `ramp_ai_token_activity_vintages` | Activity natural key × capture timestamp | Captured versions of activity values and labels |
 | `ramp_ai_token_prices_vintages` | Price natural key × capture timestamp | Captured published price or legacy numerator and denominator versions |
@@ -94,7 +94,16 @@ and output, so a movement need not imply a list-price change.
 
 ## Quality and display
 
-The pre-write gate rejects missing dimensions, duplicate natural keys,
+Every activity row carries `value_unit`. Ramp publishes no unit, so the
+collector decides it per metric over the whole capture
+(`ramp_data.units`): a metric whose largest value is exactly 100 is
+`ramp_index_peak_100`, anything else `tokens` or `usd`. Rows stored before the
+field existed get the same rule from `ramp_data.units.with_value_unit`, per
+capture. `value_unit` is left out of vintage change detection, so adding it
+does not create new versions of unchanged rows.
+
+The pre-write gate rejects missing dimensions, activity rows without a single
+known `value_unit` per metric, duplicate natural keys,
 non-finite or negative values, future observations, weekly windows that are
 not seven days or that start on more than one weekday within a payload,
 unexpected metrics/token types, incomplete price token-type coverage per
@@ -109,6 +118,34 @@ Charts preserve missing values as gaps and reported zeros as zero. Shares
 use the full reported sample before chart-series selection. Latest tables
 show missing latest-period values rather than carrying older numbers
 forward. Capture time is labelled separately from observation date.
+
+## 2026-11-24 source change: volume and spend become an index
+
+From the 2026-11-24 capture Ramp publishes `token_volume` and `token_spend`
+as an index, not tokens or USD: the whole history (from the week ending
+2025-01-12, Monday–Sunday weeks) is rescaled so that the largest single
+model-week of each metric is exactly 100. The AI Index page itself now shows
+only shares, growth and prices. Within one capture the rescaling preserves
+shares and growth: from the 2026-11-24 capture, spend in the week ending
+2026-11-15 is +12.0% and volume +27.2% against the week ending 2026-10-18, and
+Anthropic takes 58.7% of spend, the same figures Ramp's page prints.
+
+Levels cannot be converted back to USD. Dividing the last USD capture
+(2026-11-03, through the week ending 2026-10-23) by the index over the
+overlapping months gives USD per index point that drifts from about 55k
+(early 2025) to about 130k (October 2026), with per-maker factors moving
+differently. Ramp's methodology explains why: when a business connects a
+provider, Ramp imports its past spend and revises history. Never splice index
+captures onto earlier USD or token captures, and never sum across units.
+`token_volume`/`token_spend` levels are index points; prices
+(`ramp_ai_token_prices`) remain USD per million tokens.
+
+The run that first saw the index records `unit_change` in its manifest entry
+(`usd -> ramp_index_peak_100`, `tokens -> ramp_index_peak_100`). A unit change
+is recorded, not rejected: Ramp republishes the full history in the new unit,
+so rejecting it would only freeze the table. The Streamlit tab and the AI
+usage page label index levels as index points and never print them as
+dollars; shares and month-on-month changes are shown as before.
 
 ## 2026-10-22 source change
 

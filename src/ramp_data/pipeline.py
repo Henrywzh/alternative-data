@@ -24,6 +24,7 @@ from ramp_data.sources.vendors import RampVendorsSource
 from ramp_data.sources.category_charts import RampCategoryChartsSource
 from ramp_data.sources.tokenomics import RampTokenomicsSource
 from ramp_data.storage import StorageManager
+from ramp_data.units import VALUE_UNITS, with_value_unit
 
 
 # Data-quality gates. These guard against a silent upstream layout change (a
@@ -153,6 +154,7 @@ class RampPipeline:
                         report = gate(snapshots, extracted, dataset_ids=(dataset_id,))
                         if dataset_id == "ramp_ai_token_activity":
                             self._assert_activity_does_not_regress(report[dataset_id])
+                            self._note_unit_change(report[dataset_id])
                         quality.update(report)
                     except ValidationError as exc:
                         rejected[dataset_id] = str(exc)
@@ -189,6 +191,9 @@ class RampPipeline:
                 entry = {"dataset_id": dataset_id, "status": status, "rows": len(extracted.get(dataset_id, []))}
                 if reason:
                     entry["note"] = reason
+                unit_change = quality.get(dataset_id, {}).get("unit_change")
+                if unit_change and dataset_id not in rejected:
+                    entry["unit_change"] = unit_change
                 manifest["datasets"].append(entry)
             if rejected:
                 manifest["status"] = "partial" if datasets_written else "failed"
@@ -240,6 +245,26 @@ class RampPipeline:
                 raise ValidationError(
                     f"ramp_ai_token_activity: {metric} regressed from {latest} to {observed}"
                 )
+
+    def _note_unit_change(self, quality: dict[str, Any]) -> None:
+        """Record, loudly, when a metric's unit differs from the stored table's.
+
+        Not a rejection: Ramp republishes the full history in the new unit, so
+        refusing it would only freeze the data. Readers must use value_unit and
+        never join levels across units; the manifest entry says why it moved.
+        """
+        previous = with_value_unit(self.storage.load_dataset("ramp_ai_token_activity"))
+        before = previous.dropna(subset=["metric_key"]).groupby("metric_key")["value_unit"].agg(
+            lambda units: ",".join(sorted(set(units.dropna().astype(str))))
+        )
+        changes = {
+            metric: f"{before[metric]} -> {unit}"
+            for metric, unit in quality.get("value_unit_by_metric", {}).items()
+            if metric in before.index and before[metric] and before[metric] != unit
+        }
+        if changes:
+            quality["unit_change"] = changes
+            print(f"Warning: ramp_ai_token_activity unit changed: {changes}")
 
     @staticmethod
     def _assert_tokenomics_quality(
@@ -325,6 +350,15 @@ class RampPipeline:
                     if (today - observed).days > 21:
                         failures.append(f"{dataset_id}: {'/'.join(group)} is stale ({observed})")
             if dataset_id == "ramp_ai_token_activity":
+                units: dict[str, set] = {}
+                for r in rows:
+                    units.setdefault(r.get("metric_key"), set()).add(r.get("value_unit"))
+                for metric, found in sorted(units.items(), key=lambda item: str(item[0])):
+                    if len(found) != 1 or not found <= VALUE_UNITS:
+                        failures.append(f"{dataset_id}: {metric} has no single known value_unit ({sorted(map(str, found))})")
+                report[dataset_id]["value_unit_by_metric"] = {
+                    m: next(iter(u)) for m, u in units.items() if len(u) == 1 and u <= VALUE_UNITS
+                }
                 if len(week_starts) > 1:
                     failures.append(f"{dataset_id}: weeks start on more than one weekday")
                 if {r.get("metric_key") for r in rows} != {"token_spend", "token_volume"}:

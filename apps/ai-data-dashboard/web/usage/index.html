@@ -169,9 +169,15 @@ function monthlyBars(id, M, share, fmt = UI.money) {
   o.grid.top = 52;
   UI.draw(id, o);
 }
+// Since 2026-11-24 Ramp publishes spend and tokens as an index (largest model-week = 100), not USD:
+// its levels print as index points, never $. Shares and m/m are unaffected.
+const rampIndexed = () => D?.ramp?.indexed === true;
+const RAMP_INDEX_NOTE = ' Ramp now publishes an index (largest model-week = 100), not dollars or tokens; shares and changes are comparable, levels are index points.';
+const idx = (v) => v == null || !isFinite(v) ? '—' : UI.compact(v) + ' pts';
+const rampMoney = (v) => rampIndexed() ? idx(v) : UI.money(v);
 function spendNote(src) {
   const M = D.monthly[src].spend, i = M.index.length - 1;
-  const what = src === 'ramp' ? 'What US businesses on Ramp paid each lab for API tokens (Token Spend sample).' : 'List-price estimate of spend routed through OpenRouter to each lab\'s models.';
+  const what = src === 'ramp' ? 'What US businesses on Ramp paid each lab for API tokens (Token Spend sample).' + (rampIndexed() ? RAMP_INDEX_NOTE : '') : 'List-price estimate of spend routed through OpenRouter to each lab\'s models.';
   return what + (M.full[i] ? '' : ` ${M.index[i]} is a run-rate from ${M.days[i]} days of data.`);
 }
 
@@ -184,11 +190,11 @@ function renderOverview() {
   const chinaOr = sum(china.map((l) => shareAt(O, l, oi))), chinaRamp = sum(china.map((l) => shareAt(R, l, ri)));
   const T = D.or.tokens_weekly, n = T.index.length, wk = sum(Object.values(T.series).map((v) => v[n - 1])), wk4 = sum(Object.values(T.series).map((v) => v[n - 5]));
   document.getElementById('lede').innerHTML =
-    `Businesses on Ramp paid labs <b>${UI.money(total(R, ri))}</b> for API tokens in ${R.index[ri]}, and <b>Anthropic</b> took <b>${shareAt(R, 'Anthropic', ri).toFixed(1)}%</b> of it, OpenAI ${shareAt(R, 'OpenAI', ri).toFixed(1)}%. ` +
+    (rampIndexed() ? `Businesses on Ramp spent on API tokens in ${R.index[ri]}, and <b>Anthropic</b> took` : `Businesses on Ramp paid labs <b>${UI.money(total(R, ri))}</b> for API tokens in ${R.index[ri]}, and <b>Anthropic</b> took`) + ` <b>${shareAt(R, 'Anthropic', ri).toFixed(1)}%</b> of it, OpenAI ${shareAt(R, 'OpenAI', ri).toFixed(1)}%. ` +
     `On OpenRouter, where developers route ${UI.money(total(O, oi))} a month at list price, Anthropic's share is ${shareAt(O, 'Anthropic', oi).toFixed(1)}% and DeepSeek, Z.ai and Moonshot together take <b>${chinaOr.toFixed(1)}%</b>, against ${chinaRamp.toFixed(1)}% on Ramp. ` +
     `Routed ARR for the seven tracked labs is running at <b>${UI.money(totalArr)}</b>.`;
   const stats = [
-    ['RAMP TOKEN SPEND', UI.money(total(R, ri)), `${R.index[ri]} · <span class="${UI.cls(total(R, ri) / total(R, ri - 1) - 1)}">${UI.pct(total(R, ri) / total(R, ri - 1) - 1)}</span> m/m`],
+    [rampIndexed() ? 'RAMP TOKEN SPEND INDEX' : 'RAMP TOKEN SPEND', rampMoney(total(R, ri)), `${R.index[ri]} · <span class="${UI.cls(total(R, ri) / total(R, ri - 1) - 1)}">${UI.pct(total(R, ri) / total(R, ri - 1) - 1)}</span> m/m`],
     ['OPENROUTER EST. SPEND', UI.money(total(O, oi)), `${O.index[oi]} · <span class="${UI.cls(total(O, oi) / total(O, oi - 1) - 1)}">${UI.pct(total(O, oi) / total(O, oi - 1) - 1)}</span> m/m`],
     [D.or.arr.complete ? 'ROUTED ARR, LAST FULL MONTH' : 'ROUTED ARR NOWCAST', UI.money(totalArr), `${now.length} labs · ${D.or.arr.latest_month} · <span class="${UI.cls(totalArr / priorArr - 1)}">${UI.pct(totalArr / priorArr - 1)}</span> m/m`],
     ['ANTHROPIC SHARE OF $', shareAt(R, 'Anthropic', ri).toFixed(1) + '%', `Ramp ${R.index[ri]} · OpenRouter ${shareAt(O, 'Anthropic', oi).toFixed(1)}%`],
@@ -199,7 +205,7 @@ function renderOverview() {
 }
 function renderOvSpend() {
   for (const src of ['openrouter', 'ramp']) {
-    monthlyBars('chart-ov-' + src, D.monthly[src].spend, false);
+    monthlyBars('chart-ov-' + src, D.monthly[src].spend, false, src === 'ramp' && rampIndexed() ? idx : UI.money);
     document.getElementById('note-ov-' + src).textContent = spendNote(src);
   }
 }
@@ -242,7 +248,7 @@ function renderCompare() {
 function renderSpend() {
   const share = state.spMode === 'share';
   for (const src of ['openrouter', 'ramp']) {
-    monthlyBars('chart-sp-' + src, D.monthly[src].spend, share);
+    monthlyBars('chart-sp-' + src, D.monthly[src].spend, share, src === 'ramp' && rampIndexed() ? idx : UI.money);
     document.getElementById('sp-title-' + src).textContent = (share ? 'SHARE OF MONTHLY SPEND' : 'EST. MONTHLY SPEND') + ` · ${SRC[src].toUpperCase()}`;
     document.getElementById('note-sp-' + src).textContent = spendNote(src);
   }
@@ -287,7 +293,7 @@ function renderScore() {
     or: O.series[l]?.[oi], orMom: O.series[l]?.[oi] / O.series[l]?.[oi - 1] - 1, orShare: shareAt(O, l, oi), arr: arr[l] }));
   UI.table('score-table', rows, [
     { k: 'l', label: 'LAB', fmt: (r) => UI.dot(color(r.l)) + r.l, sort: (r) => r.l },
-    { k: 'ramp', label: 'RAMP $', fmt: (r) => UI.money(r.ramp) },
+    { k: 'ramp', label: rampIndexed() ? 'RAMP INDEX' : 'RAMP $', fmt: (r) => rampMoney(r.ramp) },
     { k: 'rampMom', label: 'M/M', fmt: (r) => UI.pct(r.rampMom), cls: (r) => UI.cls(r.rampMom) },
     { k: 'rampShare', label: 'SHARE', fmt: (r) => r.rampShare.toFixed(1) + '%' },
     { k: 'or', label: 'OPENROUTER $', fmt: (r) => UI.money(r.or) },
@@ -333,7 +339,7 @@ function renderTokens() {
     document.getElementById('tok-title-' + src).textContent = `${share ? 'SHARE OF ' : ''}${f} TOKENS · ${SRC[src].toUpperCase()}`;
     document.getElementById('tok-sub-' + src).textContent = freq === 'monthly' ? 'labels: total m/m' : freq !== state.tokFreq ? 'weekly only' : '';
     document.getElementById('tok-note-' + src).textContent = src === 'ramp'
-      ? 'Tokens processed for Ramp Token Spend customers. The sample grows as customers connect providers, so read the level as direction and the share as the comparable series.'
+      ? 'Tokens processed for Ramp Token Spend customers. The sample grows as customers connect providers, so read the level as direction and the share as the comparable series.' + (rampIndexed() ? RAMP_INDEX_NOTE : '')
       : 'Tokens served on OpenRouter. ' + { daily: 'Daily totals; weekends dip.', weekly: 'Complete Monday-to-Sunday weeks.', monthly: 'The latest month is a run-rate, drawn lighter.' }[freq];
   }
   renderPrices();

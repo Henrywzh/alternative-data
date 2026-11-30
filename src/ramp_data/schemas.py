@@ -28,8 +28,13 @@ TOKENOMICS_ENDPOINT_BASE = "https://ramp.com/data/ai-index/chart-data"
 TOKENOMICS_DATASETS: dict[str, dict] = {
     "ramp_ai_token_activity": {
         "endpoint": "tokenVolumes",
+        # value_unit is ours, not Ramp's: tokens / usd, or ramp_index_peak_100
+        # from the 2026-11-24 capture (see ramp_data.units). It is stored with
+        # every row but left out of metric_fields, so adding it does not make
+        # every unchanged vintage row look revised.
         "fields": ["period_grain", "period_start", "period_end", "metric_key",
-                   "dimension_type", "series_key", "series_label", "model_maker", "metric_value"],
+                   "dimension_type", "series_key", "series_label", "model_maker", "metric_value",
+                   "value_unit"],
         "natural_keys": ["period_grain", "period_start", "period_end", "metric_key",
                          "dimension_type", "model_maker", "series_key"],
         "sort_keys": ["period_end", "metric_key", "model_maker", "series_key"],

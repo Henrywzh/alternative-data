@@ -33,6 +33,7 @@ from dashboard.sections import provider_adoption as pa  # noqa: E402
 from dashboard.sections import semiconductor as semi  # noqa: E402
 from openrouter_arr_nowcast import build_arr_nowcast_summary  # noqa: E402
 from ramp_data.prices import effective_token_prices  # noqa: E402
+from ramp_data.units import INDEX_UNIT, metric_unit  # noqa: E402
 
 import gpu  # noqa: E402
 
@@ -300,7 +301,10 @@ def tokenomics_payload() -> tuple[dict, pd.DataFrame]:
     prices = {tt: pivot_json(px.loc[px["token_type"] == tt].pivot_table(index="usage_date", columns="maker", values="price_per_million"))
               for tt in ("all_tokens", "uncached_input", "output")}
 
-    payload = {"spend": pivot_json(weekly["token_spend"], order, other=True), "volume": pivot_json(weekly["token_volume"], order, other=True),
+    # Since 2026-11-24 Ramp publishes an index (largest model-week = 100), not USD or tokens: the page must not print $.
+    units = {"spend": metric_unit(vol, "token_spend"), "volume": metric_unit(vol, "token_volume")}
+    payload = {"units": units, "indexed": units["spend"] == INDEX_UNIT,
+               "spend": pivot_json(weekly["token_spend"], order, other=True), "volume": pivot_json(weekly["token_volume"], order, other=True),
                "model_spend": pivot_json(model_share), "models": models, "model_weeks": [str(w)[:10] for w in weeks[-26:]],
                "prices": prices, "window": [cur[0], cur[-1]], "prior_window": [prev[0], prev[-1]]}
     # Ramp weeks spread evenly over their seven days, so they add up to calendar months.
