@@ -6,8 +6,8 @@
     "title": "香港人口、迁移与跨境数据监测",
     "description": "入境处高频每日出入境净流量、政府统计处人口估算与净移动、积金局永久离港强积金申索、教资会内地生入学人数及大湾区跨境车流/高铁客流。",
     "sector": "hk-population-migration",
-    "generatedAt": "2026-11-30T19:13:40.462614Z",
-    "dataAsOf": "2026-11-29",
+    "generatedAt": "2026-12-02T02:28:06.983066Z",
+    "dataAsOf": "2026-12-01",
     "liveSourcesCount": 6,
     "totalSourcesCount": 6,
     "cards": [
@@ -344,7 +344,7 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `edda2b0158f5db43` · 生成于 2026-11-30T19:13:40.462614Z。这是已发布快照，不是实时连接。"
+        "body": "**数据快照：** `5dbc23c13f3a168f` · 生成于 2026-12-02T02:28:06.983066Z。这是已发布快照，不是实时连接。"
       },
       {
         "id": "kpi_grid",
@@ -404,24 +404,10 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-11-30T19:13:40.462614Z",
+    "generatedAt": "2026-12-02T02:28:06.983066Z",
     "status": "ready",
     "datasets": {
       "immd_daily_traffic": [
-        {
-          "date": "2025-11-30",
-          "hk_resident_net_flow": 203967,
-          "mainland_visitor_net_retention": -17391,
-          "hk_resident_departures_7d_ma": 342794.3,
-          "mainland_visitor_arrivals_7d_ma": 103734.7
-        },
-        {
-          "date": "2025-12-01",
-          "hk_resident_net_flow": 50635,
-          "mainland_visitor_net_retention": 4242,
-          "hk_resident_departures_7d_ma": 340222.1,
-          "mainland_visitor_arrivals_7d_ma": 103940.6
-        },
         {
           "date": "2025-12-02",
           "hk_resident_net_flow": 11680,
@@ -2962,29 +2948,23 @@
           "mainland_visitor_net_retention": -13764,
           "hk_resident_departures_7d_ma": 377301.6,
           "mainland_visitor_arrivals_7d_ma": 116623.3
+        },
+        {
+          "date": "2026-11-30",
+          "hk_resident_net_flow": 64249,
+          "mainland_visitor_net_retention": 193,
+          "hk_resident_departures_7d_ma": 375998.9,
+          "mainland_visitor_arrivals_7d_ma": 116526.3
+        },
+        {
+          "date": "2026-12-01",
+          "hk_resident_net_flow": 925,
+          "mainland_visitor_net_retention": 1853,
+          "hk_resident_departures_7d_ma": 375283,
+          "mainland_visitor_arrivals_7d_ma": 117504.9
         }
       ],
       "immd_net_flow_history": [
-        {
-          "date": "2025-11-30",
-          "series": "香港居民净流量",
-          "value": 203967
-        },
-        {
-          "date": "2025-11-30",
-          "series": "内地访客净留存",
-          "value": -17391
-        },
-        {
-          "date": "2025-12-01",
-          "series": "香港居民净流量",
-          "value": 50635
-        },
-        {
-          "date": "2025-12-01",
-          "series": "内地访客净留存",
-          "value": 4242
-        },
         {
           "date": "2025-12-02",
           "series": "香港居民净流量",
@@ -6614,6 +6594,26 @@
           "date": "2026-11-29",
           "series": "内地访客净留存",
           "value": -13764
+        },
+        {
+          "date": "2026-11-30",
+          "series": "香港居民净流量",
+          "value": 64249
+        },
+        {
+          "date": "2026-11-30",
+          "series": "内地访客净留存",
+          "value": 193
+        },
+        {
+          "date": "2026-12-01",
+          "series": "香港居民净流量",
+          "value": 925
+        },
+        {
+          "date": "2026-12-01",
+          "series": "内地访客净留存",
+          "value": 1853
         }
       ],
       "csd_population": [
@@ -8781,6 +8781,11 @@
           "quarter": "2026-Q2",
           "claims_count": 5200,
           "amount_mhkd": 1203
+        },
+        {
+          "quarter": "2026-Q3",
+          "claims_count": 6300,
+          "amount_mhkd": 1534
         }
       ],
       "ugc_students": [
@@ -10585,11 +10590,6 @@
       ],
       "visitor_arrivals_by_region": [
         {
-          "date": "2016-12",
-          "region": "非洲",
-          "visitors": 14934
-        },
-        {
           "date": "2017-01",
           "region": "非洲",
           "visitors": 9525
@@ -11173,11 +11173,6 @@
           "date": "2026-09",
           "region": "非洲",
           "visitors": 9948
-        },
-        {
-          "date": "2016-12",
-          "region": "澳纽及南太平洋",
-          "visitors": 64906
         },
         {
           "date": "2017-01",
@@ -11765,11 +11760,6 @@
           "visitors": 54160
         },
         {
-          "date": "2016-12",
-          "region": "中国内地",
-          "visitors": 3928584
-        },
-        {
           "date": "2017-01",
           "region": "中国内地",
           "visitors": 4328327
@@ -12353,11 +12343,6 @@
           "date": "2026-09",
           "region": "中国内地",
           "visitors": 3170122
-        },
-        {
-          "date": "2016-12",
-          "region": "欧洲",
-          "visitors": 158161
         },
         {
           "date": "2017-01",
@@ -12945,11 +12930,6 @@
           "visitors": 127798
         },
         {
-          "date": "2016-12",
-          "region": "澳门",
-          "visitors": 112341
-        },
-        {
           "date": "2017-01",
           "region": "澳门",
           "visitors": 80474
@@ -13533,11 +13513,6 @@
           "date": "2026-09",
           "region": "澳门",
           "visitors": 86875
-        },
-        {
-          "date": "2016-12",
-          "region": "中东",
-          "visitors": 12551
         },
         {
           "date": "2017-01",
@@ -14125,11 +14100,6 @@
           "visitors": 8209
         },
         {
-          "date": "2016-12",
-          "region": "北亚",
-          "visitors": 253066
-        },
-        {
           "date": "2017-01",
           "region": "北亚",
           "visitors": 243757
@@ -14713,11 +14683,6 @@
           "date": "2026-09",
           "region": "北亚",
           "visitors": 118550
-        },
-        {
-          "date": "2016-12",
-          "region": "未能识别",
-          "visitors": 20
         },
         {
           "date": "2017-01",
@@ -15305,11 +15270,6 @@
           "visitors": 11
         },
         {
-          "date": "2016-12",
-          "region": "南亚及东南亚",
-          "visitors": 440880
-        },
-        {
           "date": "2017-01",
           "region": "南亚及东南亚",
           "visitors": 268231
@@ -15895,11 +15855,6 @@
           "visitors": 224147
         },
         {
-          "date": "2016-12",
-          "region": "台湾",
-          "visitors": 187147
-        },
-        {
           "date": "2017-01",
           "region": "台湾",
           "visitors": 171745
@@ -16483,11 +16438,6 @@
           "date": "2026-09",
           "region": "台湾",
           "visitors": 119709
-        },
-        {
-          "date": "2016-12",
-          "region": "美洲",
-          "visitors": 163437
         },
         {
           "date": "2017-01",
@@ -17077,11 +17027,6 @@
       ],
       "visitor_arrivals_mainland_vs_row": [
         {
-          "date": "2016-12",
-          "series": "中国内地",
-          "value": 3928584
-        },
-        {
           "date": "2017-01",
           "series": "中国内地",
           "value": 4328327
@@ -17665,11 +17610,6 @@
           "date": "2026-09",
           "series": "中国内地",
           "value": 3170122
-        },
-        {
-          "date": "2016-12",
-          "series": "世界其他地区",
-          "value": 1407443
         },
         {
           "date": "2017-01",
@@ -18261,7 +18201,7 @@
         {
           "latest_pop": 7518.3,
           "latest_net_mov": 39.8,
-          "latest_mpfa": 1203,
+          "latest_mpfa": 1534,
           "latest_ugc": 23961,
           "latest_visitors": 4031090
         }
@@ -18348,7 +18288,7 @@
       "label": "Immigration Department Daily Passenger Traffic",
       "status": "success",
       "records": 365,
-      "latest_observation": "2026-11-29",
+      "latest_observation": "2026-12-01",
       "freshness": "dated",
       "notes": "Daily passenger clearance by control point, direction and residency, used to derive HK-resident net flow and Mainland-visitor net retention."
     },
@@ -18365,8 +18305,8 @@
       "id": "mpfa",
       "label": "MPFA Statistical Digest",
       "status": "success",
-      "records": 15,
-      "latest_observation": "2026-Q2",
+      "records": 16,
+      "latest_observation": "2026-Q3",
       "freshness": "dated",
       "notes": "Quarterly MPF claims for permanent departure from Hong Kong (count and amount), parsed from the official Statistical Digest."
     },
@@ -18402,8 +18342,8 @@
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-population-migration/",
     "sector_id": "hk-population-migration",
     "sector_name": "Hong Kong Population, Migration & Cross-Border Data Monitor",
-    "snapshotId": "edda2b0158f5db43",
-    "generatedAt": "2026-11-30T19:13:40.462614Z",
-    "dataAsOf": "2026-11-29"
+    "snapshotId": "5dbc23c13f3a168f",
+    "generatedAt": "2026-12-02T02:28:06.983066Z",
+    "dataAsOf": "2026-12-01"
   }
 }
