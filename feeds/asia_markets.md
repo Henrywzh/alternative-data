@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-11-30T20:16:46.202847Z · Status: **degraded**
+Generated: 2026-12-02T04:31:34.124555Z · Status: **degraded**
 
-Source commit: `7ccc9b598f01581582f942ef1f0c0321516743b7`
+Source commit: `7cab5d2aa724e18b41be95d754d6e6804b888734`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -28,10 +28,10 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | Hong Kong REITs Sector Monitor | Linkreit | 2026-03-31 | stale | nav_per_unit_hkd: 57.75 HKD_per_unit; dpu_hkd: 2.5361 HKD_per_unit; occupancy_pct: 97.8 percent; rental_reversion_pct: -8.2 percent |
 | Hong Kong REITs Sector Monitor | Championreit | 2025-12-31 | stale (partial_metric_coverage) | nav_per_unit_hkd: 6.45 HKD_per_unit; dpu_hkd: 0.1263 HKD_per_unit; occupancy_pct: 81.6 percent; rental_reversion_pct: None percent |
 | Hong Kong REITs Sector Monitor | Regalreit | 2026-06-30 | stale | nav_per_unit_hkd: 3.844 HKD_per_unit; hotel_occupancy_pct: 74.3 percent; revpar_hkd: 685.75 HKD |
-| Hong Kong Local Consumer Monitor | Retail | 2026-09-01 | current | latest: 119.4 index_points; period_change: 0.039164 fraction; year_change: -0.011589 fraction |
+| Hong Kong Local Consumer Monitor | Retail | 2026-10-01 | current | latest: 126.4 index_points; period_change: 0.056856 fraction; year_change: 0.007974 fraction |
 | Hong Kong Local Consumer Monitor | Restaurant | 2026-09-30 | current | latest: 27489.0 HKD_million; period_change: 0.010254 fraction; year_change: 0.030515 fraction |
 | Hong Kong Population & Migration | Population estimates | 2026-06 | current | mid_year_population_thousands: 7518.3 thousand_people; net_movement_thousands: 39.8 thousand_people; natural_growth_thousands: -20.4 thousand_people |
-| Hong Kong Population & Migration | MPF permanent-departure claims | 2026-Q2 | stale | claims_count: 5200 claims; amount_mhkd: 1203.0 HKD_million |
+| Hong Kong Population & Migration | MPF permanent-departure claims | 2026-Q3 | current | claims_count: 6300 claims; amount_mhkd: 1534.0 HKD_million |
 
 ## Rule candidates
 
@@ -39,6 +39,8 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
+- new_observation: hk-local-consumer/retail_card
+- new_observation: hk-population-migration/mpfa_departure
 
 ## Excluded coverage
 
