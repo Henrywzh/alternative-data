@@ -22,9 +22,9 @@
   ],
   "grain": "Wikipedia page × agent × month",
   "history_start": "2015-07",
-  "history_end": "2026-11",
-  "records": 4876,
+  "history_end": "2026-12",
+  "records": 4912,
   "source_status": "live",
   "caveat": "Wikipedia pageviews are page loads, not unique people or domestic mainland-China demand.",
-  "fetched_at": "2026-12-02T02:28:35.662230+00:00"
+  "fetched_at": "2026-12-03T07:20:06.221062+00:00"
 }
