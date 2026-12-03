@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-02T04:31:34.124555Z · Status: **degraded**
+Generated: 2026-12-03T09:05:05.570585Z · Status: **degraded**
 
-Source commit: `7cab5d2aa724e18b41be95d754d6e6804b888734`
+Source commit: `6b1dfb56766342e256ab7100eb3634e58ce340f2`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,8 +39,6 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- new_observation: hk-local-consumer/retail_card
-- new_observation: hk-population-migration/mpfa_departure
 
 ## Excluded coverage
 
