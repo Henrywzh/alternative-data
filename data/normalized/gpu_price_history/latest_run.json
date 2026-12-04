@@ -1,12 +1,12 @@
 {
-  "started_at_utc": "2026-12-03T07:23:32.214539+00:00",
+  "started_at_utc": "2026-12-04T14:52:30.846222+00:00",
   "sources": {
     "getdeploying": {
       "status": "ok",
-      "rows": 18491,
+      "rows": 18499,
       "observed_from": "2025-05-05",
       "observed_through": "2026-11-30",
-      "sha256": "ba50ce0c766b85b19d0c956d91059883b941802a38a263eab54db5f932130f69",
+      "sha256": "ca04dd32dadf747f88daf5d9b35a88159b136e2191dcbfa48bee8345dd43209f",
       "url": "https://getdeploying.com/dataset/gpu-prices/weekly.csv"
     },
     "github_history": {
@@ -19,10 +19,10 @@
     },
     "compute_screener": {
       "status": "ok",
-      "rows": 1703,
+      "rows": 1716,
       "observed_from": "2025-10-23",
-      "observed_through": "2026-12-03",
-      "sha256": "16ecd0aa809e4cf3ab69e03e8e12facdd9a4f9767a61bc5aa68a5610852385dd",
+      "observed_through": "2026-12-04",
+      "sha256": "25030750cb1f86d8f158fb706a5955af5bc70bd8a935d11b95add9aecdbf3893",
       "url": "https://computescreener.com/data/series.json"
     }
   }
