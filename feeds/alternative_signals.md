@@ -1,8 +1,8 @@
 # alternative_signals research feed
 
-Generated: 2026-12-03T09:05:05.570585Z · Status: **degraded**
+Generated: 2026-12-04T08:56:43.542842Z · Status: **degraded**
 
-Source commit: `6b1dfb56766342e256ab7100eb3634e58ce340f2`
+Source commit: `3eab281310fa90c1df581aa7845baeaba68723c7`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -12,9 +12,9 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | OpenRouter usage economics | completion_tokens_per_request/all_models (7d window) | 2026-12-01 | current | value: 636.2227263085612 tokens_per_request |
 | OpenRouter usage economics | prompt_tokens_per_request/all_models (1d window) | 2026-12-01 | current | value: 37871.050996579615 tokens_per_request |
 | OpenRouter usage economics | prompt_tokens_per_request/all_models (7d window) | 2026-12-01 | current | value: 36003.53539067964 tokens_per_request |
-| OpenRouter usage economics | realized_market_average/all_models (7d window) | 2026-12-01 | degraded (partial_pricing_coverage) | value: 0.4255339473267469 USD_per_million_tokens |
-| OpenRouter usage economics | realized_sota_price/sota (7d window) | 2026-12-01 | degraded (partial_pricing_coverage) | value: 3.268026172207286 USD_per_million_tokens |
-| OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-12-01 | current | value: 1.638 USD_per_million_tokens |
+| OpenRouter usage economics | realized_market_average/all_models (7d window) | 2026-12-02 | degraded (partial_pricing_coverage) | value: 0.4525611657985959 USD_per_million_tokens |
+| OpenRouter usage economics | realized_sota_price/sota (7d window) | 2026-12-02 | degraded (partial_pricing_coverage) | value: 3.2765679817985895 USD_per_million_tokens |
+| OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-12-02 | current | value: 3.276 USD_per_million_tokens |
 | OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-12-01 | current | value: 38535.731630109134 tokens_per_request |
 | OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-12-01 | current | value: 36639.758116988196 tokens_per_request |
 | PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-02 | current | downloads: 8991297 downloads |
@@ -50,21 +50,9 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- new_observation: developer_adoption/anthropic/anthropic
-- new_observation: developer_adoption/google/google-genai
-- new_observation: developer_adoption/google/google-generativeai
-- new_observation: developer_adoption/mistral/mistralai
-- new_observation: developer_adoption/openai/openai
-- new_observation: developer_adoption/qwen/dashscope
-- new_observation: openrouter_economics/completion_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/completion_tokens_per_request/all_models/7
-- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/7
 - new_observation: openrouter_economics/realized_market_average/all_models/7
 - new_observation: openrouter_economics/realized_sota_price/sota/7
 - new_observation: openrouter_economics/sota_median_list_price/sota/1
-- new_observation: openrouter_economics/total_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/total_tokens_per_request/all_models/7
 
 ## Excluded coverage
 
