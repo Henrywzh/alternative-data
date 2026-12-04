@@ -1,0 +1,24 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-04T11:09:36.517466Z",
+  "dataset_name": "fomc_history",
+  "run_id": "20261204T110936-98e34db9",
+  "created_at": "2026-12-04T11:10:02.090833Z",
+  "records": 31,
+  "columns": [
+    "date",
+    "hold_prob",
+    "hike_25",
+    "hike_50",
+    "cut_25",
+    "cut_50",
+    "hike_prob",
+    "cut_prob",
+    "event_id",
+    "meeting_date",
+    "slug",
+    "source",
+    "distribution_complete"
+  ],
+  "sha256": "2722874b634b0502c88763cf9e83428ad03469d81376e7b6bce3b31bf579c263"
+}
