@@ -5396,32 +5396,32 @@ def test_checks_do_not_flag_a_feed_that_is_merely_between_publications(tmp_path:
 
 
 def test_staleness_is_measured_per_feed_not_on_one_global_threshold(tmp_path: Path) -> None:
-    """A monthly feed two months behind is stale; a monthly feed one month behind is not.
+    """A monthly feed 96 days past period end is stale; 35 days is still fresh.
 
     A single day-count threshold cannot serve both a daily and a quarterly
     dataset, so the cadence comes from each dataset's own dates.
     """
     root = tmp_path / "data" / "normalized" / "openrouter"
     root.mkdir(parents=True)
-    now = pd.Timestamp.utcnow().normalize()
+    now = pd.Timestamp("2026-12-05", tz="UTC")
 
-    on_time = pd.date_range(end=now - pd.Timedelta(days=30), periods=12, freq="30D")
+    on_time = pd.date_range(end="2026-10-01", periods=12, freq="MS")
     _dated_frame("top_models", on_time.strftime("%Y-%m-%d").tolist(), "week_start_date").to_csv(
         root / "top_models.csv", index=False
     )
     checks = run_checks(
         load_domain_datasets("rankings", base_dir=tmp_path),
-        load_latest_manifest(base_dir=tmp_path), base_dir=tmp_path,
+        load_latest_manifest(base_dir=tmp_path), base_dir=tmp_path, now=now,
     )
     assert [c for c in checks if "stopped advancing" in c.title] == []
 
-    behind = pd.date_range(end=now - pd.Timedelta(days=95), periods=12, freq="30D")
+    behind = pd.date_range(end="2026-08-01", periods=12, freq="MS")
     _dated_frame("top_models", behind.strftime("%Y-%m-%d").tolist(), "week_start_date").to_csv(
         root / "top_models.csv", index=False
     )
     checks = run_checks(
         load_domain_datasets("rankings", base_dir=tmp_path),
-        load_latest_manifest(base_dir=tmp_path), base_dir=tmp_path,
+        load_latest_manifest(base_dir=tmp_path), base_dir=tmp_path, now=now,
     )
     assert [c.title for c in checks if "stopped advancing" in c.title] == [
         "top_models has stopped advancing"
