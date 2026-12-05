@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-04T23:16:16.635039Z · Status: **degraded**
+Generated: 2026-12-05T16:24:16.627004Z · Status: **degraded**
 
-Source commit: `9b044d49e03595246b973719445dc13aeb240221`
+Source commit: `ae880953c798c60f032493dcb651bfe9bfeae7c0`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,11 +39,6 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- quality_change: hk-labour-market/labour_demand_card
-- quality_change: hk-labour-market/labour_force_card
-- quality_change: hk-labour-market/wage_card
-- quality_change: hk-population-migration/mpfa_departure
-- quality_change: hk-transport/mtr_card
 
 ## Excluded coverage
 
