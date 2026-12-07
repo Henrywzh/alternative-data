@@ -1,7 +1,7 @@
 {
   "version": "asia-markets-freshness.v1",
-  "auditedAt": "2026-12-06T15:53:27.914814Z",
-  "asOf": "2026-12-06",
+  "auditedAt": "2026-12-07T11:11:02.304819Z",
+  "asOf": "2026-12-07",
   "status": "healthy",
   "requiredFailures": [],
   "checks": [
@@ -81,7 +81,7 @@
       "dataset": "kpi_northbound",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-04",
+      "expected_latest_period": "2026-12-05",
       "latest_observation": "2026-12-05",
       "notes": "Immigration passenger clearance is daily; allow a two-day publication/holiday lag."
     },
@@ -91,7 +91,7 @@
       "dataset": "consumer_council_oilprice",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-04",
+      "expected_latest_period": "2026-12-05",
       "latest_observation": "2026-12-06",
       "notes": "Consumer Council pump-price snapshot is fetched daily; allow a two-day publication lag."
     },
@@ -211,8 +211,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-02T02:28:07.190041Z",
-      "latest_observation": "2026-12-02T02:28:07.190041Z",
+      "expected_latest_period": "2026-12-07T11:03:56.859601Z",
+      "latest_observation": "2026-12-07T11:03:56.859601Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {

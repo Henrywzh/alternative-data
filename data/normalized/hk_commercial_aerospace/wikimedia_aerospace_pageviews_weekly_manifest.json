@@ -22,10 +22,10 @@
   ],
   "grain": "Curated Wikipedia aerospace page basket × agent × complete Monday-Sunday week",
   "history_start": "2015-06-29",
-  "history_end": "2026-11-23",
-  "records": 2384,
+  "history_end": "2026-11-30",
+  "records": 2388,
   "source_status": "live",
   "source_granularity": "daily",
   "caveat": "Weekly totals are derived from daily page loads; they are not unique people or domestic mainland-China demand.",
-  "fetched_at": "2026-12-02T02:33:00.323539+00:00"
+  "fetched_at": "2026-12-07T11:07:05.583131+00:00"
 }
