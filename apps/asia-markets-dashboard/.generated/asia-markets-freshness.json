@@ -1,7 +1,7 @@
 {
   "version": "asia-markets-freshness.v1",
-  "auditedAt": "2026-12-07T12:00:45.835639Z",
-  "asOf": "2026-12-07",
+  "auditedAt": "2026-12-08T18:35:58.366220Z",
+  "asOf": "2026-12-08",
   "status": "healthy",
   "requiredFailures": [],
   "checks": [
@@ -81,8 +81,8 @@
       "dataset": "kpi_northbound",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-05",
-      "latest_observation": "2026-12-05",
+      "expected_latest_period": "2026-12-06",
+      "latest_observation": "2026-12-07",
       "notes": "Immigration passenger clearance is daily; allow a two-day publication/holiday lag."
     },
     {
@@ -91,8 +91,8 @@
       "dataset": "consumer_council_oilprice",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-05",
-      "latest_observation": "2026-12-06",
+      "expected_latest_period": "2026-12-06",
+      "latest_observation": "2026-12-08",
       "notes": "Consumer Council pump-price snapshot is fetched daily; allow a two-day publication lag."
     },
     {
@@ -122,7 +122,7 @@
       "required": true,
       "status": "healthy",
       "expected_latest_period": "2026-09",
-      "latest_observation": "2026-09",
+      "latest_observation": "2026-10",
       "notes": "HKMA residential mortgage survey is monthly; a conservative two-month release gate is applied."
     },
     {
@@ -161,8 +161,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-06T15:43:27.720948Z",
-      "latest_observation": "2026-12-06T15:43:27.720948Z",
+      "expected_latest_period": "2026-12-08T18:25:58.411659Z",
+      "latest_observation": "2026-12-08T18:25:58.411659Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -171,8 +171,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-06T15:43:26.972058Z",
-      "latest_observation": "2026-12-06T15:43:26.972058Z",
+      "expected_latest_period": "2026-12-08T18:25:58.255571Z",
+      "latest_observation": "2026-12-08T18:25:58.255571Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -181,8 +181,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-06T15:43:28.161861Z",
-      "latest_observation": "2026-12-06T15:43:28.161861Z",
+      "expected_latest_period": "2026-12-08T18:25:58.322757Z",
+      "latest_observation": "2026-12-08T18:25:58.322757Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -191,8 +191,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-06T15:44:13.835385Z",
-      "latest_observation": "2026-12-06T15:44:13.835385Z",
+      "expected_latest_period": "2026-12-08T18:27:17.937782Z",
+      "latest_observation": "2026-12-08T18:27:17.937782Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -201,8 +201,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-06T15:43:28.349577Z",
-      "latest_observation": "2026-12-06T15:43:28.349577Z",
+      "expected_latest_period": "2026-12-08T18:25:58.624319Z",
+      "latest_observation": "2026-12-08T18:25:58.624319Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
@@ -221,8 +221,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-07T11:55:22Z",
-      "latest_observation": "2026-12-07T11:55:22Z",
+      "expected_latest_period": "2026-12-08T18:25:58Z",
+      "latest_observation": "2026-12-08T18:25:58Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     }
   ]
