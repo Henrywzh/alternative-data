@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-08T19:33:27.386592Z · Status: **degraded**
+Generated: 2026-12-09T22:29:22.182024Z · Status: **degraded**
 
-Source commit: `bf4b1ddaf64dd17a5c59cbff2892401f97870758`
+Source commit: `fc4b20a4c0e9ef0a27263923d3238c5b46f4a51d`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -16,7 +16,7 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | Hong Kong Real Estate Monitor | Rvd Price | 2026-10-01 | current (source_provisional) | latest: 319.0 index_points; period_change: -0.005921 fraction; year_change: 0.081723 fraction |
 | Hong Kong Real Estate Monitor | Rvd Rent | 2026-10-01 | current (source_provisional) | latest: 213.2 index_points; period_change: 0.004713 fraction; year_change: 0.066533 fraction |
 | HK Transport & Aviation Sector Monitor | Mtr | 2026-10-01 | current | latest: 173819.0 thousand_journeys; domestic_thousands: 140519.0 thousand_journeys; cross_boundary_thousands: 9963.0 thousand_journeys; hsr_thousands: 2938.0 thousand_journeys; recovery_vs_2019_pct: 0.089597 fraction |
-| HK Transport & Aviation Sector Monitor | Cathay | 2026-10-01 | current | latest: 2720195.0 passengers; load_factor_pct: 85.7 percent; hkia_passengers: 5513000.0 passengers; period_change: 0.108639 fraction; recovery_vs_2019_pct: -0.068393 fraction |
+| HK Transport & Aviation Sector Monitor | Cathay | 2026-10-01 | current (partial_metric_coverage) | latest: 2720195.0 passengers; load_factor_pct: 85.7 percent; hkia_passengers: 5513000.0 passengers; period_change: 0.108639 fraction; recovery_vs_2019_pct: None fraction |
 | HK Transport & Aviation Sector Monitor | Journeys | 2026-09-01 | current | kmb_k: 80439.675 thousand_journeys; total_k: 371720.02599999995 thousand_journeys; period_change: 0.028545 fraction |
 | HK Transport & Aviation Sector Monitor | Fleet | 2026-10-01 | current | total_registered: 651368.0 vehicles; ev_share_pct: 27.8044 percent; ev_share_change_pp: 0.1803 percentage_points |
 | HK Transport & Aviation Sector Monitor | Private Car First Reg | 2026-09-01 | current | total_first_reg: 2698.0 vehicles; electric_first_reg: 1316.0 vehicles; ev_share_pct: 48.7769 percent |
@@ -39,6 +39,7 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
+- revision: hk-transport/cathay_card
 
 ## Excluded coverage
 
