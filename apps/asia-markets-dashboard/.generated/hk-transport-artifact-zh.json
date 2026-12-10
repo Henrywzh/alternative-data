@@ -6,7 +6,7 @@
     "title": "香港交通与航空监测",
     "description": "港铁月度客运量（本地/跨境/高铁）、国泰航空及香港国际机场流量、六家中国上市航空公司客运与货运运营数据、运输署公共交通/私家车/电动车登记、C&SD跨境移动及传感器停车位占用率数据。",
     "sector": "hk-transport",
-    "generatedAt": "2026-12-09T20:58:49.072304Z",
+    "generatedAt": "2026-12-10T22:42:55.347406Z",
     "cards": [
       {
         "id": "mtr_card",
@@ -2054,7 +2054,7 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-09T20:58:49.072304Z",
+    "generatedAt": "2026-12-10T22:42:55.347406Z",
     "status": "ready",
     "datasets": {
       "kpi_mtr": [
@@ -2075,7 +2075,7 @@
           "hkia_passengers": 5513000,
           "hkia_movements": 34690,
           "period_change": 0.108639,
-          "recovery_vs_2019_pct": null,
+          "recovery_vs_2019_pct": -0.068393,
           "observation_date": "2026-10-01"
         }
       ],
@@ -6913,6 +6913,1868 @@
       ],
       "cathay_history": [
         {
+          "date": "2012-12-01 00:00:00",
+          "month": "2012-12",
+          "hkia_passengers": 4876305,
+          "hkia_aircraft_movements": 30799,
+          "hkia_freight_tonnes": 371983,
+          "cathay_passengers": 2520864,
+          "cathay_rpk_thousands": 8725036,
+          "cathay_ask_thousands": 10808557,
+          "cathay_passenger_load_factor_pct": 80.7,
+          "cathay_cargo_tonnes": 146897,
+          "cathay_aftk_thousands": 1261122,
+          "cathay_rftk_thousands": 849666,
+          "cathay_cargo_load_factor_pct": 67.4,
+          "cathay_atk_thousands": 2288995,
+          "cathay_flight_sectors": 6074,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2013-02-01 00:00:00",
+          "month": "2013-02",
+          "hkia_passengers": 4617181,
+          "hkia_aircraft_movements": 27680,
+          "hkia_freight_tonnes": 250390,
+          "cathay_passengers": 2340029,
+          "cathay_rpk_thousands": 7862365,
+          "cathay_ask_thousands": 9725310,
+          "cathay_passenger_load_factor_pct": 80.8,
+          "cathay_cargo_tonnes": 103752,
+          "cathay_aftk_thousands": 939089,
+          "cathay_rftk_thousands": 574027,
+          "cathay_cargo_load_factor_pct": 61.1,
+          "cathay_atk_thousands": 1863797,
+          "cathay_flight_sectors": 5450,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2013-05-01 00:00:00",
+          "month": "2013-05",
+          "hkia_passengers": 4663278,
+          "hkia_aircraft_movements": 31058,
+          "hkia_freight_tonnes": 338791,
+          "cathay_passengers": 2338703,
+          "cathay_rpk_thousands": 8379354,
+          "cathay_ask_thousands": 10602951,
+          "cathay_passenger_load_factor_pct": 79,
+          "cathay_cargo_tonnes": 121529,
+          "cathay_aftk_thousands": 1110046,
+          "cathay_rftk_thousands": 678723,
+          "cathay_cargo_load_factor_pct": 61.1,
+          "cathay_atk_thousands": 2118297,
+          "cathay_flight_sectors": 5939,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2013-06-01 00:00:00",
+          "month": "2013-06",
+          "hkia_passengers": 4955234,
+          "hkia_aircraft_movements": 30555,
+          "hkia_freight_tonnes": 336424,
+          "cathay_passengers": 2484683,
+          "cathay_rpk_thousands": 8787467,
+          "cathay_ask_thousands": 10353881,
+          "cathay_passenger_load_factor_pct": 84.9,
+          "cathay_cargo_tonnes": 122170,
+          "cathay_aftk_thousands": 1142697,
+          "cathay_rftk_thousands": 704619,
+          "cathay_cargo_load_factor_pct": 61.7,
+          "cathay_atk_thousands": 2127273,
+          "cathay_flight_sectors": 5846,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2013-07-01 00:00:00",
+          "month": "2013-07",
+          "hkia_passengers": 5354404,
+          "hkia_aircraft_movements": 32146,
+          "hkia_freight_tonnes": 341600,
+          "cathay_passengers": 2679193,
+          "cathay_rpk_thousands": 9374541,
+          "cathay_ask_thousands": 11025903,
+          "cathay_passenger_load_factor_pct": 85,
+          "cathay_cargo_tonnes": 122920,
+          "cathay_aftk_thousands": 1185840,
+          "cathay_rftk_thousands": 715127,
+          "cathay_cargo_load_factor_pct": 60.3,
+          "cathay_atk_thousands": 2234229,
+          "cathay_flight_sectors": 6175,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2013-08-01 00:00:00",
+          "month": "2013-08",
+          "hkia_passengers": 5549989,
+          "hkia_aircraft_movements": 32415,
+          "hkia_freight_tonnes": 336387,
+          "cathay_passengers": 2749582,
+          "cathay_rpk_thousands": 9576963,
+          "cathay_ask_thousands": 11046938,
+          "cathay_passenger_load_factor_pct": 86.7,
+          "cathay_cargo_tonnes": 122724,
+          "cathay_aftk_thousands": 1211402,
+          "cathay_rftk_thousands": 711629,
+          "cathay_cargo_load_factor_pct": 58.7,
+          "cathay_atk_thousands": 2261875,
+          "cathay_flight_sectors": 6197,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2013-12-01 00:00:00",
+          "month": "2013-12",
+          "hkia_passengers": 5203479,
+          "hkia_aircraft_movements": 32846,
+          "hkia_freight_tonnes": 375401,
+          "cathay_passengers": 2604115,
+          "cathay_rpk_thousands": 9188999,
+          "cathay_ask_thousands": 11158190,
+          "cathay_passenger_load_factor_pct": 82.4,
+          "cathay_cargo_tonnes": 139608,
+          "cathay_aftk_thousands": 1284397,
+          "cathay_rftk_thousands": 812592,
+          "cathay_cargo_load_factor_pct": 63.3,
+          "cathay_atk_thousands": 2345597,
+          "cathay_flight_sectors": 6344,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-01-01 00:00:00",
+          "month": "2014-01",
+          "hkia_passengers": 5091264,
+          "hkia_aircraft_movements": 32700,
+          "hkia_freight_tonnes": 350343,
+          "cathay_passengers": 2544259,
+          "cathay_rpk_thousands": 9232619,
+          "cathay_ask_thousands": 11070054,
+          "cathay_passenger_load_factor_pct": 83.4,
+          "cathay_cargo_tonnes": 130955,
+          "cathay_aftk_thousands": 1243371,
+          "cathay_rftk_thousands": 752767,
+          "cathay_cargo_load_factor_pct": 60.5,
+          "cathay_atk_thousands": 2296294,
+          "cathay_flight_sectors": 6281,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-02-01 00:00:00",
+          "month": "2014-02",
+          "hkia_passengers": 4726156,
+          "hkia_aircraft_movements": 28762,
+          "hkia_freight_tonnes": 247157,
+          "cathay_passengers": 2381020,
+          "cathay_rpk_thousands": 8211410,
+          "cathay_ask_thousands": 10021121,
+          "cathay_passenger_load_factor_pct": 81.9,
+          "cathay_cargo_tonnes": 101295,
+          "cathay_aftk_thousands": 925408,
+          "cathay_rftk_thousands": 548575,
+          "cathay_cargo_load_factor_pct": 59.3,
+          "cathay_atk_thousands": 1878299,
+          "cathay_flight_sectors": 5595,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-03-01 00:00:00",
+          "month": "2014-03",
+          "hkia_passengers": 5103001,
+          "hkia_aircraft_movements": 32459,
+          "hkia_freight_tonnes": 396689,
+          "cathay_passengers": 2600590,
+          "cathay_rpk_thousands": 9087367,
+          "cathay_ask_thousands": 11046510,
+          "cathay_passenger_load_factor_pct": 82.3,
+          "cathay_cargo_tonnes": 155352,
+          "cathay_aftk_thousands": 1360194,
+          "cathay_rftk_thousands": 907836,
+          "cathay_cargo_load_factor_pct": 66.7,
+          "cathay_atk_thousands": 2410679,
+          "cathay_flight_sectors": 6192,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-05-01 00:00:00",
+          "month": "2014-05",
+          "hkia_passengers": 5098781,
+          "hkia_aircraft_movements": 32731,
+          "hkia_freight_tonnes": 367224,
+          "cathay_passengers": 2594459,
+          "cathay_rpk_thousands": 9315326,
+          "cathay_ask_thousands": 11218579,
+          "cathay_passenger_load_factor_pct": 83,
+          "cathay_cargo_tonnes": 138448,
+          "cathay_aftk_thousands": 1265644,
+          "cathay_rftk_thousands": 797393,
+          "cathay_cargo_load_factor_pct": 63,
+          "cathay_atk_thousands": 2332496,
+          "cathay_flight_sectors": 6314,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-06-01 00:00:00",
+          "month": "2014-06",
+          "hkia_passengers": 5161358,
+          "hkia_aircraft_movements": 31771,
+          "hkia_freight_tonnes": 361494,
+          "cathay_passengers": 2611868,
+          "cathay_rpk_thousands": 9507234,
+          "cathay_ask_thousands": 11072700,
+          "cathay_passenger_load_factor_pct": 85.9,
+          "cathay_cargo_tonnes": 140444,
+          "cathay_aftk_thousands": 1259120,
+          "cathay_rftk_thousands": 817475,
+          "cathay_cargo_load_factor_pct": 64.9,
+          "cathay_atk_thousands": 2312076,
+          "cathay_flight_sectors": 6103,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-07-01 00:00:00",
+          "month": "2014-07",
+          "hkia_passengers": 5567930,
+          "hkia_aircraft_movements": 33291,
+          "hkia_freight_tonnes": 370176,
+          "cathay_passengers": 2792171,
+          "cathay_rpk_thousands": 9997266,
+          "cathay_ask_thousands": 11680468,
+          "cathay_passenger_load_factor_pct": 85.6,
+          "cathay_cargo_tonnes": 146745,
+          "cathay_aftk_thousands": 1335859,
+          "cathay_rftk_thousands": 864725,
+          "cathay_cargo_load_factor_pct": 64.7,
+          "cathay_atk_thousands": 2446435,
+          "cathay_flight_sectors": 6510,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-09-01 00:00:00",
+          "month": "2014-09",
+          "hkia_passengers": 5004561,
+          "hkia_aircraft_movements": 32016,
+          "hkia_freight_tonnes": 363868,
+          "cathay_passengers": 2489445,
+          "cathay_rpk_thousands": 9082966,
+          "cathay_ask_thousands": 11210123,
+          "cathay_passenger_load_factor_pct": 81,
+          "cathay_cargo_tonnes": 147307,
+          "cathay_aftk_thousands": 1348665,
+          "cathay_rftk_thousands": 839410,
+          "cathay_cargo_load_factor_pct": 62.2,
+          "cathay_atk_thousands": 2414655,
+          "cathay_flight_sectors": 6193,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2014-12-01 00:00:00",
+          "month": "2014-12",
+          "hkia_passengers": 5606479,
+          "hkia_aircraft_movements": 34259,
+          "hkia_freight_tonnes": 387310,
+          "cathay_passengers": 2773094,
+          "cathay_rpk_thousands": 9874982,
+          "cathay_ask_thousands": 11820975,
+          "cathay_passenger_load_factor_pct": 83.5,
+          "cathay_cargo_tonnes": 156603,
+          "cathay_aftk_thousands": 1369370,
+          "cathay_rftk_thousands": 934231,
+          "cathay_cargo_load_factor_pct": 68.2,
+          "cathay_atk_thousands": 2493603,
+          "cathay_flight_sectors": 6642,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-01-01 00:00:00",
+          "month": "2015-01",
+          "hkia_passengers": 5187954,
+          "hkia_aircraft_movements": 33391,
+          "hkia_freight_tonnes": 355762,
+          "cathay_passengers": 2612964,
+          "cathay_rpk_thousands": 9816684,
+          "cathay_ask_thousands": 11876449,
+          "cathay_passenger_load_factor_pct": 82.7,
+          "cathay_cargo_tonnes": 147275,
+          "cathay_aftk_thousands": 1354291,
+          "cathay_rftk_thousands": 858880,
+          "cathay_cargo_load_factor_pct": 63.4,
+          "cathay_atk_thousands": 2483741,
+          "cathay_flight_sectors": 6509,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-02-01 00:00:00",
+          "month": "2015-02",
+          "hkia_passengers": 5396943,
+          "hkia_aircraft_movements": 31206,
+          "hkia_freight_tonnes": 303024,
+          "cathay_passengers": 2675549,
+          "cathay_rpk_thousands": 9169869,
+          "cathay_ask_thousands": 10801044,
+          "cathay_passenger_load_factor_pct": 84.9,
+          "cathay_cargo_tonnes": 130467,
+          "cathay_aftk_thousands": 1161986,
+          "cathay_rftk_thousands": 761117,
+          "cathay_cargo_load_factor_pct": 65.5,
+          "cathay_atk_thousands": 2189060,
+          "cathay_flight_sectors": 6060,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-04-01 00:00:00",
+          "month": "2015-04",
+          "hkia_passengers": 5797372,
+          "hkia_aircraft_movements": 33727,
+          "hkia_freight_tonnes": 360613,
+          "cathay_passengers": 2912562,
+          "cathay_rpk_thousands": 10050866,
+          "cathay_ask_thousands": 11522897,
+          "cathay_passenger_load_factor_pct": 87.2,
+          "cathay_cargo_tonnes": 144579,
+          "cathay_aftk_thousands": 1357125,
+          "cathay_rftk_thousands": 848907,
+          "cathay_cargo_load_factor_pct": 62.6,
+          "cathay_atk_thousands": 2452684,
+          "cathay_flight_sectors": 6550,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-07-01 00:00:00",
+          "month": "2015-07",
+          "hkia_passengers": 5911842,
+          "hkia_aircraft_movements": 34198,
+          "hkia_freight_tonnes": 362866,
+          "cathay_passengers": 2984795,
+          "cathay_rpk_thousands": 10789397,
+          "cathay_ask_thousands": 12399240,
+          "cathay_passenger_load_factor_pct": 87,
+          "cathay_cargo_tonnes": 147545,
+          "cathay_aftk_thousands": 1418497,
+          "cathay_rftk_thousands": 877066,
+          "cathay_cargo_load_factor_pct": 61.8,
+          "cathay_atk_thousands": 2597390,
+          "cathay_flight_sectors": 6753,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-08-01 00:00:00",
+          "month": "2015-08",
+          "hkia_passengers": 6259702,
+          "hkia_aircraft_movements": 34888,
+          "hkia_freight_tonnes": 361018,
+          "cathay_passengers": 3091478,
+          "cathay_rpk_thousands": 11130977,
+          "cathay_ask_thousands": 12558154,
+          "cathay_passenger_load_factor_pct": 88.6,
+          "cathay_cargo_tonnes": 148109,
+          "cathay_aftk_thousands": 1420988,
+          "cathay_rftk_thousands": 861413,
+          "cathay_cargo_load_factor_pct": 60.6,
+          "cathay_atk_thousands": 2615025,
+          "cathay_flight_sectors": 6822,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-09-01 00:00:00",
+          "month": "2015-09",
+          "hkia_passengers": 5309227,
+          "hkia_aircraft_movements": 33096,
+          "hkia_freight_tonnes": 367615,
+          "cathay_passengers": 2632845,
+          "cathay_rpk_thousands": 9729611,
+          "cathay_ask_thousands": 11594776,
+          "cathay_passenger_load_factor_pct": 83.9,
+          "cathay_cargo_tonnes": 151358,
+          "cathay_aftk_thousands": 1389314,
+          "cathay_rftk_thousands": 867592,
+          "cathay_cargo_load_factor_pct": 62.4,
+          "cathay_atk_thousands": 2491883,
+          "cathay_flight_sectors": 6303,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-10-01 00:00:00",
+          "month": "2015-10",
+          "hkia_passengers": 5742875,
+          "hkia_aircraft_movements": 34815,
+          "hkia_freight_tonnes": 392133,
+          "cathay_passengers": 2843442,
+          "cathay_rpk_thousands": 10352018,
+          "cathay_ask_thousands": 12307735,
+          "cathay_passenger_load_factor_pct": 84.1,
+          "cathay_cargo_tonnes": 163733,
+          "cathay_aftk_thousands": 1436003,
+          "cathay_rftk_thousands": 954386,
+          "cathay_cargo_load_factor_pct": 66.5,
+          "cathay_atk_thousands": 2606206,
+          "cathay_flight_sectors": 6707,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2015-11-01 00:00:00",
+          "month": "2015-11",
+          "hkia_passengers": 5559318,
+          "hkia_aircraft_movements": 33988,
+          "hkia_freight_tonnes": 406937,
+          "cathay_passengers": 2778590,
+          "cathay_rpk_thousands": 9844913,
+          "cathay_ask_thousands": 11599726,
+          "cathay_passenger_load_factor_pct": 84.9,
+          "cathay_cargo_tonnes": 160120,
+          "cathay_aftk_thousands": 1442174,
+          "cathay_rftk_thousands": 966656,
+          "cathay_cargo_load_factor_pct": 67,
+          "cathay_atk_thousands": 2545196,
+          "cathay_flight_sectors": 6441,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-01-01 00:00:00",
+          "month": "2016-01",
+          "hkia_passengers": 5880165,
+          "hkia_aircraft_movements": 35221,
+          "hkia_freight_tonnes": 360838,
+          "cathay_passengers": 2897890,
+          "cathay_rpk_thousands": 10811995,
+          "cathay_ask_thousands": 12574463,
+          "cathay_passenger_load_factor_pct": 86,
+          "cathay_cargo_tonnes": 147690,
+          "cathay_aftk_thousands": 1386291,
+          "cathay_rftk_thousands": 854218,
+          "cathay_cargo_load_factor_pct": 61.6,
+          "cathay_atk_thousands": 2582263,
+          "cathay_flight_sectors": 6724,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-02-01 00:00:00",
+          "month": "2016-02",
+          "hkia_passengers": 5661450,
+          "hkia_aircraft_movements": 32624,
+          "hkia_freight_tonnes": 257664,
+          "cathay_passengers": 2746629,
+          "cathay_rpk_thousands": 9660521,
+          "cathay_ask_thousands": 11728128,
+          "cathay_passenger_load_factor_pct": 82.4,
+          "cathay_cargo_tonnes": 117299,
+          "cathay_aftk_thousands": 1174771,
+          "cathay_rftk_thousands": 681869,
+          "cathay_cargo_load_factor_pct": 58,
+          "cathay_atk_thousands": 2289880,
+          "cathay_flight_sectors": 6338,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-03-01 00:00:00",
+          "month": "2016-03",
+          "hkia_passengers": 5975172,
+          "hkia_aircraft_movements": 35082,
+          "hkia_freight_tonnes": 367516,
+          "cathay_passengers": 2960915,
+          "cathay_rpk_thousands": 10318339,
+          "cathay_ask_thousands": 12291864,
+          "cathay_passenger_load_factor_pct": 83.9,
+          "cathay_cargo_tonnes": 157006,
+          "cathay_aftk_thousands": 1414529,
+          "cathay_rftk_thousands": 891344,
+          "cathay_cargo_load_factor_pct": 63,
+          "cathay_atk_thousands": 2583276,
+          "cathay_flight_sectors": 6749,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-04-01 00:00:00",
+          "month": "2016-04",
+          "hkia_passengers": 5882218,
+          "hkia_aircraft_movements": 33692,
+          "hkia_freight_tonnes": 365565,
+          "cathay_passengers": 2909534,
+          "cathay_rpk_thousands": 10017301,
+          "cathay_ask_thousands": 11796619,
+          "cathay_passenger_load_factor_pct": 84.9,
+          "cathay_cargo_tonnes": 147643,
+          "cathay_aftk_thousands": 1345685,
+          "cathay_rftk_thousands": 853995,
+          "cathay_cargo_load_factor_pct": 63.5,
+          "cathay_atk_thousands": 2467298,
+          "cathay_flight_sectors": 6478,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-05-01 00:00:00",
+          "month": "2016-05",
+          "hkia_passengers": 5797638,
+          "hkia_aircraft_movements": 34383,
+          "hkia_freight_tonnes": 362264,
+          "cathay_passengers": 2862680,
+          "cathay_rpk_thousands": 10177766,
+          "cathay_ask_thousands": 12118716,
+          "cathay_passenger_load_factor_pct": 84,
+          "cathay_cargo_tonnes": 145102,
+          "cathay_aftk_thousands": 1338976,
+          "cathay_rftk_thousands": 832716,
+          "cathay_cargo_load_factor_pct": 62.2,
+          "cathay_atk_thousands": 2491252,
+          "cathay_flight_sectors": 6559,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-06-01 00:00:00",
+          "month": "2016-06",
+          "hkia_passengers": 5839152,
+          "hkia_aircraft_movements": 33781,
+          "hkia_freight_tonnes": 367972,
+          "cathay_passengers": 2870943,
+          "cathay_rpk_thousands": 10381627,
+          "cathay_ask_thousands": 12136720,
+          "cathay_passenger_load_factor_pct": 85.5,
+          "cathay_cargo_tonnes": 151130,
+          "cathay_aftk_thousands": 1360888,
+          "cathay_rftk_thousands": 875654,
+          "cathay_cargo_load_factor_pct": 64.3,
+          "cathay_atk_thousands": 2514891,
+          "cathay_flight_sectors": 6477,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-07-01 00:00:00",
+          "month": "2016-07",
+          "hkia_passengers": 6272862,
+          "hkia_aircraft_movements": 35211,
+          "hkia_freight_tonnes": 380154,
+          "cathay_passengers": 3070815,
+          "cathay_rpk_thousands": 11067866,
+          "cathay_ask_thousands": 12723458,
+          "cathay_passenger_load_factor_pct": 87,
+          "cathay_cargo_tonnes": 158022,
+          "cathay_aftk_thousands": 1435009,
+          "cathay_rftk_thousands": 928329,
+          "cathay_cargo_load_factor_pct": 64.7,
+          "cathay_atk_thousands": 2644617,
+          "cathay_flight_sectors": 6821,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-09-01 00:00:00",
+          "month": "2016-09",
+          "hkia_passengers": 5461720,
+          "hkia_aircraft_movements": 33878,
+          "hkia_freight_tonnes": 394182,
+          "cathay_passengers": 2672694,
+          "cathay_rpk_thousands": 9915000,
+          "cathay_ask_thousands": 11900705,
+          "cathay_passenger_load_factor_pct": 83.3,
+          "cathay_cargo_tonnes": 162116,
+          "cathay_aftk_thousands": 1419469,
+          "cathay_rftk_thousands": 922409,
+          "cathay_cargo_load_factor_pct": 65,
+          "cathay_atk_thousands": 2551098,
+          "cathay_flight_sectors": 6434,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-11-01 00:00:00",
+          "month": "2016-11",
+          "hkia_passengers": 5369716,
+          "hkia_aircraft_movements": 32603,
+          "hkia_freight_tonnes": 436075,
+          "cathay_passengers": 2636525,
+          "cathay_rpk_thousands": 9459449,
+          "cathay_ask_thousands": 11328962,
+          "cathay_passenger_load_factor_pct": 83.5,
+          "cathay_cargo_tonnes": 167520,
+          "cathay_aftk_thousands": 1415148,
+          "cathay_rftk_thousands": 964393,
+          "cathay_cargo_load_factor_pct": 68.1,
+          "cathay_atk_thousands": 2492368,
+          "cathay_flight_sectors": 6128,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2016-12-01 00:00:00",
+          "month": "2016-12",
+          "hkia_passengers": 6120966,
+          "hkia_aircraft_movements": 35666,
+          "hkia_freight_tonnes": 434507,
+          "cathay_passengers": 2958925,
+          "cathay_rpk_thousands": 10793824,
+          "cathay_ask_thousands": 12693382,
+          "cathay_passenger_load_factor_pct": 85,
+          "cathay_cargo_tonnes": 174415,
+          "cathay_aftk_thousands": 1452900,
+          "cathay_rftk_thousands": 1010258,
+          "cathay_cargo_load_factor_pct": 69.5,
+          "cathay_atk_thousands": 2659911,
+          "cathay_flight_sectors": 6811,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2017-01-01 00:00:00",
+          "month": "2017-01",
+          "hkia_passengers": 6155370,
+          "hkia_aircraft_movements": 35314,
+          "hkia_freight_tonnes": 373232,
+          "cathay_passengers": 2966845,
+          "cathay_rpk_thousands": 11018892,
+          "cathay_ask_thousands": 12741323,
+          "cathay_passenger_load_factor_pct": 86.5,
+          "cathay_cargo_tonnes": 151133,
+          "cathay_aftk_thousands": 1393594,
+          "cathay_rftk_thousands": 862953,
+          "cathay_cargo_load_factor_pct": 61.9,
+          "cathay_atk_thousands": 2605328,
+          "cathay_flight_sectors": 6807,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2017-02-01 00:00:00",
+          "month": "2017-02",
+          "hkia_passengers": 5457920,
+          "hkia_aircraft_movements": 31242,
+          "hkia_freight_tonnes": 294355,
+          "cathay_passengers": 2681050,
+          "cathay_rpk_thousands": 9481241,
+          "cathay_ask_thousands": 11374142,
+          "cathay_passenger_load_factor_pct": 83.4,
+          "cathay_cargo_tonnes": 137674,
+          "cathay_aftk_thousands": 1189317,
+          "cathay_rftk_thousands": 763545,
+          "cathay_cargo_load_factor_pct": 64.2,
+          "cathay_atk_thousands": 2270666,
+          "cathay_flight_sectors": 6113,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2017-05-01 00:00:00",
+          "month": "2017-05",
+          "hkia_passengers": 5949627,
+          "hkia_aircraft_movements": 35431,
+          "hkia_freight_tonnes": 408759,
+          "cathay_passengers": 2849475,
+          "cathay_rpk_thousands": 10356585,
+          "cathay_ask_thousands": 12302168,
+          "cathay_passenger_load_factor_pct": 84.2,
+          "cathay_cargo_tonnes": 161743,
+          "cathay_aftk_thousands": 1355074,
+          "cathay_rftk_thousands": 899077,
+          "cathay_cargo_load_factor_pct": 66.3,
+          "cathay_atk_thousands": 2524796,
+          "cathay_flight_sectors": 6642,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2017-06-01 00:00:00",
+          "month": "2017-06",
+          "hkia_passengers": 5866577,
+          "hkia_aircraft_movements": 34596,
+          "hkia_freight_tonnes": 410240,
+          "cathay_passengers": 2809992,
+          "cathay_rpk_thousands": 10487156,
+          "cathay_ask_thousands": 12327267,
+          "cathay_passenger_load_factor_pct": 85.1,
+          "cathay_cargo_tonnes": 170476,
+          "cathay_aftk_thousands": 1426487,
+          "cathay_rftk_thousands": 974353,
+          "cathay_cargo_load_factor_pct": 68.3,
+          "cathay_atk_thousands": 2598621,
+          "cathay_flight_sectors": 6537,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2017-08-01 00:00:00",
+          "month": "2017-08",
+          "hkia_passengers": 6467795,
+          "hkia_aircraft_movements": 35601,
+          "hkia_freight_tonnes": 411840,
+          "cathay_passengers": 3079949,
+          "cathay_rpk_thousands": 11264978,
+          "cathay_ask_thousands": 13056610,
+          "cathay_passenger_load_factor_pct": 86.3,
+          "cathay_cargo_tonnes": 172253,
+          "cathay_aftk_thousands": 1487172,
+          "cathay_rftk_thousands": 974471,
+          "cathay_cargo_load_factor_pct": 65.5,
+          "cathay_atk_thousands": 2728671,
+          "cathay_flight_sectors": 6830,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2017-12-01 00:00:00",
+          "month": "2017-12",
+          "hkia_passengers": 6387480,
+          "hkia_aircraft_movements": 36648,
+          "hkia_freight_tonnes": 461550,
+          "cathay_passengers": 3051564,
+          "cathay_rpk_thousands": 11176191,
+          "cathay_ask_thousands": 13209584,
+          "cathay_passenger_load_factor_pct": 84.6,
+          "cathay_cargo_tonnes": 192190,
+          "cathay_aftk_thousands": 1535346,
+          "cathay_rftk_thousands": 1103297,
+          "cathay_cargo_load_factor_pct": 71.9,
+          "cathay_atk_thousands": 2791413,
+          "cathay_flight_sectors": 6979,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-01-01 00:00:00",
+          "month": "2018-01",
+          "hkia_passengers": 6091329,
+          "hkia_aircraft_movements": 36008,
+          "hkia_freight_tonnes": 409419,
+          "cathay_passengers": 2911355,
+          "cathay_rpk_thousands": 11007372,
+          "cathay_ask_thousands": 13070796,
+          "cathay_passenger_load_factor_pct": 84.2,
+          "cathay_cargo_tonnes": 172622,
+          "cathay_aftk_thousands": 1457391,
+          "cathay_rftk_thousands": 953845,
+          "cathay_cargo_load_factor_pct": 65.4,
+          "cathay_atk_thousands": 2701031,
+          "cathay_flight_sectors": 6878,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-02-01 00:00:00",
+          "month": "2018-02",
+          "hkia_passengers": 5801539,
+          "hkia_aircraft_movements": 32333,
+          "hkia_freight_tonnes": 313932,
+          "cathay_passengers": 2804793,
+          "cathay_rpk_thousands": 10026960,
+          "cathay_ask_thousands": 11926392,
+          "cathay_passenger_load_factor_pct": 84.1,
+          "cathay_cargo_tonnes": 145800,
+          "cathay_aftk_thousands": 1258078,
+          "cathay_rftk_thousands": 826640,
+          "cathay_cargo_load_factor_pct": 65.7,
+          "cathay_atk_thousands": 2392057,
+          "cathay_flight_sectors": 6319,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-03-01 00:00:00",
+          "month": "2018-03",
+          "hkia_passengers": 6368624,
+          "hkia_aircraft_movements": 36252,
+          "hkia_freight_tonnes": 421741,
+          "cathay_passengers": 3034883,
+          "cathay_rpk_thousands": 10932831,
+          "cathay_ask_thousands": 12832998,
+          "cathay_passenger_load_factor_pct": 85.2,
+          "cathay_cargo_tonnes": 189911,
+          "cathay_aftk_thousands": 1525512,
+          "cathay_rftk_thousands": 1078187,
+          "cathay_cargo_load_factor_pct": 70.7,
+          "cathay_atk_thousands": 2745765,
+          "cathay_flight_sectors": 6963,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-05-01 00:00:00",
+          "month": "2018-05",
+          "hkia_passengers": 6013917,
+          "hkia_aircraft_movements": 35998,
+          "hkia_freight_tonnes": 428271,
+          "cathay_passengers": 2827634,
+          "cathay_rpk_thousands": 10380791,
+          "cathay_ask_thousands": 12662581,
+          "cathay_passenger_load_factor_pct": 82,
+          "cathay_cargo_tonnes": 175074,
+          "cathay_aftk_thousands": 1407234,
+          "cathay_rftk_thousands": 965348,
+          "cathay_cargo_load_factor_pct": 68.6,
+          "cathay_atk_thousands": 2611122,
+          "cathay_flight_sectors": 6779,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-06-01 00:00:00",
+          "month": "2018-06",
+          "hkia_passengers": 6181287,
+          "hkia_aircraft_movements": 35340,
+          "hkia_freight_tonnes": 416010,
+          "cathay_passengers": 2925385,
+          "cathay_rpk_thousands": 10908153,
+          "cathay_ask_thousands": 12794574,
+          "cathay_passenger_load_factor_pct": 85.3,
+          "cathay_cargo_tonnes": 180354,
+          "cathay_aftk_thousands": 1455599,
+          "cathay_rftk_thousands": 1027726,
+          "cathay_cargo_load_factor_pct": 70.6,
+          "cathay_atk_thousands": 2672040,
+          "cathay_flight_sectors": 6722,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-08-01 00:00:00",
+          "month": "2018-08",
+          "hkia_passengers": 6817626,
+          "hkia_aircraft_movements": 36966,
+          "hkia_freight_tonnes": 423345,
+          "cathay_passengers": 3278481,
+          "cathay_rpk_thousands": 11924629,
+          "cathay_ask_thousands": 13690681,
+          "cathay_passenger_load_factor_pct": 87.1,
+          "cathay_cargo_tonnes": 187644,
+          "cathay_aftk_thousands": 1529492,
+          "cathay_rftk_thousands": 1046684,
+          "cathay_cargo_load_factor_pct": 68.4,
+          "cathay_atk_thousands": 2831067,
+          "cathay_flight_sectors": 7136,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-10-01 00:00:00",
+          "month": "2018-10",
+          "hkia_passengers": 6150479,
+          "hkia_aircraft_movements": 36516,
+          "hkia_freight_tonnes": 443681,
+          "cathay_passengers": 2950532,
+          "cathay_rpk_thousands": 10923474,
+          "cathay_ask_thousands": 13390172,
+          "cathay_passenger_load_factor_pct": 81.6,
+          "cathay_cargo_tonnes": 192522,
+          "cathay_aftk_thousands": 1534925,
+          "cathay_rftk_thousands": 1080578,
+          "cathay_cargo_load_factor_pct": 70.4,
+          "cathay_atk_thousands": 2807844,
+          "cathay_flight_sectors": 6976,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-11-01 00:00:00",
+          "month": "2018-11",
+          "hkia_passengers": 5977857,
+          "hkia_aircraft_movements": 35451,
+          "hkia_freight_tonnes": 455381,
+          "cathay_passengers": 2883056,
+          "cathay_rpk_thousands": 10485790,
+          "cathay_ask_thousands": 12593062,
+          "cathay_passenger_load_factor_pct": 83.3,
+          "cathay_cargo_tonnes": 185135,
+          "cathay_aftk_thousands": 1512205,
+          "cathay_rftk_thousands": 1060413,
+          "cathay_cargo_load_factor_pct": 70.1,
+          "cathay_atk_thousands": 2709477,
+          "cathay_flight_sectors": 6607,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2018-12-01 00:00:00",
+          "month": "2018-12",
+          "hkia_passengers": 6508855,
+          "hkia_aircraft_movements": 37104,
+          "hkia_freight_tonnes": 438223,
+          "cathay_passengers": 3105829,
+          "cathay_rpk_thousands": 11720855,
+          "cathay_ask_thousands": 13978669,
+          "cathay_passenger_load_factor_pct": 83.8,
+          "cathay_cargo_tonnes": 182863,
+          "cathay_aftk_thousands": 1534617,
+          "cathay_rftk_thousands": 1038623,
+          "cathay_cargo_load_factor_pct": 67.7,
+          "cathay_atk_thousands": 2863609,
+          "cathay_flight_sectors": 7135,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-03-01 00:00:00",
+          "month": "2019-03",
+          "hkia_passengers": 6396906,
+          "hkia_aircraft_movements": 36752,
+          "hkia_freight_tonnes": 422207,
+          "cathay_passengers": 3111270,
+          "cathay_rpk_thousands": 11295302,
+          "cathay_ask_thousands": 13461313,
+          "cathay_passenger_load_factor_pct": 83.9,
+          "cathay_cargo_tonnes": 185156,
+          "cathay_aftk_thousands": 1529800,
+          "cathay_rftk_thousands": 1047351,
+          "cathay_cargo_load_factor_pct": 68.5,
+          "cathay_atk_thousands": 2809609,
+          "cathay_flight_sectors": 6961,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-05-01 00:00:00",
+          "month": "2019-05",
+          "hkia_passengers": 6209935,
+          "hkia_aircraft_movements": 36313,
+          "hkia_freight_tonnes": 395742,
+          "cathay_passengers": 2961491,
+          "cathay_rpk_thousands": 11190050,
+          "cathay_ask_thousands": 13495182,
+          "cathay_passenger_load_factor_pct": 82.9,
+          "cathay_cargo_tonnes": 168270,
+          "cathay_aftk_thousands": 1471533,
+          "cathay_rftk_thousands": 940209,
+          "cathay_cargo_load_factor_pct": 63.9,
+          "cathay_atk_thousands": 2754451,
+          "cathay_flight_sectors": 6912,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-06-01 00:00:00",
+          "month": "2019-06",
+          "hkia_passengers": 6319690,
+          "hkia_aircraft_movements": 35300,
+          "hkia_freight_tonnes": 379142,
+          "cathay_passengers": 3100132,
+          "cathay_rpk_thousands": 11900997,
+          "cathay_ask_thousands": 13731593,
+          "cathay_passenger_load_factor_pct": 86.7,
+          "cathay_cargo_tonnes": 163977,
+          "cathay_aftk_thousands": 1477548,
+          "cathay_rftk_thousands": 928056,
+          "cathay_cargo_load_factor_pct": 62.8,
+          "cathay_atk_thousands": 2783021,
+          "cathay_flight_sectors": 6820,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-08-01 00:00:00",
+          "month": "2019-08",
+          "hkia_passengers": 5965755,
+          "hkia_aircraft_movements": 35677,
+          "hkia_freight_tonnes": 378339,
+          "cathay_passengers": 2906954,
+          "cathay_rpk_thousands": 11501041,
+          "cathay_ask_thousands": 14392234,
+          "cathay_passenger_load_factor_pct": 79.9,
+          "cathay_cargo_tonnes": 161394,
+          "cathay_aftk_thousands": 1520626,
+          "cathay_rftk_thousands": 925497,
+          "cathay_cargo_load_factor_pct": 60.9,
+          "cathay_atk_thousands": 2888880,
+          "cathay_flight_sectors": 6877,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-10-01 00:00:00",
+          "month": "2019-10",
+          "hkia_passengers": 5352883,
+          "hkia_aircraft_movements": 34339,
+          "hkia_freight_tonnes": 419228,
+          "cathay_passengers": 2740830,
+          "cathay_rpk_thousands": 10633529,
+          "cathay_ask_thousands": 13709615,
+          "cathay_passenger_load_factor_pct": 77.6,
+          "cathay_cargo_tonnes": 183119,
+          "cathay_aftk_thousands": 1496317,
+          "cathay_rftk_thousands": 1017110,
+          "cathay_cargo_load_factor_pct": 68,
+          "cathay_atk_thousands": 2799545,
+          "cathay_flight_sectors": 6777,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-11-01 00:00:00",
+          "month": "2019-11",
+          "hkia_passengers": 5013922,
+          "hkia_aircraft_movements": 32528,
+          "hkia_freight_tonnes": 439538,
+          "cathay_passengers": 2623764,
+          "cathay_rpk_thousands": 9934989,
+          "cathay_ask_thousands": 12409574,
+          "cathay_passenger_load_factor_pct": 80.1,
+          "cathay_cargo_tonnes": 177964,
+          "cathay_aftk_thousands": 1455051,
+          "cathay_rftk_thousands": 998641,
+          "cathay_cargo_load_factor_pct": 68.6,
+          "cathay_atk_thousands": 2634740,
+          "cathay_flight_sectors": 6227,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2019-12-01 00:00:00",
+          "month": "2019-12",
+          "hkia_passengers": 5699997,
+          "hkia_aircraft_movements": 33999,
+          "hkia_freight_tonnes": 433062,
+          "cathay_passengers": 2994830,
+          "cathay_rpk_thousands": 11721757,
+          "cathay_ask_thousands": 13795313,
+          "cathay_passenger_load_factor_pct": 85,
+          "cathay_cargo_tonnes": 177561,
+          "cathay_aftk_thousands": 1475946,
+          "cathay_rftk_thousands": 979537,
+          "cathay_cargo_load_factor_pct": 66.4,
+          "cathay_atk_thousands": 2787461,
+          "cathay_flight_sectors": 6663,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2020-01-01 00:00:00",
+          "month": "2020-01",
+          "hkia_passengers": 5701788,
+          "hkia_aircraft_movements": 33226,
+          "hkia_freight_tonnes": 351348,
+          "cathay_passengers": 3010012,
+          "cathay_rpk_thousands": 11830575,
+          "cathay_ask_thousands": 13962739,
+          "cathay_passenger_load_factor_pct": 84.7,
+          "cathay_cargo_tonnes": 151964,
+          "cathay_aftk_thousands": 1422019,
+          "cathay_rftk_thousands": 855433,
+          "cathay_cargo_load_factor_pct": 60.2,
+          "cathay_atk_thousands": 2749499,
+          "cathay_flight_sectors": 6649,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2020-02-01 00:00:00",
+          "month": "2020-02",
+          "hkia_passengers": 1877718,
+          "hkia_aircraft_movements": 18021,
+          "hkia_freight_tonnes": 246544,
+          "cathay_passengers": 1008644,
+          "cathay_rpk_thousands": 4735301,
+          "cathay_ask_thousands": 8924428,
+          "cathay_passenger_load_factor_pct": 53.1,
+          "cathay_cargo_tonnes": 118711,
+          "cathay_aftk_thousands": 1048778,
+          "cathay_rftk_thousands": 698019,
+          "cathay_cargo_load_factor_pct": 66.6,
+          "cathay_atk_thousands": 1897104,
+          "cathay_flight_sectors": 3539,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2020-03-01 00:00:00",
+          "month": "2020-03",
+          "hkia_passengers": 575825,
+          "hkia_aircraft_movements": 12135,
+          "hkia_freight_tonnes": 374661,
+          "cathay_passengers": 311128,
+          "cathay_rpk_thousands": 1776537,
+          "cathay_ask_thousands": 3605276,
+          "cathay_passenger_load_factor_pct": 49.3,
+          "cathay_cargo_tonnes": 119277,
+          "cathay_aftk_thousands": 960608,
+          "cathay_rftk_thousands": 743757,
+          "cathay_cargo_load_factor_pct": 77.4,
+          "cathay_atk_thousands": 1303498,
+          "cathay_flight_sectors": 1858,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2020-04-01 00:00:00",
+          "month": "2020-04",
+          "hkia_passengers": 31739,
+          "hkia_aircraft_movements": 9441,
+          "hkia_freight_tonnes": 334557,
+          "cathay_passengers": 13729,
+          "cathay_rpk_thousands": 79799,
+          "cathay_ask_thousands": 368344,
+          "cathay_passenger_load_factor_pct": 21.7,
+          "cathay_cargo_tonnes": 84634,
+          "cathay_aftk_thousands": 811393,
+          "cathay_rftk_thousands": 568988,
+          "cathay_cargo_load_factor_pct": 70.1,
+          "cathay_atk_thousands": 846422,
+          "cathay_flight_sectors": 1121,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-03-01 00:00:00",
+          "month": "2021-03",
+          "hkia_passengers": 58245,
+          "hkia_aircraft_movements": 10645,
+          "hkia_freight_tonnes": 393498,
+          "cathay_passengers": 18539,
+          "cathay_rpk_thousands": 76921,
+          "cathay_ask_thousands": 362075,
+          "cathay_passenger_load_factor_pct": 21.2,
+          "cathay_cargo_tonnes": 83329,
+          "cathay_aftk_thousands": 582431,
+          "cathay_rftk_thousands": 503057,
+          "cathay_cargo_load_factor_pct": 86.4,
+          "cathay_atk_thousands": 616888,
+          "cathay_flight_sectors": 961,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-04-01 00:00:00",
+          "month": "2021-04",
+          "hkia_passengers": 60166,
+          "hkia_aircraft_movements": 10379,
+          "hkia_freight_tonnes": 383010,
+          "cathay_passengers": 22404,
+          "cathay_rpk_thousands": 105830,
+          "cathay_ask_thousands": 437780,
+          "cathay_passenger_load_factor_pct": 24.2,
+          "cathay_cargo_tonnes": 73113,
+          "cathay_aftk_thousands": 474008,
+          "cathay_rftk_thousands": 393333,
+          "cathay_cargo_load_factor_pct": 83,
+          "cathay_atk_thousands": 515661,
+          "cathay_flight_sectors": 840,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-05-01 00:00:00",
+          "month": "2021-05",
+          "hkia_passengers": 59410,
+          "hkia_aircraft_movements": 10871,
+          "hkia_freight_tonnes": 401287,
+          "cathay_passengers": 24006,
+          "cathay_rpk_thousands": 124644,
+          "cathay_ask_thousands": 466599,
+          "cathay_passenger_load_factor_pct": 26.7,
+          "cathay_cargo_tonnes": 92394,
+          "cathay_aftk_thousands": 689470,
+          "cathay_rftk_thousands": 558458,
+          "cathay_cargo_load_factor_pct": 81,
+          "cathay_atk_thousands": 733882,
+          "cathay_flight_sectors": 997,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-06-01 00:00:00",
+          "month": "2021-06",
+          "hkia_passengers": 83280,
+          "hkia_aircraft_movements": 11046,
+          "hkia_freight_tonnes": 396395,
+          "cathay_passengers": 40651,
+          "cathay_rpk_thousands": 233940,
+          "cathay_ask_thousands": 1076876,
+          "cathay_passenger_load_factor_pct": 21.7,
+          "cathay_cargo_tonnes": 109423,
+          "cathay_aftk_thousands": 821730,
+          "cathay_rftk_thousands": 661906,
+          "cathay_cargo_load_factor_pct": 80.6,
+          "cathay_atk_thousands": 924215,
+          "cathay_flight_sectors": 1352,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-07-01 00:00:00",
+          "month": "2021-07",
+          "hkia_passengers": 111593,
+          "hkia_aircraft_movements": 11848,
+          "hkia_freight_tonnes": 416111,
+          "cathay_passengers": 54092,
+          "cathay_rpk_thousands": 297879,
+          "cathay_ask_thousands": 1043681,
+          "cathay_passenger_load_factor_pct": 28.5,
+          "cathay_cargo_tonnes": 121600,
+          "cathay_aftk_thousands": 921492,
+          "cathay_rftk_thousands": 753812,
+          "cathay_cargo_load_factor_pct": 81.8,
+          "cathay_atk_thousands": 1020894,
+          "cathay_flight_sectors": 1592,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-08-01 00:00:00",
+          "month": "2021-08",
+          "hkia_passengers": 221412,
+          "hkia_aircraft_movements": 12839,
+          "hkia_freight_tonnes": 425290,
+          "cathay_passengers": 135353,
+          "cathay_rpk_thousands": 877057,
+          "cathay_ask_thousands": 1891764,
+          "cathay_passenger_load_factor_pct": 46.4,
+          "cathay_cargo_tonnes": 124278,
+          "cathay_aftk_thousands": 1007351,
+          "cathay_rftk_thousands": 783031,
+          "cathay_cargo_load_factor_pct": 77.7,
+          "cathay_atk_thousands": 1187577,
+          "cathay_flight_sectors": 1844,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-09-01 00:00:00",
+          "month": "2021-09",
+          "hkia_passengers": 225641,
+          "hkia_aircraft_movements": 13931,
+          "hkia_freight_tonnes": 452026,
+          "cathay_passengers": 131774,
+          "cathay_rpk_thousands": 780461,
+          "cathay_ask_thousands": 1704768,
+          "cathay_passenger_load_factor_pct": 45.8,
+          "cathay_cargo_tonnes": 130997,
+          "cathay_aftk_thousands": 1033340,
+          "cathay_rftk_thousands": 823088,
+          "cathay_cargo_load_factor_pct": 79.7,
+          "cathay_atk_thousands": 1196002,
+          "cathay_flight_sectors": 1996,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-10-01 00:00:00",
+          "month": "2021-10",
+          "hkia_passengers": 137776,
+          "hkia_aircraft_movements": 14001,
+          "hkia_freight_tonnes": 458326,
+          "cathay_passengers": 76430,
+          "cathay_rpk_thousands": 409797,
+          "cathay_ask_thousands": 1383448,
+          "cathay_passenger_load_factor_pct": 29.6,
+          "cathay_cargo_tonnes": 136949,
+          "cathay_aftk_thousands": 1043581,
+          "cathay_rftk_thousands": 865226,
+          "cathay_cargo_load_factor_pct": 82.9,
+          "cathay_atk_thousands": 1175412,
+          "cathay_flight_sectors": 2041,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-11-01 00:00:00",
+          "month": "2021-11",
+          "hkia_passengers": 118705,
+          "hkia_aircraft_movements": 14872,
+          "hkia_freight_tonnes": 473866,
+          "cathay_passengers": 70047,
+          "cathay_rpk_thousands": 393162,
+          "cathay_ask_thousands": 1467977,
+          "cathay_passenger_load_factor_pct": 26.8,
+          "cathay_cargo_tonnes": 135350,
+          "cathay_aftk_thousands": 1039477,
+          "cathay_rftk_thousands": 858515,
+          "cathay_cargo_load_factor_pct": 82.6,
+          "cathay_atk_thousands": 1179285,
+          "cathay_flight_sectors": 2106,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2021-12-01 00:00:00",
+          "month": "2021-12",
+          "hkia_passengers": 149826,
+          "hkia_aircraft_movements": 14506,
+          "hkia_freight_tonnes": 472635,
+          "cathay_passengers": 92219,
+          "cathay_rpk_thousands": 574024,
+          "cathay_ask_thousands": 1568841,
+          "cathay_passenger_load_factor_pct": 36.6,
+          "cathay_cargo_tonnes": 134691,
+          "cathay_aftk_thousands": 990863,
+          "cathay_rftk_thousands": 835068,
+          "cathay_cargo_load_factor_pct": 84.3,
+          "cathay_atk_thousands": 1140427,
+          "cathay_flight_sectors": 2062,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-01-01 00:00:00",
+          "month": "2022-01",
+          "hkia_passengers": 69840,
+          "hkia_aircraft_movements": 12017,
+          "hkia_freight_tonnes": 387749,
+          "cathay_passengers": 24699,
+          "cathay_rpk_thousands": 116402,
+          "cathay_ask_thousands": 288521,
+          "cathay_passenger_load_factor_pct": 40.3,
+          "cathay_cargo_tonnes": 74242,
+          "cathay_aftk_thousands": 310964,
+          "cathay_rftk_thousands": 238240,
+          "cathay_cargo_load_factor_pct": 76.6,
+          "cathay_atk_thousands": 338513,
+          "cathay_flight_sectors": 1340,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-02-01 00:00:00",
+          "month": "2022-02",
+          "hkia_passengers": 86081,
+          "hkia_aircraft_movements": 8330,
+          "hkia_freight_tonnes": 269898,
+          "cathay_passengers": 31253,
+          "cathay_rpk_thousands": 99027,
+          "cathay_ask_thousands": 207886,
+          "cathay_passenger_load_factor_pct": 47.6,
+          "cathay_cargo_tonnes": 65126,
+          "cathay_aftk_thousands": 298799,
+          "cathay_rftk_thousands": 240478,
+          "cathay_cargo_load_factor_pct": 80.5,
+          "cathay_atk_thousands": 318677,
+          "cathay_flight_sectors": 993,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-03-01 00:00:00",
+          "month": "2022-03",
+          "hkia_passengers": 93128,
+          "hkia_aircraft_movements": 9871,
+          "hkia_freight_tonnes": 349082,
+          "cathay_passengers": 30628,
+          "cathay_rpk_thousands": 111448,
+          "cathay_ask_thousands": 244527,
+          "cathay_passenger_load_factor_pct": 45.6,
+          "cathay_cargo_tonnes": 97166,
+          "cathay_aftk_thousands": 442161,
+          "cathay_rftk_thousands": 360413,
+          "cathay_cargo_load_factor_pct": 81.5,
+          "cathay_atk_thousands": 465548,
+          "cathay_flight_sectors": 1259,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-04-01 00:00:00",
+          "month": "2022-04",
+          "hkia_passengers": 125518,
+          "hkia_aircraft_movements": 10315,
+          "hkia_freight_tonnes": 373199,
+          "cathay_passengers": 40823,
+          "cathay_rpk_thousands": 170055,
+          "cathay_ask_thousands": 305651,
+          "cathay_passenger_load_factor_pct": 55.6,
+          "cathay_cargo_tonnes": 92361,
+          "cathay_aftk_thousands": 425603,
+          "cathay_rftk_thousands": 341508,
+          "cathay_cargo_load_factor_pct": 80.2,
+          "cathay_atk_thousands": 454895,
+          "cathay_flight_sectors": 1189,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-05-01 00:00:00",
+          "month": "2022-05",
+          "hkia_passengers": 170283,
+          "hkia_aircraft_movements": 10438,
+          "hkia_freight_tonnes": 362111,
+          "cathay_passengers": 57982,
+          "cathay_rpk_thousands": 329592,
+          "cathay_ask_thousands": 545197,
+          "cathay_passenger_load_factor_pct": 60.5,
+          "cathay_cargo_tonnes": 92426,
+          "cathay_aftk_thousands": 498218,
+          "cathay_rftk_thousands": 377237,
+          "cathay_cargo_load_factor_pct": 75.7,
+          "cathay_atk_thousands": 550499,
+          "cathay_flight_sectors": 1192,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-06-01 00:00:00",
+          "month": "2022-06",
+          "hkia_passengers": 296160,
+          "hkia_aircraft_movements": 11174,
+          "hkia_freight_tonnes": 360263,
+          "cathay_passengers": 150077,
+          "cathay_rpk_thousands": 983120,
+          "cathay_ask_thousands": 1467026,
+          "cathay_passenger_load_factor_pct": 67,
+          "cathay_cargo_tonnes": 104559,
+          "cathay_aftk_thousands": 825470,
+          "cathay_rftk_thousands": 564955,
+          "cathay_cargo_load_factor_pct": 68.4,
+          "cathay_atk_thousands": 965945,
+          "cathay_flight_sectors": 1638,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-07-01 00:00:00",
+          "month": "2022-07",
+          "hkia_passengers": 400670,
+          "hkia_aircraft_movements": 11495,
+          "hkia_freight_tonnes": 345384,
+          "cathay_passengers": 219746,
+          "cathay_rpk_thousands": 1335702,
+          "cathay_ask_thousands": 1822655,
+          "cathay_passenger_load_factor_pct": 73.3,
+          "cathay_cargo_tonnes": 100714,
+          "cathay_aftk_thousands": 770243,
+          "cathay_rftk_thousands": 546796,
+          "cathay_cargo_load_factor_pct": 71,
+          "cathay_atk_thousands": 944872,
+          "cathay_flight_sectors": 1723,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-08-01 00:00:00",
+          "month": "2022-08",
+          "hkia_passengers": 479497,
+          "hkia_aircraft_movements": 11399,
+          "hkia_freight_tonnes": 336149,
+          "cathay_passengers": 253907,
+          "cathay_rpk_thousands": 1602511,
+          "cathay_ask_thousands": 2336844,
+          "cathay_passenger_load_factor_pct": 68.6,
+          "cathay_cargo_tonnes": 104851,
+          "cathay_aftk_thousands": 895827,
+          "cathay_rftk_thousands": 600283,
+          "cathay_cargo_load_factor_pct": 67,
+          "cathay_atk_thousands": 1120209,
+          "cathay_flight_sectors": 1795,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-09-01 00:00:00",
+          "month": "2022-09",
+          "hkia_passengers": 524843,
+          "hkia_aircraft_movements": 11672,
+          "hkia_freight_tonnes": 338565,
+          "cathay_passengers": 265845,
+          "cathay_rpk_thousands": 1578413,
+          "cathay_ask_thousands": 2177939,
+          "cathay_passenger_load_factor_pct": 72.5,
+          "cathay_cargo_tonnes": 104055,
+          "cathay_aftk_thousands": 888858,
+          "cathay_rftk_thousands": 590115,
+          "cathay_cargo_load_factor_pct": 66.4,
+          "cathay_atk_thousands": 1097835,
+          "cathay_flight_sectors": 1757,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-10-01 00:00:00",
+          "month": "2022-10",
+          "hkia_passengers": 756505,
+          "hkia_aircraft_movements": 12584,
+          "hkia_freight_tonnes": 347997,
+          "cathay_passengers": 400909,
+          "cathay_rpk_thousands": 2117193,
+          "cathay_ask_thousands": 2877154,
+          "cathay_passenger_load_factor_pct": 73.6,
+          "cathay_cargo_tonnes": 109425,
+          "cathay_aftk_thousands": 940044,
+          "cathay_rftk_thousands": 648535,
+          "cathay_cargo_load_factor_pct": 69,
+          "cathay_atk_thousands": 1215027,
+          "cathay_flight_sectors": 1878,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-11-01 00:00:00",
+          "month": "2022-11",
+          "hkia_passengers": 1042228,
+          "hkia_aircraft_movements": 13657,
+          "hkia_freight_tonnes": 351144,
+          "cathay_passengers": 526827,
+          "cathay_rpk_thousands": 2616499,
+          "cathay_ask_thousands": 3334866,
+          "cathay_passenger_load_factor_pct": 78.5,
+          "cathay_cargo_tonnes": 103092,
+          "cathay_aftk_thousands": 925416,
+          "cathay_rftk_thousands": 619556,
+          "cathay_cargo_load_factor_pct": 66.9,
+          "cathay_atk_thousands": 1243891,
+          "cathay_flight_sectors": 1849,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2022-12-01 00:00:00",
+          "month": "2022-12",
+          "hkia_passengers": 1594261,
+          "hkia_aircraft_movements": 15777,
+          "hkia_freight_tonnes": 347584,
+          "cathay_passengers": 801088,
+          "cathay_rpk_thousands": 3703782,
+          "cathay_ask_thousands": 4447991,
+          "cathay_passenger_load_factor_pct": 83.3,
+          "cathay_cargo_tonnes": 106471,
+          "cathay_aftk_thousands": 959454,
+          "cathay_rftk_thousands": 646055,
+          "cathay_cargo_load_factor_pct": 67.3,
+          "cathay_atk_thousands": 1384072,
+          "cathay_flight_sectors": 2291,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-01-01 00:00:00",
+          "month": "2023-01",
+          "hkia_passengers": 2058741,
+          "hkia_aircraft_movements": 16220,
+          "hkia_freight_tonnes": 285368,
+          "cathay_passengers": 1031893,
+          "cathay_rpk_thousands": 4548192,
+          "cathay_ask_thousands": 5242810,
+          "cathay_passenger_load_factor_pct": 86.8,
+          "cathay_cargo_tonnes": 95139,
+          "cathay_aftk_thousands": 922817,
+          "cathay_rftk_thousands": 573928,
+          "cathay_cargo_load_factor_pct": 62.2,
+          "cathay_atk_thousands": 1423479,
+          "cathay_flight_sectors": 2500,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-02-01 00:00:00",
+          "month": "2023-02",
+          "hkia_passengers": 2139047,
+          "hkia_aircraft_movements": 16316,
+          "hkia_freight_tonnes": 288151,
+          "cathay_passengers": 1114727,
+          "cathay_rpk_thousands": 4772931,
+          "cathay_ask_thousands": 5534303,
+          "cathay_passenger_load_factor_pct": 86.2,
+          "cathay_cargo_tonnes": 103932,
+          "cathay_aftk_thousands": 914691,
+          "cathay_rftk_thousands": 610458,
+          "cathay_cargo_load_factor_pct": 66.7,
+          "cathay_atk_thousands": 1443107,
+          "cathay_flight_sectors": 2669,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-03-01 00:00:00",
+          "month": "2023-03",
+          "hkia_passengers": 2776885,
+          "hkia_aircraft_movements": 20133,
+          "hkia_freight_tonnes": 369324,
+          "cathay_passengers": 1322180,
+          "cathay_rpk_thousands": 5491910,
+          "cathay_ask_thousands": 6074084,
+          "cathay_passenger_load_factor_pct": 90.4,
+          "cathay_cargo_tonnes": 121776,
+          "cathay_aftk_thousands": 1090725,
+          "cathay_rftk_thousands": 729860,
+          "cathay_cargo_load_factor_pct": 66.9,
+          "cathay_atk_thousands": 1670195,
+          "cathay_flight_sectors": 3030,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-04-01 00:00:00",
+          "month": "2023-04",
+          "hkia_passengers": 3104647,
+          "hkia_aircraft_movements": 21574,
+          "hkia_freight_tonnes": 343407,
+          "cathay_passengers": 1381073,
+          "cathay_rpk_thousands": 5508383,
+          "cathay_ask_thousands": 6336928,
+          "cathay_passenger_load_factor_pct": 86.9,
+          "cathay_cargo_tonnes": 109372,
+          "cathay_aftk_thousands": 1037376,
+          "cathay_rftk_thousands": 660218,
+          "cathay_cargo_load_factor_pct": 63.6,
+          "cathay_atk_thousands": 1641456,
+          "cathay_flight_sectors": 3161,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-05-01 00:00:00",
+          "month": "2023-05",
+          "hkia_passengers": 3098692,
+          "hkia_aircraft_movements": 22200,
+          "hkia_freight_tonnes": 347011,
+          "cathay_passengers": 1417906,
+          "cathay_rpk_thousands": 5814059,
+          "cathay_ask_thousands": 6828143,
+          "cathay_passenger_load_factor_pct": 85.1,
+          "cathay_cargo_tonnes": 109834,
+          "cathay_aftk_thousands": 1063947,
+          "cathay_rftk_thousands": 654025,
+          "cathay_cargo_load_factor_pct": 61.5,
+          "cathay_atk_thousands": 1714853,
+          "cathay_flight_sectors": 3347,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-06-01 00:00:00",
+          "month": "2023-06",
+          "hkia_passengers": 3310251,
+          "hkia_aircraft_movements": 22372,
+          "hkia_freight_tonnes": 351831,
+          "cathay_passengers": 1548571,
+          "cathay_rpk_thousands": 6172901,
+          "cathay_ask_thousands": 7036299,
+          "cathay_passenger_load_factor_pct": 87.7,
+          "cathay_cargo_tonnes": 111210,
+          "cathay_aftk_thousands": 1064963,
+          "cathay_rftk_thousands": 657208,
+          "cathay_cargo_load_factor_pct": 61.7,
+          "cathay_atk_thousands": 1735063,
+          "cathay_flight_sectors": 3394,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-07-01 00:00:00",
+          "month": "2023-07",
+          "hkia_passengers": 3807640,
+          "hkia_aircraft_movements": 24044,
+          "hkia_freight_tonnes": 358833,
+          "cathay_passengers": 1744374,
+          "cathay_rpk_thousands": 6967424,
+          "cathay_ask_thousands": 7804109,
+          "cathay_passenger_load_factor_pct": 89.3,
+          "cathay_cargo_tonnes": 115729,
+          "cathay_aftk_thousands": 1138895,
+          "cathay_rftk_thousands": 681418,
+          "cathay_cargo_load_factor_pct": 59.8,
+          "cathay_atk_thousands": 1881889,
+          "cathay_flight_sectors": 3662,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-08-01 00:00:00",
+          "month": "2023-08",
+          "hkia_passengers": 3987848,
+          "hkia_aircraft_movements": 25070,
+          "hkia_freight_tonnes": 364526,
+          "cathay_passengers": 1784980,
+          "cathay_rpk_thousands": 7095215,
+          "cathay_ask_thousands": 8060721,
+          "cathay_passenger_load_factor_pct": 88,
+          "cathay_cargo_tonnes": 116919,
+          "cathay_aftk_thousands": 1155502,
+          "cathay_rftk_thousands": 679767,
+          "cathay_cargo_load_factor_pct": 58.8,
+          "cathay_atk_thousands": 1923332,
+          "cathay_flight_sectors": 3779,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-09-01 00:00:00",
+          "month": "2023-09",
+          "hkia_passengers": 3305058,
+          "hkia_aircraft_movements": 24201,
+          "hkia_freight_tonnes": 373114,
+          "cathay_passengers": 1542144,
+          "cathay_rpk_thousands": 6566972,
+          "cathay_ask_thousands": 7849457,
+          "cathay_passenger_load_factor_pct": 83.7,
+          "cathay_cargo_tonnes": 119963,
+          "cathay_aftk_thousands": 1128196,
+          "cathay_rftk_thousands": 689625,
+          "cathay_cargo_load_factor_pct": 61.1,
+          "cathay_atk_thousands": 1875800,
+          "cathay_flight_sectors": 3713,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-10-01 00:00:00",
+          "month": "2023-10",
+          "hkia_passengers": 3739650,
+          "hkia_aircraft_movements": 26282,
+          "hkia_freight_tonnes": 389351,
+          "cathay_passengers": 1684700,
+          "cathay_rpk_thousands": 6898356,
+          "cathay_ask_thousands": 8144479,
+          "cathay_passenger_load_factor_pct": 84.7,
+          "cathay_cargo_tonnes": 124469,
+          "cathay_aftk_thousands": 1182046,
+          "cathay_rftk_thousands": 717543,
+          "cathay_cargo_load_factor_pct": 60.7,
+          "cathay_atk_thousands": 1957298,
+          "cathay_flight_sectors": 8534,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-11-01 00:00:00",
+          "month": "2023-11",
+          "hkia_passengers": 3753735,
+          "hkia_aircraft_movements": 27865,
+          "hkia_freight_tonnes": 412291,
+          "cathay_passengers": 1633145,
+          "cathay_rpk_thousands": 6495074,
+          "cathay_ask_thousands": 8067197,
+          "cathay_passenger_load_factor_pct": 80.5,
+          "cathay_cargo_tonnes": 123970,
+          "cathay_aftk_thousands": 1157726,
+          "cathay_rftk_thousands": 707800,
+          "cathay_cargo_load_factor_pct": 61.1,
+          "cathay_atk_thousands": 1925715,
+          "cathay_flight_sectors": 8571,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2023-12-01 00:00:00",
+          "month": "2023-12",
+          "hkia_passengers": 4307268,
+          "hkia_aircraft_movements": 29833,
+          "hkia_freight_tonnes": 414915,
+          "cathay_passengers": 1779457,
+          "cathay_rpk_thousands": 7010296,
+          "cathay_ask_thousands": 8628913,
+          "cathay_passenger_load_factor_pct": 81.2,
+          "cathay_cargo_tonnes": 128546,
+          "cathay_aftk_thousands": 1211755,
+          "cathay_rftk_thousands": 737251,
+          "cathay_cargo_load_factor_pct": 60.8,
+          "cathay_atk_thousands": 2033219,
+          "cathay_flight_sectors": 9031,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2024-01-01 00:00:00",
+          "month": "2024-01",
+          "hkia_passengers": 4122270,
+          "hkia_aircraft_movements": 28773,
+          "hkia_freight_tonnes": 375592,
+          "cathay_passengers": 1717200,
+          "cathay_rpk_thousands": 7125438,
+          "cathay_ask_thousands": 8607535,
+          "cathay_passenger_load_factor_pct": 82.8,
+          "cathay_cargo_tonnes": 114790,
+          "cathay_aftk_thousands": 1091387,
+          "cathay_rftk_thousands": 639528,
+          "cathay_cargo_load_factor_pct": 58.6,
+          "cathay_atk_thousands": 1911099,
+          "cathay_flight_sectors": 8689,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2024-02-01 00:00:00",
+          "month": "2024-02",
+          "hkia_passengers": 4197021,
+          "hkia_aircraft_movements": 27632,
+          "hkia_freight_tonnes": 321261,
+          "cathay_passengers": 1801174,
+          "cathay_rpk_thousands": 7173058,
+          "cathay_ask_thousands": 8705854,
+          "cathay_passenger_load_factor_pct": 82.4,
+          "cathay_cargo_tonnes": 107039,
+          "cathay_aftk_thousands": 1069447,
+          "cathay_rftk_thousands": 633590,
+          "cathay_cargo_load_factor_pct": 59.2,
+          "cathay_atk_thousands": 1898161,
+          "cathay_flight_sectors": 8639,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2024-03-01 00:00:00",
+          "month": "2024-03",
+          "hkia_passengers": 4346906,
+          "hkia_aircraft_movements": 29825,
+          "hkia_freight_tonnes": 425462,
+          "cathay_passengers": 1883404,
+          "cathay_rpk_thousands": 7584543,
+          "cathay_ask_thousands": 9046659,
+          "cathay_passenger_load_factor_pct": 83.8,
+          "cathay_cargo_tonnes": 134551,
+          "cathay_aftk_thousands": 1212691,
+          "cathay_rftk_thousands": 759758,
+          "cathay_cargo_load_factor_pct": 62.7,
+          "cathay_atk_thousands": 2073816,
+          "cathay_flight_sectors": 9389,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2024-04-01 00:00:00",
+          "month": "2024-04",
+          "hkia_passengers": 4207173,
+          "hkia_aircraft_movements": 29056,
+          "hkia_freight_tonnes": 390822,
+          "cathay_passengers": 1741585,
+          "cathay_rpk_thousands": 7040793,
+          "cathay_ask_thousands": 8633006,
+          "cathay_passenger_load_factor_pct": 81.6,
+          "cathay_cargo_tonnes": 117428,
+          "cathay_aftk_thousands": 1105370,
+          "cathay_rftk_thousands": 657303,
+          "cathay_cargo_load_factor_pct": 59.5,
+          "cathay_atk_thousands": 1927057,
+          "cathay_flight_sectors": 8859,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
+          "date": "2024-05-01 00:00:00",
+          "month": "2024-05",
+          "hkia_passengers": 4049717,
+          "hkia_aircraft_movements": 29856,
+          "hkia_freight_tonnes": 413714,
+          "cathay_passengers": 1678532,
+          "cathay_rpk_thousands": 7021256,
+          "cathay_ask_thousands": 8742234,
+          "cathay_passenger_load_factor_pct": 80.3,
+          "cathay_cargo_tonnes": 121088,
+          "cathay_aftk_thousands": 1144179,
+          "cathay_rftk_thousands": 679181,
+          "cathay_cargo_load_factor_pct": 59.4,
+          "cathay_atk_thousands": 1976470,
+          "cathay_flight_sectors": 9014,
+          "cathay_passenger_flight_sectors": null,
+          "cathay_freighter_flight_sectors": null
+        },
+        {
           "date": "2024-06-01 00:00:00",
           "month": "2024-06",
           "hkia_passengers": 4272955,
@@ -11098,6 +12960,1182 @@
       ],
       "cathay_capacity_demand_history": [
         {
+          "date": "2012-12-01",
+          "month": "2012-12",
+          "series": "ASK ('000)",
+          "value": 10808557
+        },
+        {
+          "date": "2012-12-01",
+          "month": "2012-12",
+          "series": "RPK ('000)",
+          "value": 8725036
+        },
+        {
+          "date": "2013-02-01",
+          "month": "2013-02",
+          "series": "ASK ('000)",
+          "value": 9725310
+        },
+        {
+          "date": "2013-02-01",
+          "month": "2013-02",
+          "series": "RPK ('000)",
+          "value": 7862365
+        },
+        {
+          "date": "2013-05-01",
+          "month": "2013-05",
+          "series": "ASK ('000)",
+          "value": 10602951
+        },
+        {
+          "date": "2013-05-01",
+          "month": "2013-05",
+          "series": "RPK ('000)",
+          "value": 8379354
+        },
+        {
+          "date": "2013-06-01",
+          "month": "2013-06",
+          "series": "ASK ('000)",
+          "value": 10353881
+        },
+        {
+          "date": "2013-06-01",
+          "month": "2013-06",
+          "series": "RPK ('000)",
+          "value": 8787467
+        },
+        {
+          "date": "2013-07-01",
+          "month": "2013-07",
+          "series": "ASK ('000)",
+          "value": 11025903
+        },
+        {
+          "date": "2013-07-01",
+          "month": "2013-07",
+          "series": "RPK ('000)",
+          "value": 9374541
+        },
+        {
+          "date": "2013-08-01",
+          "month": "2013-08",
+          "series": "ASK ('000)",
+          "value": 11046938
+        },
+        {
+          "date": "2013-08-01",
+          "month": "2013-08",
+          "series": "RPK ('000)",
+          "value": 9576963
+        },
+        {
+          "date": "2013-12-01",
+          "month": "2013-12",
+          "series": "ASK ('000)",
+          "value": 11158190
+        },
+        {
+          "date": "2013-12-01",
+          "month": "2013-12",
+          "series": "RPK ('000)",
+          "value": 9188999
+        },
+        {
+          "date": "2014-01-01",
+          "month": "2014-01",
+          "series": "ASK ('000)",
+          "value": 11070054
+        },
+        {
+          "date": "2014-01-01",
+          "month": "2014-01",
+          "series": "RPK ('000)",
+          "value": 9232619
+        },
+        {
+          "date": "2014-02-01",
+          "month": "2014-02",
+          "series": "ASK ('000)",
+          "value": 10021121
+        },
+        {
+          "date": "2014-02-01",
+          "month": "2014-02",
+          "series": "RPK ('000)",
+          "value": 8211410
+        },
+        {
+          "date": "2014-03-01",
+          "month": "2014-03",
+          "series": "ASK ('000)",
+          "value": 11046510
+        },
+        {
+          "date": "2014-03-01",
+          "month": "2014-03",
+          "series": "RPK ('000)",
+          "value": 9087367
+        },
+        {
+          "date": "2014-05-01",
+          "month": "2014-05",
+          "series": "ASK ('000)",
+          "value": 11218579
+        },
+        {
+          "date": "2014-05-01",
+          "month": "2014-05",
+          "series": "RPK ('000)",
+          "value": 9315326
+        },
+        {
+          "date": "2014-06-01",
+          "month": "2014-06",
+          "series": "ASK ('000)",
+          "value": 11072700
+        },
+        {
+          "date": "2014-06-01",
+          "month": "2014-06",
+          "series": "RPK ('000)",
+          "value": 9507234
+        },
+        {
+          "date": "2014-07-01",
+          "month": "2014-07",
+          "series": "ASK ('000)",
+          "value": 11680468
+        },
+        {
+          "date": "2014-07-01",
+          "month": "2014-07",
+          "series": "RPK ('000)",
+          "value": 9997266
+        },
+        {
+          "date": "2014-09-01",
+          "month": "2014-09",
+          "series": "ASK ('000)",
+          "value": 11210123
+        },
+        {
+          "date": "2014-09-01",
+          "month": "2014-09",
+          "series": "RPK ('000)",
+          "value": 9082966
+        },
+        {
+          "date": "2014-12-01",
+          "month": "2014-12",
+          "series": "ASK ('000)",
+          "value": 11820975
+        },
+        {
+          "date": "2014-12-01",
+          "month": "2014-12",
+          "series": "RPK ('000)",
+          "value": 9874982
+        },
+        {
+          "date": "2015-01-01",
+          "month": "2015-01",
+          "series": "ASK ('000)",
+          "value": 11876449
+        },
+        {
+          "date": "2015-01-01",
+          "month": "2015-01",
+          "series": "RPK ('000)",
+          "value": 9816684
+        },
+        {
+          "date": "2015-02-01",
+          "month": "2015-02",
+          "series": "ASK ('000)",
+          "value": 10801044
+        },
+        {
+          "date": "2015-02-01",
+          "month": "2015-02",
+          "series": "RPK ('000)",
+          "value": 9169869
+        },
+        {
+          "date": "2015-04-01",
+          "month": "2015-04",
+          "series": "ASK ('000)",
+          "value": 11522897
+        },
+        {
+          "date": "2015-04-01",
+          "month": "2015-04",
+          "series": "RPK ('000)",
+          "value": 10050866
+        },
+        {
+          "date": "2015-07-01",
+          "month": "2015-07",
+          "series": "ASK ('000)",
+          "value": 12399240
+        },
+        {
+          "date": "2015-07-01",
+          "month": "2015-07",
+          "series": "RPK ('000)",
+          "value": 10789397
+        },
+        {
+          "date": "2015-08-01",
+          "month": "2015-08",
+          "series": "ASK ('000)",
+          "value": 12558154
+        },
+        {
+          "date": "2015-08-01",
+          "month": "2015-08",
+          "series": "RPK ('000)",
+          "value": 11130977
+        },
+        {
+          "date": "2015-09-01",
+          "month": "2015-09",
+          "series": "ASK ('000)",
+          "value": 11594776
+        },
+        {
+          "date": "2015-09-01",
+          "month": "2015-09",
+          "series": "RPK ('000)",
+          "value": 9729611
+        },
+        {
+          "date": "2015-10-01",
+          "month": "2015-10",
+          "series": "ASK ('000)",
+          "value": 12307735
+        },
+        {
+          "date": "2015-10-01",
+          "month": "2015-10",
+          "series": "RPK ('000)",
+          "value": 10352018
+        },
+        {
+          "date": "2015-11-01",
+          "month": "2015-11",
+          "series": "ASK ('000)",
+          "value": 11599726
+        },
+        {
+          "date": "2015-11-01",
+          "month": "2015-11",
+          "series": "RPK ('000)",
+          "value": 9844913
+        },
+        {
+          "date": "2016-01-01",
+          "month": "2016-01",
+          "series": "ASK ('000)",
+          "value": 12574463
+        },
+        {
+          "date": "2016-01-01",
+          "month": "2016-01",
+          "series": "RPK ('000)",
+          "value": 10811995
+        },
+        {
+          "date": "2016-02-01",
+          "month": "2016-02",
+          "series": "ASK ('000)",
+          "value": 11728128
+        },
+        {
+          "date": "2016-02-01",
+          "month": "2016-02",
+          "series": "RPK ('000)",
+          "value": 9660521
+        },
+        {
+          "date": "2016-03-01",
+          "month": "2016-03",
+          "series": "ASK ('000)",
+          "value": 12291864
+        },
+        {
+          "date": "2016-03-01",
+          "month": "2016-03",
+          "series": "RPK ('000)",
+          "value": 10318339
+        },
+        {
+          "date": "2016-04-01",
+          "month": "2016-04",
+          "series": "ASK ('000)",
+          "value": 11796619
+        },
+        {
+          "date": "2016-04-01",
+          "month": "2016-04",
+          "series": "RPK ('000)",
+          "value": 10017301
+        },
+        {
+          "date": "2016-05-01",
+          "month": "2016-05",
+          "series": "ASK ('000)",
+          "value": 12118716
+        },
+        {
+          "date": "2016-05-01",
+          "month": "2016-05",
+          "series": "RPK ('000)",
+          "value": 10177766
+        },
+        {
+          "date": "2016-06-01",
+          "month": "2016-06",
+          "series": "ASK ('000)",
+          "value": 12136720
+        },
+        {
+          "date": "2016-06-01",
+          "month": "2016-06",
+          "series": "RPK ('000)",
+          "value": 10381627
+        },
+        {
+          "date": "2016-07-01",
+          "month": "2016-07",
+          "series": "ASK ('000)",
+          "value": 12723458
+        },
+        {
+          "date": "2016-07-01",
+          "month": "2016-07",
+          "series": "RPK ('000)",
+          "value": 11067866
+        },
+        {
+          "date": "2016-09-01",
+          "month": "2016-09",
+          "series": "ASK ('000)",
+          "value": 11900705
+        },
+        {
+          "date": "2016-09-01",
+          "month": "2016-09",
+          "series": "RPK ('000)",
+          "value": 9915000
+        },
+        {
+          "date": "2016-11-01",
+          "month": "2016-11",
+          "series": "ASK ('000)",
+          "value": 11328962
+        },
+        {
+          "date": "2016-11-01",
+          "month": "2016-11",
+          "series": "RPK ('000)",
+          "value": 9459449
+        },
+        {
+          "date": "2016-12-01",
+          "month": "2016-12",
+          "series": "ASK ('000)",
+          "value": 12693382
+        },
+        {
+          "date": "2016-12-01",
+          "month": "2016-12",
+          "series": "RPK ('000)",
+          "value": 10793824
+        },
+        {
+          "date": "2017-01-01",
+          "month": "2017-01",
+          "series": "ASK ('000)",
+          "value": 12741323
+        },
+        {
+          "date": "2017-01-01",
+          "month": "2017-01",
+          "series": "RPK ('000)",
+          "value": 11018892
+        },
+        {
+          "date": "2017-02-01",
+          "month": "2017-02",
+          "series": "ASK ('000)",
+          "value": 11374142
+        },
+        {
+          "date": "2017-02-01",
+          "month": "2017-02",
+          "series": "RPK ('000)",
+          "value": 9481241
+        },
+        {
+          "date": "2017-05-01",
+          "month": "2017-05",
+          "series": "ASK ('000)",
+          "value": 12302168
+        },
+        {
+          "date": "2017-05-01",
+          "month": "2017-05",
+          "series": "RPK ('000)",
+          "value": 10356585
+        },
+        {
+          "date": "2017-06-01",
+          "month": "2017-06",
+          "series": "ASK ('000)",
+          "value": 12327267
+        },
+        {
+          "date": "2017-06-01",
+          "month": "2017-06",
+          "series": "RPK ('000)",
+          "value": 10487156
+        },
+        {
+          "date": "2017-08-01",
+          "month": "2017-08",
+          "series": "ASK ('000)",
+          "value": 13056610
+        },
+        {
+          "date": "2017-08-01",
+          "month": "2017-08",
+          "series": "RPK ('000)",
+          "value": 11264978
+        },
+        {
+          "date": "2017-12-01",
+          "month": "2017-12",
+          "series": "ASK ('000)",
+          "value": 13209584
+        },
+        {
+          "date": "2017-12-01",
+          "month": "2017-12",
+          "series": "RPK ('000)",
+          "value": 11176191
+        },
+        {
+          "date": "2018-01-01",
+          "month": "2018-01",
+          "series": "ASK ('000)",
+          "value": 13070796
+        },
+        {
+          "date": "2018-01-01",
+          "month": "2018-01",
+          "series": "RPK ('000)",
+          "value": 11007372
+        },
+        {
+          "date": "2018-02-01",
+          "month": "2018-02",
+          "series": "ASK ('000)",
+          "value": 11926392
+        },
+        {
+          "date": "2018-02-01",
+          "month": "2018-02",
+          "series": "RPK ('000)",
+          "value": 10026960
+        },
+        {
+          "date": "2018-03-01",
+          "month": "2018-03",
+          "series": "ASK ('000)",
+          "value": 12832998
+        },
+        {
+          "date": "2018-03-01",
+          "month": "2018-03",
+          "series": "RPK ('000)",
+          "value": 10932831
+        },
+        {
+          "date": "2018-05-01",
+          "month": "2018-05",
+          "series": "ASK ('000)",
+          "value": 12662581
+        },
+        {
+          "date": "2018-05-01",
+          "month": "2018-05",
+          "series": "RPK ('000)",
+          "value": 10380791
+        },
+        {
+          "date": "2018-06-01",
+          "month": "2018-06",
+          "series": "ASK ('000)",
+          "value": 12794574
+        },
+        {
+          "date": "2018-06-01",
+          "month": "2018-06",
+          "series": "RPK ('000)",
+          "value": 10908153
+        },
+        {
+          "date": "2018-08-01",
+          "month": "2018-08",
+          "series": "ASK ('000)",
+          "value": 13690681
+        },
+        {
+          "date": "2018-08-01",
+          "month": "2018-08",
+          "series": "RPK ('000)",
+          "value": 11924629
+        },
+        {
+          "date": "2018-10-01",
+          "month": "2018-10",
+          "series": "ASK ('000)",
+          "value": 13390172
+        },
+        {
+          "date": "2018-10-01",
+          "month": "2018-10",
+          "series": "RPK ('000)",
+          "value": 10923474
+        },
+        {
+          "date": "2018-11-01",
+          "month": "2018-11",
+          "series": "ASK ('000)",
+          "value": 12593062
+        },
+        {
+          "date": "2018-11-01",
+          "month": "2018-11",
+          "series": "RPK ('000)",
+          "value": 10485790
+        },
+        {
+          "date": "2018-12-01",
+          "month": "2018-12",
+          "series": "ASK ('000)",
+          "value": 13978669
+        },
+        {
+          "date": "2018-12-01",
+          "month": "2018-12",
+          "series": "RPK ('000)",
+          "value": 11720855
+        },
+        {
+          "date": "2019-03-01",
+          "month": "2019-03",
+          "series": "ASK ('000)",
+          "value": 13461313
+        },
+        {
+          "date": "2019-03-01",
+          "month": "2019-03",
+          "series": "RPK ('000)",
+          "value": 11295302
+        },
+        {
+          "date": "2019-05-01",
+          "month": "2019-05",
+          "series": "ASK ('000)",
+          "value": 13495182
+        },
+        {
+          "date": "2019-05-01",
+          "month": "2019-05",
+          "series": "RPK ('000)",
+          "value": 11190050
+        },
+        {
+          "date": "2019-06-01",
+          "month": "2019-06",
+          "series": "ASK ('000)",
+          "value": 13731593
+        },
+        {
+          "date": "2019-06-01",
+          "month": "2019-06",
+          "series": "RPK ('000)",
+          "value": 11900997
+        },
+        {
+          "date": "2019-08-01",
+          "month": "2019-08",
+          "series": "ASK ('000)",
+          "value": 14392234
+        },
+        {
+          "date": "2019-08-01",
+          "month": "2019-08",
+          "series": "RPK ('000)",
+          "value": 11501041
+        },
+        {
+          "date": "2019-10-01",
+          "month": "2019-10",
+          "series": "ASK ('000)",
+          "value": 13709615
+        },
+        {
+          "date": "2019-10-01",
+          "month": "2019-10",
+          "series": "RPK ('000)",
+          "value": 10633529
+        },
+        {
+          "date": "2019-11-01",
+          "month": "2019-11",
+          "series": "ASK ('000)",
+          "value": 12409574
+        },
+        {
+          "date": "2019-11-01",
+          "month": "2019-11",
+          "series": "RPK ('000)",
+          "value": 9934989
+        },
+        {
+          "date": "2019-12-01",
+          "month": "2019-12",
+          "series": "ASK ('000)",
+          "value": 13795313
+        },
+        {
+          "date": "2019-12-01",
+          "month": "2019-12",
+          "series": "RPK ('000)",
+          "value": 11721757
+        },
+        {
+          "date": "2020-01-01",
+          "month": "2020-01",
+          "series": "ASK ('000)",
+          "value": 13962739
+        },
+        {
+          "date": "2020-01-01",
+          "month": "2020-01",
+          "series": "RPK ('000)",
+          "value": 11830575
+        },
+        {
+          "date": "2020-02-01",
+          "month": "2020-02",
+          "series": "ASK ('000)",
+          "value": 8924428
+        },
+        {
+          "date": "2020-02-01",
+          "month": "2020-02",
+          "series": "RPK ('000)",
+          "value": 4735301
+        },
+        {
+          "date": "2020-03-01",
+          "month": "2020-03",
+          "series": "ASK ('000)",
+          "value": 3605276
+        },
+        {
+          "date": "2020-03-01",
+          "month": "2020-03",
+          "series": "RPK ('000)",
+          "value": 1776537
+        },
+        {
+          "date": "2020-04-01",
+          "month": "2020-04",
+          "series": "ASK ('000)",
+          "value": 368344
+        },
+        {
+          "date": "2020-04-01",
+          "month": "2020-04",
+          "series": "RPK ('000)",
+          "value": 79799
+        },
+        {
+          "date": "2021-03-01",
+          "month": "2021-03",
+          "series": "ASK ('000)",
+          "value": 362075
+        },
+        {
+          "date": "2021-03-01",
+          "month": "2021-03",
+          "series": "RPK ('000)",
+          "value": 76921
+        },
+        {
+          "date": "2021-04-01",
+          "month": "2021-04",
+          "series": "ASK ('000)",
+          "value": 437780
+        },
+        {
+          "date": "2021-04-01",
+          "month": "2021-04",
+          "series": "RPK ('000)",
+          "value": 105830
+        },
+        {
+          "date": "2021-05-01",
+          "month": "2021-05",
+          "series": "ASK ('000)",
+          "value": 466599
+        },
+        {
+          "date": "2021-05-01",
+          "month": "2021-05",
+          "series": "RPK ('000)",
+          "value": 124644
+        },
+        {
+          "date": "2021-06-01",
+          "month": "2021-06",
+          "series": "ASK ('000)",
+          "value": 1076876
+        },
+        {
+          "date": "2021-06-01",
+          "month": "2021-06",
+          "series": "RPK ('000)",
+          "value": 233940
+        },
+        {
+          "date": "2021-07-01",
+          "month": "2021-07",
+          "series": "ASK ('000)",
+          "value": 1043681
+        },
+        {
+          "date": "2021-07-01",
+          "month": "2021-07",
+          "series": "RPK ('000)",
+          "value": 297879
+        },
+        {
+          "date": "2021-08-01",
+          "month": "2021-08",
+          "series": "ASK ('000)",
+          "value": 1891764
+        },
+        {
+          "date": "2021-08-01",
+          "month": "2021-08",
+          "series": "RPK ('000)",
+          "value": 877057
+        },
+        {
+          "date": "2021-09-01",
+          "month": "2021-09",
+          "series": "ASK ('000)",
+          "value": 1704768
+        },
+        {
+          "date": "2021-09-01",
+          "month": "2021-09",
+          "series": "RPK ('000)",
+          "value": 780461
+        },
+        {
+          "date": "2021-10-01",
+          "month": "2021-10",
+          "series": "ASK ('000)",
+          "value": 1383448
+        },
+        {
+          "date": "2021-10-01",
+          "month": "2021-10",
+          "series": "RPK ('000)",
+          "value": 409797
+        },
+        {
+          "date": "2021-11-01",
+          "month": "2021-11",
+          "series": "ASK ('000)",
+          "value": 1467977
+        },
+        {
+          "date": "2021-11-01",
+          "month": "2021-11",
+          "series": "RPK ('000)",
+          "value": 393162
+        },
+        {
+          "date": "2021-12-01",
+          "month": "2021-12",
+          "series": "ASK ('000)",
+          "value": 1568841
+        },
+        {
+          "date": "2021-12-01",
+          "month": "2021-12",
+          "series": "RPK ('000)",
+          "value": 574024
+        },
+        {
+          "date": "2022-01-01",
+          "month": "2022-01",
+          "series": "ASK ('000)",
+          "value": 288521
+        },
+        {
+          "date": "2022-01-01",
+          "month": "2022-01",
+          "series": "RPK ('000)",
+          "value": 116402
+        },
+        {
+          "date": "2022-02-01",
+          "month": "2022-02",
+          "series": "ASK ('000)",
+          "value": 207886
+        },
+        {
+          "date": "2022-02-01",
+          "month": "2022-02",
+          "series": "RPK ('000)",
+          "value": 99027
+        },
+        {
+          "date": "2022-03-01",
+          "month": "2022-03",
+          "series": "ASK ('000)",
+          "value": 244527
+        },
+        {
+          "date": "2022-03-01",
+          "month": "2022-03",
+          "series": "RPK ('000)",
+          "value": 111448
+        },
+        {
+          "date": "2022-04-01",
+          "month": "2022-04",
+          "series": "ASK ('000)",
+          "value": 305651
+        },
+        {
+          "date": "2022-04-01",
+          "month": "2022-04",
+          "series": "RPK ('000)",
+          "value": 170055
+        },
+        {
+          "date": "2022-05-01",
+          "month": "2022-05",
+          "series": "ASK ('000)",
+          "value": 545197
+        },
+        {
+          "date": "2022-05-01",
+          "month": "2022-05",
+          "series": "RPK ('000)",
+          "value": 329592
+        },
+        {
+          "date": "2022-06-01",
+          "month": "2022-06",
+          "series": "ASK ('000)",
+          "value": 1467026
+        },
+        {
+          "date": "2022-06-01",
+          "month": "2022-06",
+          "series": "RPK ('000)",
+          "value": 983120
+        },
+        {
+          "date": "2022-07-01",
+          "month": "2022-07",
+          "series": "ASK ('000)",
+          "value": 1822655
+        },
+        {
+          "date": "2022-07-01",
+          "month": "2022-07",
+          "series": "RPK ('000)",
+          "value": 1335702
+        },
+        {
+          "date": "2022-08-01",
+          "month": "2022-08",
+          "series": "ASK ('000)",
+          "value": 2336844
+        },
+        {
+          "date": "2022-08-01",
+          "month": "2022-08",
+          "series": "RPK ('000)",
+          "value": 1602511
+        },
+        {
+          "date": "2022-09-01",
+          "month": "2022-09",
+          "series": "ASK ('000)",
+          "value": 2177939
+        },
+        {
+          "date": "2022-09-01",
+          "month": "2022-09",
+          "series": "RPK ('000)",
+          "value": 1578413
+        },
+        {
+          "date": "2022-10-01",
+          "month": "2022-10",
+          "series": "ASK ('000)",
+          "value": 2877154
+        },
+        {
+          "date": "2022-10-01",
+          "month": "2022-10",
+          "series": "RPK ('000)",
+          "value": 2117193
+        },
+        {
+          "date": "2022-11-01",
+          "month": "2022-11",
+          "series": "ASK ('000)",
+          "value": 3334866
+        },
+        {
+          "date": "2022-11-01",
+          "month": "2022-11",
+          "series": "RPK ('000)",
+          "value": 2616499
+        },
+        {
+          "date": "2022-12-01",
+          "month": "2022-12",
+          "series": "ASK ('000)",
+          "value": 4447991
+        },
+        {
+          "date": "2022-12-01",
+          "month": "2022-12",
+          "series": "RPK ('000)",
+          "value": 3703782
+        },
+        {
+          "date": "2023-01-01",
+          "month": "2023-01",
+          "series": "ASK ('000)",
+          "value": 5242810
+        },
+        {
+          "date": "2023-01-01",
+          "month": "2023-01",
+          "series": "RPK ('000)",
+          "value": 4548192
+        },
+        {
+          "date": "2023-02-01",
+          "month": "2023-02",
+          "series": "ASK ('000)",
+          "value": 5534303
+        },
+        {
+          "date": "2023-02-01",
+          "month": "2023-02",
+          "series": "RPK ('000)",
+          "value": 4772931
+        },
+        {
+          "date": "2023-03-01",
+          "month": "2023-03",
+          "series": "ASK ('000)",
+          "value": 6074084
+        },
+        {
+          "date": "2023-03-01",
+          "month": "2023-03",
+          "series": "RPK ('000)",
+          "value": 5491910
+        },
+        {
+          "date": "2023-04-01",
+          "month": "2023-04",
+          "series": "ASK ('000)",
+          "value": 6336928
+        },
+        {
+          "date": "2023-04-01",
+          "month": "2023-04",
+          "series": "RPK ('000)",
+          "value": 5508383
+        },
+        {
+          "date": "2023-05-01",
+          "month": "2023-05",
+          "series": "ASK ('000)",
+          "value": 6828143
+        },
+        {
+          "date": "2023-05-01",
+          "month": "2023-05",
+          "series": "RPK ('000)",
+          "value": 5814059
+        },
+        {
+          "date": "2023-06-01",
+          "month": "2023-06",
+          "series": "ASK ('000)",
+          "value": 7036299
+        },
+        {
+          "date": "2023-06-01",
+          "month": "2023-06",
+          "series": "RPK ('000)",
+          "value": 6172901
+        },
+        {
+          "date": "2023-07-01",
+          "month": "2023-07",
+          "series": "ASK ('000)",
+          "value": 7804109
+        },
+        {
+          "date": "2023-07-01",
+          "month": "2023-07",
+          "series": "RPK ('000)",
+          "value": 6967424
+        },
+        {
+          "date": "2023-08-01",
+          "month": "2023-08",
+          "series": "ASK ('000)",
+          "value": 8060721
+        },
+        {
+          "date": "2023-08-01",
+          "month": "2023-08",
+          "series": "RPK ('000)",
+          "value": 7095215
+        },
+        {
+          "date": "2023-09-01",
+          "month": "2023-09",
+          "series": "ASK ('000)",
+          "value": 7849457
+        },
+        {
+          "date": "2023-09-01",
+          "month": "2023-09",
+          "series": "RPK ('000)",
+          "value": 6566972
+        },
+        {
+          "date": "2023-10-01",
+          "month": "2023-10",
+          "series": "ASK ('000)",
+          "value": 8144479
+        },
+        {
+          "date": "2023-10-01",
+          "month": "2023-10",
+          "series": "RPK ('000)",
+          "value": 6898356
+        },
+        {
+          "date": "2023-11-01",
+          "month": "2023-11",
+          "series": "ASK ('000)",
+          "value": 8067197
+        },
+        {
+          "date": "2023-11-01",
+          "month": "2023-11",
+          "series": "RPK ('000)",
+          "value": 6495074
+        },
+        {
+          "date": "2023-12-01",
+          "month": "2023-12",
+          "series": "ASK ('000)",
+          "value": 8628913
+        },
+        {
+          "date": "2023-12-01",
+          "month": "2023-12",
+          "series": "RPK ('000)",
+          "value": 7010296
+        },
+        {
+          "date": "2024-01-01",
+          "month": "2024-01",
+          "series": "ASK ('000)",
+          "value": 8607535
+        },
+        {
+          "date": "2024-01-01",
+          "month": "2024-01",
+          "series": "RPK ('000)",
+          "value": 7125438
+        },
+        {
+          "date": "2024-02-01",
+          "month": "2024-02",
+          "series": "ASK ('000)",
+          "value": 8705854
+        },
+        {
+          "date": "2024-02-01",
+          "month": "2024-02",
+          "series": "RPK ('000)",
+          "value": 7173058
+        },
+        {
+          "date": "2024-03-01",
+          "month": "2024-03",
+          "series": "ASK ('000)",
+          "value": 9046659
+        },
+        {
+          "date": "2024-03-01",
+          "month": "2024-03",
+          "series": "RPK ('000)",
+          "value": 7584543
+        },
+        {
+          "date": "2024-04-01",
+          "month": "2024-04",
+          "series": "ASK ('000)",
+          "value": 8633006
+        },
+        {
+          "date": "2024-04-01",
+          "month": "2024-04",
+          "series": "RPK ('000)",
+          "value": 7040793
+        },
+        {
+          "date": "2024-05-01",
+          "month": "2024-05",
+          "series": "ASK ('000)",
+          "value": 8742234
+        },
+        {
+          "date": "2024-05-01",
+          "month": "2024-05",
+          "series": "RPK ('000)",
+          "value": 7021256
+        },
+        {
           "date": "2024-06-01",
           "month": "2024-06",
           "series": "ASK ('000)",
@@ -11447,6 +14485,1182 @@
         }
       ],
       "cathay_cargo_capacity_demand_history": [
+        {
+          "date": "2012-12-01",
+          "month": "2012-12",
+          "series": "AFTK（千单位）",
+          "value": 1261122
+        },
+        {
+          "date": "2012-12-01",
+          "month": "2012-12",
+          "series": "RFTK（千单位）",
+          "value": 849666
+        },
+        {
+          "date": "2013-02-01",
+          "month": "2013-02",
+          "series": "AFTK（千单位）",
+          "value": 939089
+        },
+        {
+          "date": "2013-02-01",
+          "month": "2013-02",
+          "series": "RFTK（千单位）",
+          "value": 574027
+        },
+        {
+          "date": "2013-05-01",
+          "month": "2013-05",
+          "series": "AFTK（千单位）",
+          "value": 1110046
+        },
+        {
+          "date": "2013-05-01",
+          "month": "2013-05",
+          "series": "RFTK（千单位）",
+          "value": 678723
+        },
+        {
+          "date": "2013-06-01",
+          "month": "2013-06",
+          "series": "AFTK（千单位）",
+          "value": 1142697
+        },
+        {
+          "date": "2013-06-01",
+          "month": "2013-06",
+          "series": "RFTK（千单位）",
+          "value": 704619
+        },
+        {
+          "date": "2013-07-01",
+          "month": "2013-07",
+          "series": "AFTK（千单位）",
+          "value": 1185840
+        },
+        {
+          "date": "2013-07-01",
+          "month": "2013-07",
+          "series": "RFTK（千单位）",
+          "value": 715127
+        },
+        {
+          "date": "2013-08-01",
+          "month": "2013-08",
+          "series": "AFTK（千单位）",
+          "value": 1211402
+        },
+        {
+          "date": "2013-08-01",
+          "month": "2013-08",
+          "series": "RFTK（千单位）",
+          "value": 711629
+        },
+        {
+          "date": "2013-12-01",
+          "month": "2013-12",
+          "series": "AFTK（千单位）",
+          "value": 1284397
+        },
+        {
+          "date": "2013-12-01",
+          "month": "2013-12",
+          "series": "RFTK（千单位）",
+          "value": 812592
+        },
+        {
+          "date": "2014-01-01",
+          "month": "2014-01",
+          "series": "AFTK（千单位）",
+          "value": 1243371
+        },
+        {
+          "date": "2014-01-01",
+          "month": "2014-01",
+          "series": "RFTK（千单位）",
+          "value": 752767
+        },
+        {
+          "date": "2014-02-01",
+          "month": "2014-02",
+          "series": "AFTK（千单位）",
+          "value": 925408
+        },
+        {
+          "date": "2014-02-01",
+          "month": "2014-02",
+          "series": "RFTK（千单位）",
+          "value": 548575
+        },
+        {
+          "date": "2014-03-01",
+          "month": "2014-03",
+          "series": "AFTK（千单位）",
+          "value": 1360194
+        },
+        {
+          "date": "2014-03-01",
+          "month": "2014-03",
+          "series": "RFTK（千单位）",
+          "value": 907836
+        },
+        {
+          "date": "2014-05-01",
+          "month": "2014-05",
+          "series": "AFTK（千单位）",
+          "value": 1265644
+        },
+        {
+          "date": "2014-05-01",
+          "month": "2014-05",
+          "series": "RFTK（千单位）",
+          "value": 797393
+        },
+        {
+          "date": "2014-06-01",
+          "month": "2014-06",
+          "series": "AFTK（千单位）",
+          "value": 1259120
+        },
+        {
+          "date": "2014-06-01",
+          "month": "2014-06",
+          "series": "RFTK（千单位）",
+          "value": 817475
+        },
+        {
+          "date": "2014-07-01",
+          "month": "2014-07",
+          "series": "AFTK（千单位）",
+          "value": 1335859
+        },
+        {
+          "date": "2014-07-01",
+          "month": "2014-07",
+          "series": "RFTK（千单位）",
+          "value": 864725
+        },
+        {
+          "date": "2014-09-01",
+          "month": "2014-09",
+          "series": "AFTK（千单位）",
+          "value": 1348665
+        },
+        {
+          "date": "2014-09-01",
+          "month": "2014-09",
+          "series": "RFTK（千单位）",
+          "value": 839410
+        },
+        {
+          "date": "2014-12-01",
+          "month": "2014-12",
+          "series": "AFTK（千单位）",
+          "value": 1369370
+        },
+        {
+          "date": "2014-12-01",
+          "month": "2014-12",
+          "series": "RFTK（千单位）",
+          "value": 934231
+        },
+        {
+          "date": "2015-01-01",
+          "month": "2015-01",
+          "series": "AFTK（千单位）",
+          "value": 1354291
+        },
+        {
+          "date": "2015-01-01",
+          "month": "2015-01",
+          "series": "RFTK（千单位）",
+          "value": 858880
+        },
+        {
+          "date": "2015-02-01",
+          "month": "2015-02",
+          "series": "AFTK（千单位）",
+          "value": 1161986
+        },
+        {
+          "date": "2015-02-01",
+          "month": "2015-02",
+          "series": "RFTK（千单位）",
+          "value": 761117
+        },
+        {
+          "date": "2015-04-01",
+          "month": "2015-04",
+          "series": "AFTK（千单位）",
+          "value": 1357125
+        },
+        {
+          "date": "2015-04-01",
+          "month": "2015-04",
+          "series": "RFTK（千单位）",
+          "value": 848907
+        },
+        {
+          "date": "2015-07-01",
+          "month": "2015-07",
+          "series": "AFTK（千单位）",
+          "value": 1418497
+        },
+        {
+          "date": "2015-07-01",
+          "month": "2015-07",
+          "series": "RFTK（千单位）",
+          "value": 877066
+        },
+        {
+          "date": "2015-08-01",
+          "month": "2015-08",
+          "series": "AFTK（千单位）",
+          "value": 1420988
+        },
+        {
+          "date": "2015-08-01",
+          "month": "2015-08",
+          "series": "RFTK（千单位）",
+          "value": 861413
+        },
+        {
+          "date": "2015-09-01",
+          "month": "2015-09",
+          "series": "AFTK（千单位）",
+          "value": 1389314
+        },
+        {
+          "date": "2015-09-01",
+          "month": "2015-09",
+          "series": "RFTK（千单位）",
+          "value": 867592
+        },
+        {
+          "date": "2015-10-01",
+          "month": "2015-10",
+          "series": "AFTK（千单位）",
+          "value": 1436003
+        },
+        {
+          "date": "2015-10-01",
+          "month": "2015-10",
+          "series": "RFTK（千单位）",
+          "value": 954386
+        },
+        {
+          "date": "2015-11-01",
+          "month": "2015-11",
+          "series": "AFTK（千单位）",
+          "value": 1442174
+        },
+        {
+          "date": "2015-11-01",
+          "month": "2015-11",
+          "series": "RFTK（千单位）",
+          "value": 966656
+        },
+        {
+          "date": "2016-01-01",
+          "month": "2016-01",
+          "series": "AFTK（千单位）",
+          "value": 1386291
+        },
+        {
+          "date": "2016-01-01",
+          "month": "2016-01",
+          "series": "RFTK（千单位）",
+          "value": 854218
+        },
+        {
+          "date": "2016-02-01",
+          "month": "2016-02",
+          "series": "AFTK（千单位）",
+          "value": 1174771
+        },
+        {
+          "date": "2016-02-01",
+          "month": "2016-02",
+          "series": "RFTK（千单位）",
+          "value": 681869
+        },
+        {
+          "date": "2016-03-01",
+          "month": "2016-03",
+          "series": "AFTK（千单位）",
+          "value": 1414529
+        },
+        {
+          "date": "2016-03-01",
+          "month": "2016-03",
+          "series": "RFTK（千单位）",
+          "value": 891344
+        },
+        {
+          "date": "2016-04-01",
+          "month": "2016-04",
+          "series": "AFTK（千单位）",
+          "value": 1345685
+        },
+        {
+          "date": "2016-04-01",
+          "month": "2016-04",
+          "series": "RFTK（千单位）",
+          "value": 853995
+        },
+        {
+          "date": "2016-05-01",
+          "month": "2016-05",
+          "series": "AFTK（千单位）",
+          "value": 1338976
+        },
+        {
+          "date": "2016-05-01",
+          "month": "2016-05",
+          "series": "RFTK（千单位）",
+          "value": 832716
+        },
+        {
+          "date": "2016-06-01",
+          "month": "2016-06",
+          "series": "AFTK（千单位）",
+          "value": 1360888
+        },
+        {
+          "date": "2016-06-01",
+          "month": "2016-06",
+          "series": "RFTK（千单位）",
+          "value": 875654
+        },
+        {
+          "date": "2016-07-01",
+          "month": "2016-07",
+          "series": "AFTK（千单位）",
+          "value": 1435009
+        },
+        {
+          "date": "2016-07-01",
+          "month": "2016-07",
+          "series": "RFTK（千单位）",
+          "value": 928329
+        },
+        {
+          "date": "2016-09-01",
+          "month": "2016-09",
+          "series": "AFTK（千单位）",
+          "value": 1419469
+        },
+        {
+          "date": "2016-09-01",
+          "month": "2016-09",
+          "series": "RFTK（千单位）",
+          "value": 922409
+        },
+        {
+          "date": "2016-11-01",
+          "month": "2016-11",
+          "series": "AFTK（千单位）",
+          "value": 1415148
+        },
+        {
+          "date": "2016-11-01",
+          "month": "2016-11",
+          "series": "RFTK（千单位）",
+          "value": 964393
+        },
+        {
+          "date": "2016-12-01",
+          "month": "2016-12",
+          "series": "AFTK（千单位）",
+          "value": 1452900
+        },
+        {
+          "date": "2016-12-01",
+          "month": "2016-12",
+          "series": "RFTK（千单位）",
+          "value": 1010258
+        },
+        {
+          "date": "2017-01-01",
+          "month": "2017-01",
+          "series": "AFTK（千单位）",
+          "value": 1393594
+        },
+        {
+          "date": "2017-01-01",
+          "month": "2017-01",
+          "series": "RFTK（千单位）",
+          "value": 862953
+        },
+        {
+          "date": "2017-02-01",
+          "month": "2017-02",
+          "series": "AFTK（千单位）",
+          "value": 1189317
+        },
+        {
+          "date": "2017-02-01",
+          "month": "2017-02",
+          "series": "RFTK（千单位）",
+          "value": 763545
+        },
+        {
+          "date": "2017-05-01",
+          "month": "2017-05",
+          "series": "AFTK（千单位）",
+          "value": 1355074
+        },
+        {
+          "date": "2017-05-01",
+          "month": "2017-05",
+          "series": "RFTK（千单位）",
+          "value": 899077
+        },
+        {
+          "date": "2017-06-01",
+          "month": "2017-06",
+          "series": "AFTK（千单位）",
+          "value": 1426487
+        },
+        {
+          "date": "2017-06-01",
+          "month": "2017-06",
+          "series": "RFTK（千单位）",
+          "value": 974353
+        },
+        {
+          "date": "2017-08-01",
+          "month": "2017-08",
+          "series": "AFTK（千单位）",
+          "value": 1487172
+        },
+        {
+          "date": "2017-08-01",
+          "month": "2017-08",
+          "series": "RFTK（千单位）",
+          "value": 974471
+        },
+        {
+          "date": "2017-12-01",
+          "month": "2017-12",
+          "series": "AFTK（千单位）",
+          "value": 1535346
+        },
+        {
+          "date": "2017-12-01",
+          "month": "2017-12",
+          "series": "RFTK（千单位）",
+          "value": 1103297
+        },
+        {
+          "date": "2018-01-01",
+          "month": "2018-01",
+          "series": "AFTK（千单位）",
+          "value": 1457391
+        },
+        {
+          "date": "2018-01-01",
+          "month": "2018-01",
+          "series": "RFTK（千单位）",
+          "value": 953845
+        },
+        {
+          "date": "2018-02-01",
+          "month": "2018-02",
+          "series": "AFTK（千单位）",
+          "value": 1258078
+        },
+        {
+          "date": "2018-02-01",
+          "month": "2018-02",
+          "series": "RFTK（千单位）",
+          "value": 826640
+        },
+        {
+          "date": "2018-03-01",
+          "month": "2018-03",
+          "series": "AFTK（千单位）",
+          "value": 1525512
+        },
+        {
+          "date": "2018-03-01",
+          "month": "2018-03",
+          "series": "RFTK（千单位）",
+          "value": 1078187
+        },
+        {
+          "date": "2018-05-01",
+          "month": "2018-05",
+          "series": "AFTK（千单位）",
+          "value": 1407234
+        },
+        {
+          "date": "2018-05-01",
+          "month": "2018-05",
+          "series": "RFTK（千单位）",
+          "value": 965348
+        },
+        {
+          "date": "2018-06-01",
+          "month": "2018-06",
+          "series": "AFTK（千单位）",
+          "value": 1455599
+        },
+        {
+          "date": "2018-06-01",
+          "month": "2018-06",
+          "series": "RFTK（千单位）",
+          "value": 1027726
+        },
+        {
+          "date": "2018-08-01",
+          "month": "2018-08",
+          "series": "AFTK（千单位）",
+          "value": 1529492
+        },
+        {
+          "date": "2018-08-01",
+          "month": "2018-08",
+          "series": "RFTK（千单位）",
+          "value": 1046684
+        },
+        {
+          "date": "2018-10-01",
+          "month": "2018-10",
+          "series": "AFTK（千单位）",
+          "value": 1534925
+        },
+        {
+          "date": "2018-10-01",
+          "month": "2018-10",
+          "series": "RFTK（千单位）",
+          "value": 1080578
+        },
+        {
+          "date": "2018-11-01",
+          "month": "2018-11",
+          "series": "AFTK（千单位）",
+          "value": 1512205
+        },
+        {
+          "date": "2018-11-01",
+          "month": "2018-11",
+          "series": "RFTK（千单位）",
+          "value": 1060413
+        },
+        {
+          "date": "2018-12-01",
+          "month": "2018-12",
+          "series": "AFTK（千单位）",
+          "value": 1534617
+        },
+        {
+          "date": "2018-12-01",
+          "month": "2018-12",
+          "series": "RFTK（千单位）",
+          "value": 1038623
+        },
+        {
+          "date": "2019-03-01",
+          "month": "2019-03",
+          "series": "AFTK（千单位）",
+          "value": 1529800
+        },
+        {
+          "date": "2019-03-01",
+          "month": "2019-03",
+          "series": "RFTK（千单位）",
+          "value": 1047351
+        },
+        {
+          "date": "2019-05-01",
+          "month": "2019-05",
+          "series": "AFTK（千单位）",
+          "value": 1471533
+        },
+        {
+          "date": "2019-05-01",
+          "month": "2019-05",
+          "series": "RFTK（千单位）",
+          "value": 940209
+        },
+        {
+          "date": "2019-06-01",
+          "month": "2019-06",
+          "series": "AFTK（千单位）",
+          "value": 1477548
+        },
+        {
+          "date": "2019-06-01",
+          "month": "2019-06",
+          "series": "RFTK（千单位）",
+          "value": 928056
+        },
+        {
+          "date": "2019-08-01",
+          "month": "2019-08",
+          "series": "AFTK（千单位）",
+          "value": 1520626
+        },
+        {
+          "date": "2019-08-01",
+          "month": "2019-08",
+          "series": "RFTK（千单位）",
+          "value": 925497
+        },
+        {
+          "date": "2019-10-01",
+          "month": "2019-10",
+          "series": "AFTK（千单位）",
+          "value": 1496317
+        },
+        {
+          "date": "2019-10-01",
+          "month": "2019-10",
+          "series": "RFTK（千单位）",
+          "value": 1017110
+        },
+        {
+          "date": "2019-11-01",
+          "month": "2019-11",
+          "series": "AFTK（千单位）",
+          "value": 1455051
+        },
+        {
+          "date": "2019-11-01",
+          "month": "2019-11",
+          "series": "RFTK（千单位）",
+          "value": 998641
+        },
+        {
+          "date": "2019-12-01",
+          "month": "2019-12",
+          "series": "AFTK（千单位）",
+          "value": 1475946
+        },
+        {
+          "date": "2019-12-01",
+          "month": "2019-12",
+          "series": "RFTK（千单位）",
+          "value": 979537
+        },
+        {
+          "date": "2020-01-01",
+          "month": "2020-01",
+          "series": "AFTK（千单位）",
+          "value": 1422019
+        },
+        {
+          "date": "2020-01-01",
+          "month": "2020-01",
+          "series": "RFTK（千单位）",
+          "value": 855433
+        },
+        {
+          "date": "2020-02-01",
+          "month": "2020-02",
+          "series": "AFTK（千单位）",
+          "value": 1048778
+        },
+        {
+          "date": "2020-02-01",
+          "month": "2020-02",
+          "series": "RFTK（千单位）",
+          "value": 698019
+        },
+        {
+          "date": "2020-03-01",
+          "month": "2020-03",
+          "series": "AFTK（千单位）",
+          "value": 960608
+        },
+        {
+          "date": "2020-03-01",
+          "month": "2020-03",
+          "series": "RFTK（千单位）",
+          "value": 743757
+        },
+        {
+          "date": "2020-04-01",
+          "month": "2020-04",
+          "series": "AFTK（千单位）",
+          "value": 811393
+        },
+        {
+          "date": "2020-04-01",
+          "month": "2020-04",
+          "series": "RFTK（千单位）",
+          "value": 568988
+        },
+        {
+          "date": "2021-03-01",
+          "month": "2021-03",
+          "series": "AFTK（千单位）",
+          "value": 582431
+        },
+        {
+          "date": "2021-03-01",
+          "month": "2021-03",
+          "series": "RFTK（千单位）",
+          "value": 503057
+        },
+        {
+          "date": "2021-04-01",
+          "month": "2021-04",
+          "series": "AFTK（千单位）",
+          "value": 474008
+        },
+        {
+          "date": "2021-04-01",
+          "month": "2021-04",
+          "series": "RFTK（千单位）",
+          "value": 393333
+        },
+        {
+          "date": "2021-05-01",
+          "month": "2021-05",
+          "series": "AFTK（千单位）",
+          "value": 689470
+        },
+        {
+          "date": "2021-05-01",
+          "month": "2021-05",
+          "series": "RFTK（千单位）",
+          "value": 558458
+        },
+        {
+          "date": "2021-06-01",
+          "month": "2021-06",
+          "series": "AFTK（千单位）",
+          "value": 821730
+        },
+        {
+          "date": "2021-06-01",
+          "month": "2021-06",
+          "series": "RFTK（千单位）",
+          "value": 661906
+        },
+        {
+          "date": "2021-07-01",
+          "month": "2021-07",
+          "series": "AFTK（千单位）",
+          "value": 921492
+        },
+        {
+          "date": "2021-07-01",
+          "month": "2021-07",
+          "series": "RFTK（千单位）",
+          "value": 753812
+        },
+        {
+          "date": "2021-08-01",
+          "month": "2021-08",
+          "series": "AFTK（千单位）",
+          "value": 1007351
+        },
+        {
+          "date": "2021-08-01",
+          "month": "2021-08",
+          "series": "RFTK（千单位）",
+          "value": 783031
+        },
+        {
+          "date": "2021-09-01",
+          "month": "2021-09",
+          "series": "AFTK（千单位）",
+          "value": 1033340
+        },
+        {
+          "date": "2021-09-01",
+          "month": "2021-09",
+          "series": "RFTK（千单位）",
+          "value": 823088
+        },
+        {
+          "date": "2021-10-01",
+          "month": "2021-10",
+          "series": "AFTK（千单位）",
+          "value": 1043581
+        },
+        {
+          "date": "2021-10-01",
+          "month": "2021-10",
+          "series": "RFTK（千单位）",
+          "value": 865226
+        },
+        {
+          "date": "2021-11-01",
+          "month": "2021-11",
+          "series": "AFTK（千单位）",
+          "value": 1039477
+        },
+        {
+          "date": "2021-11-01",
+          "month": "2021-11",
+          "series": "RFTK（千单位）",
+          "value": 858515
+        },
+        {
+          "date": "2021-12-01",
+          "month": "2021-12",
+          "series": "AFTK（千单位）",
+          "value": 990863
+        },
+        {
+          "date": "2021-12-01",
+          "month": "2021-12",
+          "series": "RFTK（千单位）",
+          "value": 835068
+        },
+        {
+          "date": "2022-01-01",
+          "month": "2022-01",
+          "series": "AFTK（千单位）",
+          "value": 310964
+        },
+        {
+          "date": "2022-01-01",
+          "month": "2022-01",
+          "series": "RFTK（千单位）",
+          "value": 238240
+        },
+        {
+          "date": "2022-02-01",
+          "month": "2022-02",
+          "series": "AFTK（千单位）",
+          "value": 298799
+        },
+        {
+          "date": "2022-02-01",
+          "month": "2022-02",
+          "series": "RFTK（千单位）",
+          "value": 240478
+        },
+        {
+          "date": "2022-03-01",
+          "month": "2022-03",
+          "series": "AFTK（千单位）",
+          "value": 442161
+        },
+        {
+          "date": "2022-03-01",
+          "month": "2022-03",
+          "series": "RFTK（千单位）",
+          "value": 360413
+        },
+        {
+          "date": "2022-04-01",
+          "month": "2022-04",
+          "series": "AFTK（千单位）",
+          "value": 425603
+        },
+        {
+          "date": "2022-04-01",
+          "month": "2022-04",
+          "series": "RFTK（千单位）",
+          "value": 341508
+        },
+        {
+          "date": "2022-05-01",
+          "month": "2022-05",
+          "series": "AFTK（千单位）",
+          "value": 498218
+        },
+        {
+          "date": "2022-05-01",
+          "month": "2022-05",
+          "series": "RFTK（千单位）",
+          "value": 377237
+        },
+        {
+          "date": "2022-06-01",
+          "month": "2022-06",
+          "series": "AFTK（千单位）",
+          "value": 825470
+        },
+        {
+          "date": "2022-06-01",
+          "month": "2022-06",
+          "series": "RFTK（千单位）",
+          "value": 564955
+        },
+        {
+          "date": "2022-07-01",
+          "month": "2022-07",
+          "series": "AFTK（千单位）",
+          "value": 770243
+        },
+        {
+          "date": "2022-07-01",
+          "month": "2022-07",
+          "series": "RFTK（千单位）",
+          "value": 546796
+        },
+        {
+          "date": "2022-08-01",
+          "month": "2022-08",
+          "series": "AFTK（千单位）",
+          "value": 895827
+        },
+        {
+          "date": "2022-08-01",
+          "month": "2022-08",
+          "series": "RFTK（千单位）",
+          "value": 600283
+        },
+        {
+          "date": "2022-09-01",
+          "month": "2022-09",
+          "series": "AFTK（千单位）",
+          "value": 888858
+        },
+        {
+          "date": "2022-09-01",
+          "month": "2022-09",
+          "series": "RFTK（千单位）",
+          "value": 590115
+        },
+        {
+          "date": "2022-10-01",
+          "month": "2022-10",
+          "series": "AFTK（千单位）",
+          "value": 940044
+        },
+        {
+          "date": "2022-10-01",
+          "month": "2022-10",
+          "series": "RFTK（千单位）",
+          "value": 648535
+        },
+        {
+          "date": "2022-11-01",
+          "month": "2022-11",
+          "series": "AFTK（千单位）",
+          "value": 925416
+        },
+        {
+          "date": "2022-11-01",
+          "month": "2022-11",
+          "series": "RFTK（千单位）",
+          "value": 619556
+        },
+        {
+          "date": "2022-12-01",
+          "month": "2022-12",
+          "series": "AFTK（千单位）",
+          "value": 959454
+        },
+        {
+          "date": "2022-12-01",
+          "month": "2022-12",
+          "series": "RFTK（千单位）",
+          "value": 646055
+        },
+        {
+          "date": "2023-01-01",
+          "month": "2023-01",
+          "series": "AFTK（千单位）",
+          "value": 922817
+        },
+        {
+          "date": "2023-01-01",
+          "month": "2023-01",
+          "series": "RFTK（千单位）",
+          "value": 573928
+        },
+        {
+          "date": "2023-02-01",
+          "month": "2023-02",
+          "series": "AFTK（千单位）",
+          "value": 914691
+        },
+        {
+          "date": "2023-02-01",
+          "month": "2023-02",
+          "series": "RFTK（千单位）",
+          "value": 610458
+        },
+        {
+          "date": "2023-03-01",
+          "month": "2023-03",
+          "series": "AFTK（千单位）",
+          "value": 1090725
+        },
+        {
+          "date": "2023-03-01",
+          "month": "2023-03",
+          "series": "RFTK（千单位）",
+          "value": 729860
+        },
+        {
+          "date": "2023-04-01",
+          "month": "2023-04",
+          "series": "AFTK（千单位）",
+          "value": 1037376
+        },
+        {
+          "date": "2023-04-01",
+          "month": "2023-04",
+          "series": "RFTK（千单位）",
+          "value": 660218
+        },
+        {
+          "date": "2023-05-01",
+          "month": "2023-05",
+          "series": "AFTK（千单位）",
+          "value": 1063947
+        },
+        {
+          "date": "2023-05-01",
+          "month": "2023-05",
+          "series": "RFTK（千单位）",
+          "value": 654025
+        },
+        {
+          "date": "2023-06-01",
+          "month": "2023-06",
+          "series": "AFTK（千单位）",
+          "value": 1064963
+        },
+        {
+          "date": "2023-06-01",
+          "month": "2023-06",
+          "series": "RFTK（千单位）",
+          "value": 657208
+        },
+        {
+          "date": "2023-07-01",
+          "month": "2023-07",
+          "series": "AFTK（千单位）",
+          "value": 1138895
+        },
+        {
+          "date": "2023-07-01",
+          "month": "2023-07",
+          "series": "RFTK（千单位）",
+          "value": 681418
+        },
+        {
+          "date": "2023-08-01",
+          "month": "2023-08",
+          "series": "AFTK（千单位）",
+          "value": 1155502
+        },
+        {
+          "date": "2023-08-01",
+          "month": "2023-08",
+          "series": "RFTK（千单位）",
+          "value": 679767
+        },
+        {
+          "date": "2023-09-01",
+          "month": "2023-09",
+          "series": "AFTK（千单位）",
+          "value": 1128196
+        },
+        {
+          "date": "2023-09-01",
+          "month": "2023-09",
+          "series": "RFTK（千单位）",
+          "value": 689625
+        },
+        {
+          "date": "2023-10-01",
+          "month": "2023-10",
+          "series": "AFTK（千单位）",
+          "value": 1182046
+        },
+        {
+          "date": "2023-10-01",
+          "month": "2023-10",
+          "series": "RFTK（千单位）",
+          "value": 717543
+        },
+        {
+          "date": "2023-11-01",
+          "month": "2023-11",
+          "series": "AFTK（千单位）",
+          "value": 1157726
+        },
+        {
+          "date": "2023-11-01",
+          "month": "2023-11",
+          "series": "RFTK（千单位）",
+          "value": 707800
+        },
+        {
+          "date": "2023-12-01",
+          "month": "2023-12",
+          "series": "AFTK（千单位）",
+          "value": 1211755
+        },
+        {
+          "date": "2023-12-01",
+          "month": "2023-12",
+          "series": "RFTK（千单位）",
+          "value": 737251
+        },
+        {
+          "date": "2024-01-01",
+          "month": "2024-01",
+          "series": "AFTK（千单位）",
+          "value": 1091387
+        },
+        {
+          "date": "2024-01-01",
+          "month": "2024-01",
+          "series": "RFTK（千单位）",
+          "value": 639528
+        },
+        {
+          "date": "2024-02-01",
+          "month": "2024-02",
+          "series": "AFTK（千单位）",
+          "value": 1069447
+        },
+        {
+          "date": "2024-02-01",
+          "month": "2024-02",
+          "series": "RFTK（千单位）",
+          "value": 633590
+        },
+        {
+          "date": "2024-03-01",
+          "month": "2024-03",
+          "series": "AFTK（千单位）",
+          "value": 1212691
+        },
+        {
+          "date": "2024-03-01",
+          "month": "2024-03",
+          "series": "RFTK（千单位）",
+          "value": 759758
+        },
+        {
+          "date": "2024-04-01",
+          "month": "2024-04",
+          "series": "AFTK（千单位）",
+          "value": 1105370
+        },
+        {
+          "date": "2024-04-01",
+          "month": "2024-04",
+          "series": "RFTK（千单位）",
+          "value": 657303
+        },
+        {
+          "date": "2024-05-01",
+          "month": "2024-05",
+          "series": "AFTK（千单位）",
+          "value": 1144179
+        },
+        {
+          "date": "2024-05-01",
+          "month": "2024-05",
+          "series": "RFTK（千单位）",
+          "value": 679181
+        },
         {
           "date": "2024-06-01",
           "month": "2024-06",
@@ -93673,7 +97887,7 @@
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-transport/",
-    "snapshotId": "724684de965e8b6e",
+    "snapshotId": "3d46fac5d940a52e",
     "dataAsOf": "2026-12-05"
   }
 }
