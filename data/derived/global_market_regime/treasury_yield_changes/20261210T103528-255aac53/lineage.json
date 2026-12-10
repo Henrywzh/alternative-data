@@ -1,0 +1,24 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-10T10:35:28.702846Z",
+  "dataset_name": "treasury_yield_changes",
+  "run_id": "20261210T103528-255aac53",
+  "created_at": "2026-12-10T10:35:46.750230Z",
+  "records": 13,
+  "columns": [
+    "row_kind",
+    "indicator_id",
+    "maturity",
+    "tenor_months",
+    "maturity_en",
+    "maturity_zh",
+    "as_of",
+    "yield_pct",
+    "change_1d_bp",
+    "change_1w_bp",
+    "change_1m_bp",
+    "change_ytd_bp",
+    "us10y_vs_threshold_bp"
+  ],
+  "sha256": "6c3d76c4a014c8487c2943824a1d14512056159e7d0cdba6e65e8d4ac55a5920"
+}
