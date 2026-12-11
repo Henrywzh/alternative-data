@@ -6,7 +6,7 @@
     "title": "香港交通与航空监测",
     "description": "港铁月度客运量（本地/跨境/高铁）、国泰航空及香港国际机场流量、六家中国上市航空公司客运与货运运营数据、运输署公共交通/私家车/电动车登记、C&SD跨境移动及传感器停车位占用率数据。",
     "sector": "hk-transport",
-    "generatedAt": "2026-12-10T22:42:55.347406Z",
+    "generatedAt": "2026-12-11T23:31:10.534777Z",
     "cards": [
       {
         "id": "mtr_card",
@@ -2054,7 +2054,7 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-10T22:42:55.347406Z",
+    "generatedAt": "2026-12-11T23:31:10.534777Z",
     "status": "ready",
     "datasets": {
       "kpi_mtr": [
@@ -9214,9 +9214,9 @@
         {
           "date": "2026-05-01 00:00:00",
           "month": "2026-05",
-          "hkia_passengers": 5305000,
-          "hkia_aircraft_movements": 33655,
-          "hkia_freight_tonnes": 433000,
+          "hkia_passengers": 5301965,
+          "hkia_aircraft_movements": 33652,
+          "hkia_freight_tonnes": 445584,
           "cathay_passengers": 2668469,
           "cathay_rpk_thousands": 10988053,
           "cathay_ask_thousands": 12661433,
@@ -9233,9 +9233,9 @@
         {
           "date": "2026-06-01 00:00:00",
           "month": "2026-06",
-          "hkia_passengers": 5092000,
-          "hkia_aircraft_movements": 31940,
-          "hkia_freight_tonnes": 434000,
+          "hkia_passengers": 5046901,
+          "hkia_aircraft_movements": 31939,
+          "hkia_freight_tonnes": 434248,
           "cathay_passengers": 2582868,
           "cathay_rpk_thousands": 10690055,
           "cathay_ask_thousands": 12232841,
@@ -97887,7 +97887,7 @@
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-transport/",
-    "snapshotId": "3d46fac5d940a52e",
+    "snapshotId": "da8b523a15119374",
     "dataAsOf": "2026-12-05"
   }
 }
