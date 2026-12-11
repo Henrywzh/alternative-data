@@ -1,7 +1,7 @@
 {
   "dataset": "coinbase_premium",
   "source": "live",
-  "fetched_at": "2026-12-10T11:18:10.488326+00:00",
+  "fetched_at": "2026-12-11T11:14:06.932461+00:00",
   "rows": 1,
   "latest_date": null,
   "provider": "coinbase+binance"
