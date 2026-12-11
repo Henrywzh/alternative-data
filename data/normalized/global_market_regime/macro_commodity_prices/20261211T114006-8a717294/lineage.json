@@ -1,0 +1,21 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-11T11:40:06.151518Z",
+  "dataset_name": "macro_commodity_prices",
+  "run_id": "20261211T114006-8a717294",
+  "created_at": "2026-12-11T11:40:28.735715Z",
+  "records": 27023,
+  "columns": [
+    "date",
+    "asset_id",
+    "symbol",
+    "label_en",
+    "label_zh",
+    "group",
+    "unit",
+    "close",
+    "source",
+    "retrieved_at"
+  ],
+  "sha256": "cbf7c6993fe5dcd050636e5b9547a16f8954e12edda709e5ad9a2dd56165a94f"
+}
