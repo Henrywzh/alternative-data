@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-11T00:14:12.522604Z · Status: **degraded**
+Generated: 2026-12-12T00:33:08.271503Z · Status: **degraded**
 
-Source commit: `9c9fd65f4feb0f58f82ee9ab80c55882724b9e1a`
+Source commit: `ef052efbcd9d1ec1dd67023417375cccd8e9f1ad`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -21,7 +21,7 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | HK Transport & Aviation Sector Monitor | Fleet | 2026-10-01 | current | total_registered: 651368.0 vehicles; ev_share_pct: 27.8044 percent; ev_share_change_pp: 0.1803 percentage_points |
 | HK Transport & Aviation Sector Monitor | Private Car First Reg | 2026-09-01 | stale | total_first_reg: 2698.0 vehicles; electric_first_reg: 1316.0 vehicles; ev_share_pct: 48.7769 percent |
 | HK Utilities & Infrastructure Sector Monitor | Clp | 2026-03-31 | stale | latest: 7319.0 GWh; commercial_gwh: 3032.0 GWh; ai_data_centre_yoy_pct: 11.1 percent |
-| HK Utilities & Infrastructure Sector Monitor | Towngas | 2026-09-01 | stale | latest: 1875.3 TJ; domestic_tj: 865.3 TJ; commercial_tj: 880.7 TJ |
+| HK Utilities & Infrastructure Sector Monitor | Towngas | 2026-10-01 | current | latest: 1833.6 TJ; domestic_tj: 856.1 TJ; commercial_tj: 855.8 TJ |
 | Hong Kong Telecom Sector Monitor | Hkt | 2026-06-30 | current (partial_metric_coverage) | latest_arpu: None HKD; postpaid_subscribers_thousands: 3522.0 thousand_subscribers; ftth_connections_thousands: 1101.0 thousand_connections |
 | Hong Kong Telecom Sector Monitor | Smartone | 2026-06-30 | current (partial_metric_coverage) | latest_arpu: 220.0 HKD; postpaid_subscribers_thousands: None thousand_subscribers; arpu_5g_to_4g_ratio: 2.0 ratio |
 | Hong Kong Telecom Sector Monitor | Hutchison | 2026-06-30 | current | latest_gross_arpu: 184.0 HKD; latest_net_arpu: 173.0 HKD; postpaid_customers_thousands: 1304.0 thousand_subscribers; churn_rate_pct: 0.9 percent |
@@ -39,14 +39,7 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- quality_change: hk-labour-market/labour_demand_card
-- quality_change: hk-labour-market/labour_force_card
-- quality_change: hk-labour-market/wage_card
-- quality_change: hk-population-migration/mpfa_departure
-- revision: hk-transport/cathay_card
-- quality_change: hk-transport/journeys_card
-- quality_change: hk-transport/mtr_card
-- quality_change: hk-transport/private_car_first_reg_card
+- new_observation: hk-utilities/towngas_card
 
 ## Excluded coverage
 
