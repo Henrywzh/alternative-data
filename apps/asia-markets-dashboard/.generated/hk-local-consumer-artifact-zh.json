@@ -5,7 +5,7 @@
     "surface": "dashboard",
     "title": "香港本地消费监测",
     "description": "极端天气干扰时长、港元/人民币汇率、跨境出入境人流（北上/南下）、黄金原料成本、零售销售、餐饮收益及消费股估值的来源快照。",
-    "generatedAt": "2026-12-12T22:12:43.119922Z",
+    "generatedAt": "2026-12-13T21:35:20.833038Z",
     "cards": [
       {
         "id": "northbound_card",
@@ -1234,7 +1234,7 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `8a443fc78da247fa` · 生成于 2026-12-12T22:12:43.119922Z。"
+        "body": "**数据快照：** `62969b8a268c0cc4` · 生成于 2026-12-13T21:35:20.833038Z。"
       },
       {
         "id": "demand_signals_section",
@@ -1458,7 +1458,7 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-12T22:12:43.119922Z",
+    "generatedAt": "2026-12-13T21:35:20.833038Z",
     "status": "ready",
     "datasets": {
       "kpi_weather": [
@@ -2330,18 +2330,18 @@
       "severe_weather_log": [],
       "kpi_northbound": [
         {
-          "latest": 272724.1,
-          "period_change": -0.011763,
-          "year_change": -0.121675,
-          "observation_date": "2026-12-11"
+          "latest": 270704.6,
+          "period_change": -0.007405,
+          "year_change": -0.117056,
+          "observation_date": "2026-12-12"
         }
       ],
       "kpi_southbound": [
         {
-          "latest": 107277.4,
-          "period_change": -0.008274,
-          "year_change": -0.006476,
-          "observation_date": "2026-12-11"
+          "latest": 107004.4,
+          "period_change": -0.002545,
+          "year_change": -0.010852,
+          "observation_date": "2026-12-12"
         }
       ],
       "immigration_trend_history": [
@@ -3563,7 +3563,7 @@
           "pe_ttm": 8.41,
           "pb_ratio": 0.86,
           "market_cap_hkd_b": 1.716,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "00590.HK",
@@ -3571,7 +3571,7 @@
           "pe_ttm": 5.05,
           "pb_ratio": 0.7,
           "market_cap_hkd_b": 10.791,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "01255.HK",
@@ -3579,7 +3579,7 @@
           "pe_ttm": -40.28,
           "pb_ratio": -5.52,
           "market_cap_hkd_b": 0.304,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "00052.HK",
@@ -3587,7 +3587,7 @@
           "pe_ttm": 12.75,
           "pb_ratio": 1.17,
           "market_cap_hkd_b": 0.782,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "00341.HK",
@@ -3595,7 +3595,7 @@
           "pe_ttm": 14.88,
           "pb_ratio": 1.25,
           "market_cap_hkd_b": 3.253,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "00178.HK",
@@ -3603,7 +3603,7 @@
           "pe_ttm": 12.64,
           "pb_ratio": 3.14,
           "market_cap_hkd_b": 4.05,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "01910.HK",
@@ -3611,7 +3611,7 @@
           "pe_ttm": 10.65,
           "pb_ratio": 1.66,
           "market_cap_hkd_b": 20.582,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "01913.HK",
@@ -3619,7 +3619,7 @@
           "pe_ttm": 12.85,
           "pb_ratio": 2.22,
           "market_cap_hkd_b": 91.094,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "00116.HK",
@@ -3627,7 +3627,7 @@
           "pe_ttm": 2.86,
           "pb_ratio": 0.52,
           "market_cap_hkd_b": 8.477,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "01929.HK",
@@ -3635,7 +3635,7 @@
           "pe_ttm": 10.04,
           "pb_ratio": 3.59,
           "market_cap_hkd_b": 115.535,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "ticker": "06811.HK",
@@ -3643,7 +3643,7 @@
           "pe_ttm": 11.24,
           "pb_ratio": 1.72,
           "market_cap_hkd_b": 1.598,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         }
       ],
       "valuation_pe_chart": [
@@ -3689,14 +3689,6 @@
         }
       ],
       "valuation_history": [
-        {
-          "date": "2025-12-13",
-          "ticker": "01910.HK",
-          "company_name": "Samsonite",
-          "pe_ttm": 11.48,
-          "pb_ratio": 2.32,
-          "market_cap_hkd_b": 26.962
-        },
         {
           "date": "2025-12-14",
           "ticker": "01910.HK",
@@ -6610,12 +6602,12 @@
           "market_cap_hkd_b": 20.582
         },
         {
-          "date": "2025-12-13",
-          "ticker": "01913.HK",
-          "company_name": "Prada",
-          "pe_ttm": 15.19,
-          "pb_ratio": 3.02,
-          "market_cap_hkd_b": 117.706
+          "date": "2026-12-13",
+          "ticker": "01910.HK",
+          "company_name": "Samsonite",
+          "pe_ttm": 10.65,
+          "pb_ratio": 1.66,
+          "market_cap_hkd_b": 20.582
         },
         {
           "date": "2025-12-14",
@@ -9530,12 +9522,12 @@
           "market_cap_hkd_b": 91.094
         },
         {
-          "date": "2025-12-13",
-          "ticker": "01929.HK",
-          "company_name": "Chow Tai Fook Jewellery",
-          "pe_ttm": 21.87,
-          "pb_ratio": 4.95,
-          "market_cap_hkd_b": 129.428
+          "date": "2026-12-13",
+          "ticker": "01913.HK",
+          "company_name": "Prada",
+          "pe_ttm": 12.85,
+          "pb_ratio": 2.22,
+          "market_cap_hkd_b": 91.094
         },
         {
           "date": "2025-12-14",
@@ -12443,6 +12435,14 @@
         },
         {
           "date": "2026-12-12",
+          "ticker": "01929.HK",
+          "company_name": "Chow Tai Fook Jewellery",
+          "pe_ttm": 10.04,
+          "pb_ratio": 3.59,
+          "market_cap_hkd_b": 115.535
+        },
+        {
+          "date": "2026-12-13",
           "ticker": "01929.HK",
           "company_name": "Chow Tai Fook Jewellery",
           "pe_ttm": 10.04,
@@ -20283,18 +20283,18 @@
       ],
       "kpi_fehd": [
         {
-          "latest": 17293,
-          "observation_date": "2026-12-12"
+          "latest": 17289,
+          "observation_date": "2026-12-13"
         }
       ],
       "fehd_district_density": [
         {
           "district_name": "油尖",
-          "count": 1886
+          "count": 1885
         },
         {
           "district_name": "中西区",
-          "count": 1801
+          "count": 1799
         },
         {
           "district_name": "湾仔",
@@ -20354,7 +20354,7 @@
         },
         {
           "district_name": "大埔",
-          "count": 433
+          "count": 432
         },
         {
           "district_name": "北区",
@@ -20367,8 +20367,8 @@
       ],
       "fehd_opened_closed": [
         {
-          "generation_date": "2026-12-12",
-          "prior_generation_date": "2026-12-12",
+          "generation_date": "2026-12-13",
+          "prior_generation_date": "2026-12-13",
           "opened": 0,
           "closed": 0,
           "net_change": 0
@@ -20382,7 +20382,7 @@
           "status": "健康",
           "latest_observation": "2026-12-01",
           "records": 966,
-          "freshness": "11 天前",
+          "freshness": "12 天前",
           "notes": "每月八号或以上风球及红色/黑色暴雨警告时长，并列港元/人民币汇率。"
         },
         {
@@ -20390,8 +20390,8 @@
           "dataset": "出入境旅客通关",
           "type": "指标",
           "status": "健康",
-          "latest_observation": "2026-12-11",
-          "records": 2171,
+          "latest_observation": "2026-12-12",
+          "records": 2172,
           "freshness": "1 天前",
           "notes": "覆盖17个管制站的香港居民及内地访客每日通关量。"
         },
@@ -20402,7 +20402,7 @@
           "status": "健康",
           "latest_observation": "2026-12-09",
           "records": 2588,
-          "freshness": "3 天前",
+          "freshness": "4 天前",
           "notes": "每日上午/下午基准价。"
         },
         {
@@ -20410,7 +20410,7 @@
           "dataset": "香港消费股估值",
           "type": "指标",
           "status": "健康",
-          "latest_observation": "2026-12-12",
+          "latest_observation": "2026-12-13",
           "records": 4015,
           "freshness": "0 天前",
           "notes": "仅提供市盈率（TTM）、市净率和市值；该接口没有股息率指标。"
@@ -20422,7 +20422,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 6625,
-          "freshness": "72 天前",
+          "freshness": "73 天前",
           "notes": "25个零售类别，自2004年起按月统计。"
         },
         {
@@ -20432,7 +20432,7 @@
           "status": "健康",
           "latest_observation": "2026-09-30",
           "records": 528,
-          "freshness": "73 天前",
+          "freshness": "74 天前",
           "notes": "仅提供全行业购货额；未公布分类型购货额。"
         },
         {
@@ -20454,7 +20454,7 @@
           "status": "健康",
           "latest_observation": "2026-12-01",
           "records": 966,
-          "freshness": "11 天前",
+          "freshness": "12 天前",
           "notes": "每月八号或以上风球及红色/黑色暴雨警告时长，并列港元/人民币汇率。"
         },
         {
@@ -20462,8 +20462,8 @@
           "dataset": "出入境旅客通关",
           "type": "指标",
           "status": "健康",
-          "latest_observation": "2026-12-11",
-          "records": 2171,
+          "latest_observation": "2026-12-12",
+          "records": 2172,
           "freshness": "1 天前",
           "notes": "覆盖17个管制站的香港居民及内地访客每日通关量。"
         },
@@ -20474,7 +20474,7 @@
           "status": "健康",
           "latest_observation": "2026-12-09",
           "records": 2588,
-          "freshness": "3 天前",
+          "freshness": "4 天前",
           "notes": "每日上午/下午基准价。"
         },
         {
@@ -20482,7 +20482,7 @@
           "dataset": "香港消费股估值",
           "type": "指标",
           "status": "健康",
-          "latest_observation": "2026-12-12",
+          "latest_observation": "2026-12-13",
           "records": 4015,
           "freshness": "0 天前",
           "notes": "仅提供市盈率（TTM）、市净率和市值；该接口没有股息率指标。"
@@ -20494,7 +20494,7 @@
           "status": "健康",
           "latest_observation": "2026-10-01",
           "records": 6625,
-          "freshness": "72 天前",
+          "freshness": "73 天前",
           "notes": "25个零售类别，自2004年起按月统计。"
         },
         {
@@ -20504,7 +20504,7 @@
           "status": "健康",
           "latest_observation": "2026-09-30",
           "records": 528,
-          "freshness": "73 天前",
+          "freshness": "74 天前",
           "notes": "仅提供全行业购货额；未公布分类型购货额。"
         },
         {
@@ -20530,7 +20530,15 @@
       ],
       "consumer_council_oilprice": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
+          "company": "Caltex",
+          "fuel_type": "普通汽油",
+          "discounted_price_hkd": 22.52,
+          "walkin_discount_hkd": 12.2,
+          "data_source": "live"
+        },
+        {
+          "date": "2026-12-13",
           "company": "PetroChina",
           "fuel_type": "普通汽油",
           "discounted_price_hkd": 27.72,
@@ -20538,15 +20546,7 @@
           "data_source": "live"
         },
         {
-          "date": "2026-12-12",
-          "company": "Shell",
-          "fuel_type": "普通汽油",
-          "discounted_price_hkd": 27.72,
-          "walkin_discount_hkd": 7,
-          "data_source": "live"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "company": "Sinopec",
           "fuel_type": "普通汽油",
           "discounted_price_hkd": 28.72,
@@ -20554,7 +20554,15 @@
           "data_source": "live"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
+          "company": "Shell",
+          "fuel_type": "普通汽油",
+          "discounted_price_hkd": 29.72,
+          "walkin_discount_hkd": 5,
+          "data_source": "live"
+        },
+        {
+          "date": "2026-12-13",
           "company": "Esso",
           "fuel_type": "普通汽油",
           "discounted_price_hkd": 33.12,
@@ -20562,51 +20570,43 @@
           "data_source": "live"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "company": "Caltex",
-          "fuel_type": "普通汽油",
-          "discounted_price_hkd": 33.82,
-          "walkin_discount_hkd": 0.9,
-          "data_source": "live"
-        },
-        {
-          "date": "2026-12-12",
-          "company": "PetroChina",
           "fuel_type": "高级汽油",
-          "discounted_price_hkd": 22.12,
-          "walkin_discount_hkd": 12.6,
+          "discounted_price_hkd": 22.52,
+          "walkin_discount_hkd": 14,
           "data_source": "live"
         },
         {
-          "date": "2026-12-12",
-          "company": "Shell",
+          "date": "2026-12-13",
+          "company": "PetroChina",
           "fuel_type": "高级汽油",
           "discounted_price_hkd": 29.52,
           "walkin_discount_hkd": 7,
           "data_source": "live"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "company": "Sinopec",
           "fuel_type": "高级汽油",
-          "discounted_price_hkd": 22.26,
-          "walkin_discount_hkd": 14.26,
+          "discounted_price_hkd": 28.72,
+          "walkin_discount_hkd": 7.8,
           "data_source": "live"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
+          "company": "Shell",
+          "fuel_type": "高级汽油",
+          "discounted_price_hkd": 31.52,
+          "walkin_discount_hkd": 5,
+          "data_source": "live"
+        },
+        {
+          "date": "2026-12-13",
           "company": "Esso",
           "fuel_type": "高级汽油",
           "discounted_price_hkd": 34.92,
           "walkin_discount_hkd": 1.6,
-          "data_source": "live"
-        },
-        {
-          "date": "2026-12-12",
-          "company": "Caltex",
-          "fuel_type": "高级汽油",
-          "discounted_price_hkd": 35.62,
-          "walkin_discount_hkd": 0.9,
           "data_source": "live"
         }
       ],
@@ -28881,7 +28881,7 @@
         "url": "https://oil-price.consumer.org.hk/en",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 消费者委员会油价计算机。",
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28893,7 +28893,7 @@
         "url": "https://www.consumer.org.hk/node/32290/export-complaints/json?lang=en",
         "language": "JSON",
         "description": "构建时从公开来源读取并校验 消费者委员会投诉数据接口。",
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28905,7 +28905,7 @@
         "url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_en.csv",
         "language": "CSV / Parquet",
         "description": "构建时从公开来源读取并校验 Consumer Council Online Price Watch。",
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28921,7 +28921,7 @@
           "Latest is the most recent published PM benchmark fixing.",
           "Day and year movements are latest divided by the prior trading day or the observation on/before one year earlier, minus one."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28937,7 +28937,7 @@
           "PE (TTM), PB, and market cap (HKD bn) are each ticker's latest published daily value.",
           "No dividend-yield indicator exists on this endpoint; yield is not reported here."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28953,7 +28953,7 @@
           "All retail outlet is the classification group's own published total across all outlet types.",
           "Month and year movements are latest divided by the prior month or the observation twelve months earlier, minus one."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28969,7 +28969,7 @@
           "Purchases are only published sector-wide, not broken out by restaurant type.",
           "Quarter and year movements are latest divided by the prior quarter or the observation four quarters earlier, minus one."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -28985,7 +28985,7 @@
           "This is a current-state snapshot only -- the source has no issue-date or status-history field.",
           "Opened/closed counts compare this run's licence numbers against the most recently stored prior snapshot, and are unavailable until at least two runs have been persisted."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -29001,7 +29001,7 @@
           "Category sub-indices share the headline table's index basis but only start in 2005 -- thirty years shorter history.",
           "Month and year movements are latest divided by the prior month or the observation twelve months earlier, minus one."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -29018,7 +29018,7 @@
           "Southbound (南下) flow is daily Mainland visitor arrivals across all 17 control points, since Mainland visitors legitimately arrive by air, rail, and sea, not just by land.",
           "7-day moving averages (7d MA) smooth out day-of-week seasonality (weekend shopping spikes)."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -29035,7 +29035,7 @@
           "Red/Black Rainstorm hours measures total duration under Red or Black rainstorm warnings.",
           "RMB per 100 HKD is derived from FRED daily DEXCHUS and DEXHKUS rates."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -29050,7 +29050,7 @@
           "Total stores is each company's own latest snapshot count (not a cross-company-comparable unit -- a POP MART Roboshop and a Chow Tai Fook boutique are both counted as one location).",
           "This is a footprint snapshot, not a trend: most companies only have 1-2 dated snapshots so far, so month-over-month change is not yet meaningful."
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     },
     {
@@ -29064,13 +29064,13 @@
           "Validated live measure frames",
           "Declared future-source registry"
         ],
-        "executed_at": "2026-12-12T22:12:43.119922Z"
+        "executed_at": "2026-12-13T21:35:20.833038Z"
       }
     }
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-local-consumer/",
-    "snapshotId": "8a443fc78da247fa",
+    "snapshotId": "62969b8a268c0cc4",
     "dataAsOf": "2026-12-09"
   }
 }
