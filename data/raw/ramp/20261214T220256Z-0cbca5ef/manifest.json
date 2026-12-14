@@ -1,0 +1,22 @@
+{
+  "run_id": "20261214T220256Z-0cbca5ef",
+  "mode": "tokenomics",
+  "scraped_at": "2026-12-14T22:02:56.193578Z",
+  "status": "failed",
+  "datasets": [
+    {
+      "dataset_id": "ramp_ai_token_activity",
+      "status": "rejected",
+      "rows": 23521,
+      "note": "ramp_ai_token_activity: newest observation 2026-11-15 is more than 21 days old; ramp_ai_token_activity: token_spend is stale (2026-11-15); ramp_ai_token_activity: token_volume is stale (2026-11-15)"
+    },
+    {
+      "dataset_id": "ramp_ai_token_prices",
+      "status": "rejected",
+      "rows": 6120,
+      "note": "ramp_ai_token_prices: newest observation 2026-11-17 is more than 21 days old; ramp_ai_token_prices: anthropic/all_tokens is stale (2026-11-17); ramp_ai_token_prices: openai/all_tokens is stale (2026-11-17); ramp_ai_token_prices: anthropic/output is stale (2026-11-17); ramp_ai_token_prices: openai/output is stale (2026-11-17); ramp_ai_token_prices: anthropic/uncached_input is stale (2026-11-17); ramp_ai_token_prices: openai/uncached_input is stale (2026-11-17); ramp_ai_token_prices: blend/all_tokens is stale (2026-11-17); ramp_ai_token_prices: blend/output is stale (2026-11-17); ramp_ai_token_prices: blend/uncached_input is stale (2026-11-17)"
+    }
+  ],
+  "quality": {},
+  "error": "ramp_ai_token_activity: newest observation 2026-11-15 is more than 21 days old; ramp_ai_token_activity: token_spend is stale (2026-11-15); ramp_ai_token_activity: token_volume is stale (2026-11-15); ramp_ai_token_prices: newest observation 2026-11-17 is more than 21 days old; ramp_ai_token_prices: anthropic/all_tokens is stale (2026-11-17); ramp_ai_token_prices: openai/all_tokens is stale (2026-11-17); ramp_ai_token_prices: anthropic/output is stale (2026-11-17); ramp_ai_token_prices: openai/output is stale (2026-11-17); ramp_ai_token_prices: anthropic/uncached_input is stale (2026-11-17); ramp_ai_token_prices: openai/uncached_input is stale (2026-11-17); ramp_ai_token_prices: blend/all_tokens is stale (2026-11-17); ramp_ai_token_prices: blend/output is stale (2026-11-17); ramp_ai_token_prices: blend/uncached_input is stale (2026-11-17)"
+}
