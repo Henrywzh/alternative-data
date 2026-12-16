@@ -6,9 +6,9 @@
     "title": "香港人口、迁移与跨境数据监测",
     "description": "入境处高频每日出入境净流量、政府统计处人口估算与净移动、积金局永久离港强积金申索、教资会内地生入学人数及大湾区跨境车流/高铁客流。",
     "sector": "hk-population-migration",
-    "generatedAt": "2026-12-15T01:42:32.185539Z",
-    "dataAsOf": "2026-12-14",
-    "liveSourcesCount": 5,
+    "generatedAt": "2026-12-16T02:23:03.291084Z",
+    "dataAsOf": "2026-12-15",
+    "liveSourcesCount": 6,
     "totalSourcesCount": 6,
     "cards": [
       {
@@ -344,7 +344,7 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `64735646366b8fdb` · 生成于 2026-12-15T01:42:32.185539Z。这是已发布快照，不是实时连接。"
+        "body": "**数据快照：** `7991e18dc5b8a913` · 生成于 2026-12-16T02:23:03.291084Z。这是已发布快照，不是实时连接。"
       },
       {
         "id": "kpi_grid",
@@ -404,17 +404,10 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-15T01:42:32.185539Z",
-    "status": "partial",
+    "generatedAt": "2026-12-16T02:23:03.291084Z",
+    "status": "ready",
     "datasets": {
       "immd_daily_traffic": [
-        {
-          "date": "2025-12-15",
-          "hk_resident_net_flow": 21646,
-          "mainland_visitor_net_retention": 4168,
-          "hk_resident_departures_7d_ma": 338064.3,
-          "mainland_visitor_arrivals_7d_ma": 107573.9
-        },
         {
           "date": "2025-12-16",
           "hk_resident_net_flow": -5019,
@@ -2962,19 +2955,16 @@
           "mainland_visitor_net_retention": 3131,
           "hk_resident_departures_7d_ma": 354167.1,
           "mainland_visitor_arrivals_7d_ma": 110333.1
+        },
+        {
+          "date": "2026-12-15",
+          "hk_resident_net_flow": -3203,
+          "mainland_visitor_net_retention": 394,
+          "hk_resident_departures_7d_ma": 357443.1,
+          "mainland_visitor_arrivals_7d_ma": 112456.1
         }
       ],
       "immd_net_flow_history": [
-        {
-          "date": "2025-12-15",
-          "series": "香港居民净流量",
-          "value": 21646
-        },
-        {
-          "date": "2025-12-15",
-          "series": "内地访客净留存",
-          "value": 4168
-        },
         {
           "date": "2025-12-16",
           "series": "香港居民净流量",
@@ -6614,6 +6604,16 @@
           "date": "2026-12-14",
           "series": "内地访客净留存",
           "value": 3131
+        },
+        {
+          "date": "2026-12-15",
+          "series": "香港居民净流量",
+          "value": -3203
+        },
+        {
+          "date": "2026-12-15",
+          "series": "内地访客净留存",
+          "value": 394
         }
       ],
       "csd_population": [
@@ -11175,6 +11175,11 @@
           "visitors": 9948
         },
         {
+          "date": "2026-10",
+          "region": "非洲",
+          "visitors": 12722
+        },
+        {
           "date": "2017-01",
           "region": "澳纽及南太平洋",
           "visitors": 61409
@@ -11758,6 +11763,11 @@
           "date": "2026-09",
           "region": "澳纽及南太平洋",
           "visitors": 54160
+        },
+        {
+          "date": "2026-10",
+          "region": "澳纽及南太平洋",
+          "visitors": 65147
         },
         {
           "date": "2017-01",
@@ -12345,6 +12355,11 @@
           "visitors": 3170122
         },
         {
+          "date": "2026-10",
+          "region": "中国内地",
+          "visitors": 3971128
+        },
+        {
           "date": "2017-01",
           "region": "欧洲",
           "visitors": 153135
@@ -12928,6 +12943,11 @@
           "date": "2026-09",
           "region": "欧洲",
           "visitors": 127798
+        },
+        {
+          "date": "2026-10",
+          "region": "欧洲",
+          "visitors": 214272
         },
         {
           "date": "2017-01",
@@ -13515,6 +13535,11 @@
           "visitors": 86875
         },
         {
+          "date": "2026-10",
+          "region": "澳门",
+          "visitors": 95110
+        },
+        {
           "date": "2017-01",
           "region": "中东",
           "visitors": 12079
@@ -14098,6 +14123,11 @@
           "date": "2026-09",
           "region": "中东",
           "visitors": 8209
+        },
+        {
+          "date": "2026-10",
+          "region": "中东",
+          "visitors": 12268
         },
         {
           "date": "2017-01",
@@ -14685,6 +14715,11 @@
           "visitors": 118550
         },
         {
+          "date": "2026-10",
+          "region": "北亚",
+          "visitors": 131199
+        },
+        {
           "date": "2017-01",
           "region": "未能识别",
           "visitors": 6
@@ -15266,6 +15301,11 @@
         },
         {
           "date": "2026-09",
+          "region": "未能识别",
+          "visitors": 11
+        },
+        {
+          "date": "2026-10",
           "region": "未能识别",
           "visitors": 11
         },
@@ -15855,6 +15895,11 @@
           "visitors": 224147
         },
         {
+          "date": "2026-10",
+          "region": "南亚及东南亚",
+          "visitors": 313790
+        },
+        {
           "date": "2017-01",
           "region": "台湾",
           "visitors": 171745
@@ -16440,6 +16485,11 @@
           "visitors": 119709
         },
         {
+          "date": "2026-10",
+          "region": "台湾",
+          "visitors": 127800
+        },
+        {
           "date": "2017-01",
           "region": "美洲",
           "visitors": 146488
@@ -17023,6 +17073,11 @@
           "date": "2026-09",
           "region": "美洲",
           "visitors": 111561
+        },
+        {
+          "date": "2026-10",
+          "region": "美洲",
+          "visitors": 184715
         }
       ],
       "visitor_arrivals_mainland_vs_row": [
@@ -17612,6 +17667,11 @@
           "value": 3170122
         },
         {
+          "date": "2026-10",
+          "series": "中国内地",
+          "value": 3971128
+        },
+        {
           "date": "2017-01",
           "series": "世界其他地区",
           "value": 1146849
@@ -18195,6 +18255,11 @@
           "date": "2026-09",
           "series": "世界其他地区",
           "value": 860968
+        },
+        {
+          "date": "2026-10",
+          "series": "世界其他地区",
+          "value": 1157034
         }
       ],
       "market_kpi_summary": [
@@ -18203,7 +18268,7 @@
           "latest_net_mov": 39.8,
           "latest_mpfa": 1534,
           "latest_ugc": 23961,
-          "latest_visitors": 4031090
+          "latest_visitors": 5128162
         }
       ]
     }
@@ -18288,7 +18353,7 @@
       "label": "Immigration Department Daily Passenger Traffic",
       "status": "success",
       "records": 365,
-      "latest_observation": "2026-12-14",
+      "latest_observation": "2026-12-15",
       "freshness": "dated",
       "notes": "Daily passenger clearance by control point, direction and residency, used to derive HK-resident net flow and Mainland-visitor net retention."
     },
@@ -18304,11 +18369,11 @@
     {
       "id": "mpfa",
       "label": "MPFA Statistical Digest",
-      "status": "degraded",
+      "status": "success",
       "records": 16,
       "latest_observation": "2026-Q3",
       "freshness": "dated",
-      "notes": "Quarterly MPF claims for permanent departure from Hong Kong (count and amount), parsed from the official Statistical Digest. Live fetch failed this build; serving the committed snapshot."
+      "notes": "Quarterly MPF claims for permanent departure from Hong Kong (count and amount), parsed from the official Statistical Digest."
     },
     {
       "id": "ugc",
@@ -18332,8 +18397,8 @@
       "id": "visitor_arrivals",
       "label": "C&SD Visitor Arrivals by Region",
       "status": "success",
-      "records": 3003,
-      "latest_observation": "2026-09",
+      "records": 3014,
+      "latest_observation": "2026-10",
       "freshness": "dated",
       "notes": "Monthly visitor arrivals by nationality/region since 2004, a geographic companion/cross-check to ImmD's cross-border passenger data."
     }
@@ -18342,8 +18407,8 @@
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-population-migration/",
     "sector_id": "hk-population-migration",
     "sector_name": "Hong Kong Population, Migration & Cross-Border Data Monitor",
-    "snapshotId": "64735646366b8fdb",
-    "generatedAt": "2026-12-15T01:42:32.185539Z",
-    "dataAsOf": "2026-12-14"
+    "snapshotId": "7991e18dc5b8a913",
+    "generatedAt": "2026-12-16T02:23:03.291084Z",
+    "dataAsOf": "2026-12-15"
   }
 }
