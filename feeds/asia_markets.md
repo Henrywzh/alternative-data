@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-17T14:24:04.074848Z · Status: **degraded**
+Generated: 2026-12-17T20:35:13.272186Z · Status: **degraded**
 
-Source commit: `305e123d3d58ee63beaf76e22865d459d717fd28`
+Source commit: `d6f327da06aa656ce012475c11d9c49f13e99446`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -35,12 +35,10 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Rule candidates
 
-- **resolved** `6fc3967d3bb227459f74425f`: hk-labour-market/labour_force_card / hk.unemployment.ge_4pct.v1
+No confirmed rule candidates. Check coverage and quality before interpreting this as no change.
 
 ## Changes
 
-- new_observation: hk-labour-market/income_card
-- new_observation: hk-labour-market/labour_force_card
 
 ## Excluded coverage
 
