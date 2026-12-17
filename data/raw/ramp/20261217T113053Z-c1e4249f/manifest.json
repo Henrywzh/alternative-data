@@ -1,0 +1,8 @@
+{
+  "run_id": "20261217T113053Z-c1e4249f",
+  "mode": "filter-mode",
+  "scraped_at": "2026-12-17T11:30:53.030111Z",
+  "status": "failed",
+  "datasets": [],
+  "error": "ramp_ai_filter_pepm: only 0 rows (expected >= 2000) \u2014 filter-mode endpoint empty or version token stale"
+}
