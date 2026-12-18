@@ -1,0 +1,24 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-18T01:37:44.336290Z",
+  "dataset_name": "condition_states",
+  "run_id": "20261218T013744-e73c61b1",
+  "created_at": "2026-12-18T01:37:57.206692Z",
+  "records": 6800,
+  "columns": [
+    "date",
+    "value",
+    "breached",
+    "consecutive_breach",
+    "consecutive_clear",
+    "state",
+    "indicator_id",
+    "hy_oas",
+    "vix",
+    "hy_change_5d",
+    "vix_change_5d",
+    "hy_z",
+    "vix_z"
+  ],
+  "sha256": "bee7bf7354312af9ed7ce2e0acd95a6a57ddd44306e7d0a1e822c9878e4abd0d"
+}
