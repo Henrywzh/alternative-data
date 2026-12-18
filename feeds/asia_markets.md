@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-18T13:55:52.504740Z · Status: **degraded**
+Generated: 2026-12-18T20:33:02.634809Z · Status: **degraded**
 
-Source commit: `f33842af24d19a9683308b50f31e7b8e09e23460`
+Source commit: `4d56f56a7c667ccb8de1444286014f4f1fbae26a`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,8 +39,6 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
-- revision: hk-local-consumer/restaurant_card
-- new_observation: hk-transport/cathay_card
 
 ## Excluded coverage
 
