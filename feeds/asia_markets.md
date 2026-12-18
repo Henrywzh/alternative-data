@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-17T20:35:13.272186Z · Status: **degraded**
+Generated: 2026-12-18T13:55:52.504740Z · Status: **degraded**
 
-Source commit: `d6f327da06aa656ce012475c11d9c49f13e99446`
+Source commit: `f33842af24d19a9683308b50f31e7b8e09e23460`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -16,7 +16,7 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | Hong Kong Real Estate Monitor | Rvd Price | 2026-10-01 | current (source_provisional) | latest: 319.0 index_points; period_change: -0.005921 fraction; year_change: 0.081723 fraction |
 | Hong Kong Real Estate Monitor | Rvd Rent | 2026-10-01 | current (source_provisional) | latest: 213.2 index_points; period_change: 0.004713 fraction; year_change: 0.066533 fraction |
 | HK Transport & Aviation Sector Monitor | Mtr | 2026-10-01 | current | latest: 173819.0 thousand_journeys; domestic_thousands: 140519.0 thousand_journeys; cross_boundary_thousands: 9963.0 thousand_journeys; hsr_thousands: 2938.0 thousand_journeys; recovery_vs_2019_pct: 0.089597 fraction |
-| HK Transport & Aviation Sector Monitor | Cathay | 2026-10-01 | current | latest: 2720195.0 passengers; load_factor_pct: 85.7 percent; hkia_passengers: 5513000.0 passengers; period_change: 0.108639 fraction; recovery_vs_2019_pct: -0.068393 fraction |
+| HK Transport & Aviation Sector Monitor | Cathay | 2026-11-01 | current | latest: 2606640.0 passengers; load_factor_pct: 87.5 percent; hkia_passengers: 5323000.0 passengers; period_change: -0.041745 fraction; recovery_vs_2019_pct: -0.107283 fraction |
 | HK Transport & Aviation Sector Monitor | Journeys | 2026-09-01 | stale | kmb_k: 80439.675 thousand_journeys; total_k: 371720.02599999995 thousand_journeys; period_change: 0.028545 fraction |
 | HK Transport & Aviation Sector Monitor | Fleet | 2026-10-01 | current | total_registered: 651368.0 vehicles; ev_share_pct: 27.8044 percent; ev_share_change_pp: 0.1803 percentage_points |
 | HK Transport & Aviation Sector Monitor | Private Car First Reg | 2026-09-01 | stale | total_first_reg: 2698.0 vehicles; electric_first_reg: 1316.0 vehicles; ev_share_pct: 48.7769 percent |
@@ -29,7 +29,7 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | Hong Kong REITs Sector Monitor | Championreit | 2025-12-31 | stale (partial_metric_coverage) | nav_per_unit_hkd: 6.45 HKD_per_unit; dpu_hkd: 0.1263 HKD_per_unit; occupancy_pct: 81.6 percent; rental_reversion_pct: None percent |
 | Hong Kong REITs Sector Monitor | Regalreit | 2026-06-30 | stale | nav_per_unit_hkd: 3.844 HKD_per_unit; hotel_occupancy_pct: 74.3 percent; revpar_hkd: 685.75 HKD |
 | Hong Kong Local Consumer Monitor | Retail | 2026-10-01 | current | latest: 126.4 index_points; period_change: 0.056856 fraction; year_change: 0.007974 fraction |
-| Hong Kong Local Consumer Monitor | Restaurant | 2026-09-30 | current | latest: 27489.0 HKD_million; period_change: 0.010254 fraction; year_change: 0.030515 fraction |
+| Hong Kong Local Consumer Monitor | Restaurant | 2026-09-30 | current | latest: 27512.0 HKD_million; period_change: 0.011099 fraction; year_change: 0.031378 fraction |
 | Hong Kong Population & Migration | Population estimates | 2026-06 | current | mid_year_population_thousands: 7518.3 thousand_people; net_movement_thousands: 39.8 thousand_people; natural_growth_thousands: -20.4 thousand_people |
 | Hong Kong Population & Migration | MPF permanent-departure claims | 2026-Q3 | current | claims_count: 6300 claims; amount_mhkd: 1534.0 HKD_million |
 
@@ -39,6 +39,8 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
+- revision: hk-local-consumer/restaurant_card
+- new_observation: hk-transport/cathay_card
 
 ## Excluded coverage
 
