@@ -6,9 +6,9 @@
     "title": "香港人口、迁移与跨境数据监测",
     "description": "入境处高频每日出入境净流量、政府统计处人口估算与净移动、积金局永久离港强积金申索、教资会内地生入学人数及大湾区跨境车流/高铁客流。",
     "sector": "hk-population-migration",
-    "generatedAt": "2026-12-18T12:47:14.684806Z",
-    "dataAsOf": "2026-12-17",
-    "liveSourcesCount": 6,
+    "generatedAt": "2026-12-19T12:06:24.568992Z",
+    "dataAsOf": "2026-12-18",
+    "liveSourcesCount": 5,
     "totalSourcesCount": 6,
     "cards": [
       {
@@ -344,7 +344,7 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `1eecdf80b1886515` · 生成于 2026-12-18T12:47:14.684806Z。这是已发布快照，不是实时连接。"
+        "body": "**数据快照：** `f925dab099d67061` · 生成于 2026-12-19T12:06:24.568992Z。这是已发布快照，不是实时连接。"
       },
       {
         "id": "kpi_grid",
@@ -404,17 +404,10 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-18T12:47:14.684806Z",
-    "status": "ready",
+    "generatedAt": "2026-12-19T12:06:24.568992Z",
+    "status": "partial",
     "datasets": {
       "immd_daily_traffic": [
-        {
-          "date": "2025-12-18",
-          "hk_resident_net_flow": -23948,
-          "mainland_visitor_net_retention": 2572,
-          "hk_resident_departures_7d_ma": 346609.3,
-          "mainland_visitor_arrivals_7d_ma": 110649.6
-        },
         {
           "date": "2025-12-19",
           "hk_resident_net_flow": -110669,
@@ -2962,19 +2955,16 @@
           "mainland_visitor_net_retention": 2304,
           "hk_resident_departures_7d_ma": 367274.3,
           "mainland_visitor_arrivals_7d_ma": 116982.6
+        },
+        {
+          "date": "2026-12-18",
+          "hk_resident_net_flow": -101150,
+          "mainland_visitor_net_retention": 4283,
+          "hk_resident_departures_7d_ma": 373257.6,
+          "mainland_visitor_arrivals_7d_ma": 119763.7
         }
       ],
       "immd_net_flow_history": [
-        {
-          "date": "2025-12-18",
-          "series": "香港居民净流量",
-          "value": -23948
-        },
-        {
-          "date": "2025-12-18",
-          "series": "内地访客净留存",
-          "value": 2572
-        },
         {
           "date": "2025-12-19",
           "series": "香港居民净流量",
@@ -6614,6 +6604,16 @@
           "date": "2026-12-17",
           "series": "内地访客净留存",
           "value": 2304
+        },
+        {
+          "date": "2026-12-18",
+          "series": "香港居民净流量",
+          "value": -101150
+        },
+        {
+          "date": "2026-12-18",
+          "series": "内地访客净留存",
+          "value": 4283
         }
       ],
       "csd_population": [
@@ -18353,7 +18353,7 @@
       "label": "Immigration Department Daily Passenger Traffic",
       "status": "success",
       "records": 365,
-      "latest_observation": "2026-12-17",
+      "latest_observation": "2026-12-18",
       "freshness": "dated",
       "notes": "Daily passenger clearance by control point, direction and residency, used to derive HK-resident net flow and Mainland-visitor net retention."
     },
@@ -18369,11 +18369,11 @@
     {
       "id": "mpfa",
       "label": "MPFA Statistical Digest",
-      "status": "success",
+      "status": "degraded",
       "records": 16,
       "latest_observation": "2026-Q3",
       "freshness": "dated",
-      "notes": "Quarterly MPF claims for permanent departure from Hong Kong (count and amount), parsed from the official Statistical Digest."
+      "notes": "Quarterly MPF claims for permanent departure from Hong Kong (count and amount), parsed from the official Statistical Digest. Live fetch failed this build; serving the committed snapshot."
     },
     {
       "id": "ugc",
@@ -18407,8 +18407,8 @@
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-population-migration/",
     "sector_id": "hk-population-migration",
     "sector_name": "Hong Kong Population, Migration & Cross-Border Data Monitor",
-    "snapshotId": "1eecdf80b1886515",
-    "generatedAt": "2026-12-18T12:47:14.684806Z",
-    "dataAsOf": "2026-12-17"
+    "snapshotId": "f925dab099d67061",
+    "generatedAt": "2026-12-19T12:06:24.568992Z",
+    "dataAsOf": "2026-12-18"
   }
 }
