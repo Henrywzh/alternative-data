@@ -6,7 +6,7 @@
     "title": "香港交通与航空监测",
     "description": "港铁月度客运量（本地/跨境/高铁）、国泰航空及香港国际机场流量、六家中国上市航空公司客运与货运运营数据、运输署公共交通/私家车/电动车登记、C&SD跨境移动及传感器停车位占用率数据。",
     "sector": "hk-transport",
-    "generatedAt": "2026-12-19T12:06:24.831025Z",
+    "generatedAt": "2026-12-20T12:15:21.812890Z",
     "cards": [
       {
         "id": "mtr_card",
@@ -2054,7 +2054,7 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-19T12:06:24.831025Z",
+    "generatedAt": "2026-12-20T12:15:21.812890Z",
     "status": "ready",
     "datasets": {
       "kpi_mtr": [
@@ -22607,6 +22607,54 @@
           "airline": "Spring Airlines",
           "region": "Total",
           "value": 3068.53
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "region": "Total",
+          "value": 12403.6
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "region": "Total",
+          "value": 11692.62
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "region": "Total",
+          "value": 13192.02
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "region": "Total",
+          "value": 4508.1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "region": "Total",
+          "value": 2089.88
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "region": "Total",
+          "value": 2686.18
         }
       ],
       "china_airline_ask_history": [
@@ -28809,6 +28857,54 @@
           "airline": "Spring Airlines",
           "region": "Total",
           "value": 5878.0485
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "region": "Total",
+          "value": 28494.1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "region": "Total",
+          "value": 24915
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "region": "Total",
+          "value": 30467.09
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "region": "Total",
+          "value": 10151.3
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "region": "Total",
+          "value": 4576.1544
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "region": "Total",
+          "value": 5172.5882
         }
       ],
       "china_airline_rpk_history": [
@@ -35011,6 +35107,54 @@
           "airline": "Spring Airlines",
           "region": "Total",
           "value": 5490.8588
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "region": "Total",
+          "value": 24406
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "region": "Total",
+          "value": 22114.74
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "region": "Total",
+          "value": 26197.43
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "region": "Total",
+          "value": 8478.98
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "region": "Total",
+          "value": 3973.68
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "region": "Total",
+          "value": 4783.1728
         }
       ],
       "china_airline_load_factor_history": [
@@ -41213,6 +41357,54 @@
           "airline": "Spring Airlines",
           "region": "Total",
           "value": 93.413
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "region": "Total",
+          "value": 85.6528
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "region": "Total",
+          "value": 88.7607
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "region": "Total",
+          "value": 85.99
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "region": "Total",
+          "value": 83.53
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "region": "Total",
+          "value": 86.8345
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "region": "Total",
+          "value": 92.4716
         }
       ],
       "china_airline_region_split_history": [
@@ -44335,153 +44527,33 @@
           "airline": "All carriers",
           "region": "Regional",
           "value": 990.24
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "国内",
+          "airline": "All carriers",
+          "region": "Domestic",
+          "value": 39087.55
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "国际",
+          "airline": "All carriers",
+          "region": "International",
+          "value": 6488.84
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "地区",
+          "airline": "All carriers",
+          "region": "Regional",
+          "value": 996.01
         }
       ],
       "china_airline_region_by_carrier_history": [
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "中国国航 · 国内",
-          "airline": "Air China",
-          "region": "Domestic",
-          "value": 7432.8
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "中国国航 · 国际",
-          "airline": "Air China",
-          "region": "International",
-          "value": 1159.1
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "中国国航 · 地区",
-          "airline": "Air China",
-          "region": "Regional",
-          "value": 394.8
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "东方航空 · 国内",
-          "airline": "China Eastern",
-          "region": "Domestic",
-          "value": 8100.6
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "东方航空 · 国际",
-          "airline": "China Eastern",
-          "region": "International",
-          "value": 1221.85
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "东方航空 · 地区",
-          "airline": "China Eastern",
-          "region": "Regional",
-          "value": 306.14
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "南方航空 · 国内",
-          "airline": "China Southern",
-          "region": "Domestic",
-          "value": 9496.62
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "南方航空 · 国际",
-          "airline": "China Southern",
-          "region": "International",
-          "value": 1325.4
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "南方航空 · 地区",
-          "airline": "China Southern",
-          "region": "Regional",
-          "value": 207.47
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "海航控股 · 国内",
-          "airline": "Hainan Airlines Holdings",
-          "region": "Domestic",
-          "value": 6084.64
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "海航控股 · 国际",
-          "airline": "Hainan Airlines Holdings",
-          "region": "International",
-          "value": 339.46
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "海航控股 · 地区",
-          "airline": "Hainan Airlines Holdings",
-          "region": "Regional",
-          "value": 24.48
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "吉祥航空 · 国内",
-          "airline": "Juneyao Airlines",
-          "region": "Domestic",
-          "value": 1316.97
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "吉祥航空 · 国际",
-          "airline": "Juneyao Airlines",
-          "region": "International",
-          "value": 123.07
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "吉祥航空 · 地区",
-          "airline": "Juneyao Airlines",
-          "region": "Regional",
-          "value": 26.18
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "春秋航空 · 国内",
-          "airline": "Spring Airlines",
-          "region": "Domestic",
-          "value": 1118.27
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "春秋航空 · 国际",
-          "airline": "Spring Airlines",
-          "region": "International",
-          "value": 294.35
-        },
-        {
-          "date": "2017-10-01",
-          "month": "2017-10",
-          "series": "春秋航空 · 地区",
-          "airline": "Spring Airlines",
-          "region": "Regional",
-          "value": 45.65
-        },
         {
           "date": "2017-11-01",
           "month": "2017-11",
@@ -59969,6 +60041,150 @@
           "airline": "Spring Airlines",
           "region": "Regional",
           "value": 27.32
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航 · 国内",
+          "airline": "Air China",
+          "region": "Domestic",
+          "value": 10253.8
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航 · 国际",
+          "airline": "Air China",
+          "region": "International",
+          "value": 1748.5
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航 · 地区",
+          "airline": "Air China",
+          "region": "Regional",
+          "value": 401.3
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空 · 国内",
+          "airline": "China Eastern",
+          "region": "Domestic",
+          "value": 9547.98
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空 · 国际",
+          "airline": "China Eastern",
+          "region": "International",
+          "value": 1805.91
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空 · 地区",
+          "airline": "China Eastern",
+          "region": "Regional",
+          "value": 338.73
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空 · 国内",
+          "airline": "China Southern",
+          "region": "Domestic",
+          "value": 11111.15
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空 · 国际",
+          "airline": "China Southern",
+          "region": "International",
+          "value": 1913.67
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空 · 地区",
+          "airline": "China Southern",
+          "region": "Regional",
+          "value": 167.2
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股 · 国内",
+          "airline": "Hainan Airlines Holdings",
+          "region": "Domestic",
+          "value": 4176.8
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股 · 国际",
+          "airline": "Hainan Airlines Holdings",
+          "region": "International",
+          "value": 305
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股 · 地区",
+          "airline": "Hainan Airlines Holdings",
+          "region": "Regional",
+          "value": 26.3
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空 · 国内",
+          "airline": "Juneyao Airlines",
+          "region": "Domestic",
+          "value": 1738.77
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空 · 国际",
+          "airline": "Juneyao Airlines",
+          "region": "International",
+          "value": 315.38
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空 · 地区",
+          "airline": "Juneyao Airlines",
+          "region": "Regional",
+          "value": 35.73
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空 · 国内",
+          "airline": "Spring Airlines",
+          "region": "Domestic",
+          "value": 2259.05
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空 · 国际",
+          "airline": "Spring Airlines",
+          "region": "International",
+          "value": 400.38
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空 · 地区",
+          "airline": "Spring Airlines",
+          "region": "Regional",
+          "value": 26.75
         }
       ],
       "china_airline_latest_snapshot": [
@@ -59977,209 +60193,209 @@
           "airline": "中国国航",
           "reporting_scope": "集团合并运营数据",
           "region": "国内",
-          "passengers": 11778.8,
-          "ask": 20206.7,
-          "rpk": 18017.9,
-          "load_factor_pct": 89.2,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "601111",
-          "airline": "中国国航",
-          "reporting_scope": "集团合并运营数据",
-          "region": "国际",
-          "passengers": 1804.9,
-          "ask": 10330.3,
-          "rpk": 8592.7,
-          "load_factor_pct": 83.2,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "601111",
-          "airline": "中国国航",
-          "reporting_scope": "集团合并运营数据",
-          "region": "地区",
-          "passengers": 414.2,
-          "ask": 797.8,
-          "rpk": 646.8,
-          "load_factor_pct": 81.1,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "601111",
-          "airline": "中国国航",
-          "reporting_scope": "集团合并运营数据",
-          "region": "合计",
-          "passengers": null,
-          "ask": 31334.8,
-          "rpk": 27257.4,
-          "load_factor_pct": null,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600115",
-          "airline": "东方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "国内",
-          "passengers": 10828.77,
-          "ask": 17534.56,
-          "rpk": 15874.44,
-          "load_factor_pct": 90.53,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600115",
-          "airline": "东方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "国际",
-          "passengers": 1823.34,
-          "ask": 9690.19,
-          "rpk": 8305.97,
-          "load_factor_pct": 85.72,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600115",
-          "airline": "东方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "地区",
-          "passengers": 322.71,
-          "ask": 536.9,
-          "rpk": 454.21,
-          "load_factor_pct": 84.6,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600115",
-          "airline": "东方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "合计",
-          "passengers": null,
-          "ask": 27761.65,
-          "rpk": 24634.61,
-          "load_factor_pct": null,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600029",
-          "airline": "南方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "国内",
-          "passengers": 12831.45,
-          "ask": 23698.33,
-          "rpk": 20781.4,
-          "load_factor_pct": 87.69,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600029",
-          "airline": "南方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "国际",
-          "passengers": 1976.64,
-          "ask": 9632.26,
-          "rpk": 8162.38,
-          "load_factor_pct": 84.74,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600029",
-          "airline": "南方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "地区",
-          "passengers": 170.71,
-          "ask": 317.78,
-          "rpk": 262.3,
-          "load_factor_pct": 82.54,
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600029",
-          "airline": "南方航空",
-          "reporting_scope": "集团合并运营数据",
-          "region": "合计",
-          "passengers": 14978.8,
-          "ask": 33648.37,
-          "rpk": 29206.07,
+          "passengers": 10253.8,
+          "ask": 18016.8,
+          "rpk": 15647.4,
           "load_factor_pct": 86.8,
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "601111",
+          "airline": "中国国航",
+          "reporting_scope": "集团合并运营数据",
+          "region": "国际",
+          "passengers": 1748.5,
+          "ask": 9709.9,
+          "rpk": 8135.4,
+          "load_factor_pct": 83.8,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "601111",
+          "airline": "中国国航",
+          "reporting_scope": "集团合并运营数据",
+          "region": "地区",
+          "passengers": 401.3,
+          "ask": 767.4,
+          "rpk": 623.1,
+          "load_factor_pct": 81.2,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "601111",
+          "airline": "中国国航",
+          "reporting_scope": "集团合并运营数据",
+          "region": "合计",
+          "passengers": null,
+          "ask": 28494.1,
+          "rpk": 24406,
+          "load_factor_pct": null,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600115",
+          "airline": "东方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "国内",
+          "passengers": 9547.98,
+          "ask": 15647.06,
+          "rpk": 13828.56,
+          "load_factor_pct": 88.38,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600115",
+          "airline": "东方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "国际",
+          "passengers": 1805.91,
+          "ask": 8748.47,
+          "rpk": 7816.75,
+          "load_factor_pct": 89.35,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600115",
+          "airline": "东方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "地区",
+          "passengers": 338.73,
+          "ask": 519.47,
+          "rpk": 469.42,
+          "load_factor_pct": 90.37,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600115",
+          "airline": "东方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "合计",
+          "passengers": null,
+          "ask": 24915,
+          "rpk": 22114.74,
+          "load_factor_pct": null,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600029",
+          "airline": "南方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "国内",
+          "passengers": 11111.15,
+          "ask": 20732.46,
+          "rpk": 17841.47,
+          "load_factor_pct": 86.06,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600029",
+          "airline": "南方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "国际",
+          "passengers": 1913.67,
+          "ask": 9470.5,
+          "rpk": 8130.62,
+          "load_factor_pct": 85.85,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600029",
+          "airline": "南方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "地区",
+          "passengers": 167.2,
+          "ask": 264.13,
+          "rpk": 225.34,
+          "load_factor_pct": 85.32,
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600029",
+          "airline": "南方航空",
+          "reporting_scope": "集团合并运营数据",
+          "region": "合计",
+          "passengers": 13192.02,
+          "ask": 30467.09,
+          "rpk": 26197.43,
+          "load_factor_pct": 85.99,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600221",
           "airline": "海航控股",
           "reporting_scope": "海航集团合并；包括八家运营航司",
           "region": "国内",
-          "passengers": 4903.01,
-          "ask": 9031.68,
-          "rpk": 7956.16,
-          "load_factor_pct": 88.09,
-          "observation_date": "2026-10-01"
+          "passengers": 4176.8,
+          "ask": 7806.87,
+          "rpk": 6608.58,
+          "load_factor_pct": 84.65,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600221",
           "airline": "海航控股",
           "reporting_scope": "海航集团合并；包括八家运营航司",
           "region": "国际",
-          "passengers": 349.5,
-          "ask": 2833.47,
-          "rpk": 2239.38,
-          "load_factor_pct": 79.03,
-          "observation_date": "2026-10-01"
+          "passengers": 305,
+          "ask": 2303.5,
+          "rpk": 1840.19,
+          "load_factor_pct": 79.89,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600221",
           "airline": "海航控股",
           "reporting_scope": "海航集团合并；包括八家运营航司",
           "region": "地区",
-          "passengers": 24.56,
-          "ask": 44.05,
-          "rpk": 31.59,
-          "load_factor_pct": 71.71,
-          "observation_date": "2026-10-01"
+          "passengers": 26.3,
+          "ask": 40.92,
+          "rpk": 30.21,
+          "load_factor_pct": 73.81,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600221",
           "airline": "海航控股",
           "reporting_scope": "海航集团合并；包括八家运营航司",
           "region": "合计",
-          "passengers": 5277.07,
-          "ask": 11909.2,
-          "rpk": 10227.14,
-          "load_factor_pct": 85.88,
-          "observation_date": "2026-10-01"
+          "passengers": 4508.1,
+          "ask": 10151.3,
+          "rpk": 8478.98,
+          "load_factor_pct": 83.53,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
           "airline": "吉祥航空",
           "reporting_scope": "公司及九元航空合并",
           "region": "国内",
-          "passengers": 2060.03,
-          "ask": 3573.9514,
-          "rpk": 3225.2647,
-          "load_factor_pct": 90.24,
-          "observation_date": "2026-10-01"
+          "passengers": 1738.77,
+          "ask": 3123.9726,
+          "rpk": 2732.1569,
+          "load_factor_pct": 87.46,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
           "airline": "吉祥航空",
           "reporting_scope": "公司及九元航空合并",
           "region": "国际",
-          "passengers": 327.42,
-          "ask": 1496.5253,
-          "rpk": 1257.6316,
-          "load_factor_pct": 84.04,
-          "observation_date": "2026-10-01"
+          "passengers": 315.38,
+          "ask": 1395.3509,
+          "rpk": 1191.9284,
+          "load_factor_pct": 85.42,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
           "airline": "吉祥航空",
           "reporting_scope": "公司及九元航空合并",
           "region": "地区",
-          "passengers": 30.74,
-          "ask": 50.8193,
-          "rpk": 43.3678,
-          "load_factor_pct": 85.34,
-          "observation_date": "2026-10-01"
+          "passengers": 35.73,
+          "ask": 56.8309,
+          "rpk": 49.5947,
+          "load_factor_pct": 87.27,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
@@ -60187,43 +60403,43 @@
           "reporting_scope": "公司及九元航空合并",
           "region": "合计",
           "passengers": null,
-          "ask": 5121.296,
-          "rpk": 4526.2641,
+          "ask": 4576.1544,
+          "rpk": 3973.68,
           "load_factor_pct": null,
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
           "airline": "春秋航空",
           "reporting_scope": "公司及子公司",
           "region": "国内",
-          "passengers": 2575.18,
-          "ask": 4721.6902,
-          "rpk": 4475.0105,
-          "load_factor_pct": 94.78,
-          "observation_date": "2026-10-01"
+          "passengers": 2259.05,
+          "ask": 4231.4025,
+          "rpk": 3942.781,
+          "load_factor_pct": 93.18,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
           "airline": "春秋航空",
           "reporting_scope": "公司及子公司",
           "region": "国际",
-          "passengers": 466.03,
-          "ask": 1113.8882,
-          "rpk": 977.2706,
-          "load_factor_pct": 87.74,
-          "observation_date": "2026-10-01"
+          "passengers": 400.38,
+          "ask": 899.4332,
+          "rpk": 803.2215,
+          "load_factor_pct": 89.3,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
           "airline": "春秋航空",
           "reporting_scope": "公司及子公司",
           "region": "地区",
-          "passengers": 27.32,
-          "ask": 42.4701,
-          "rpk": 38.5777,
-          "load_factor_pct": 90.84,
-          "observation_date": "2026-10-01"
+          "passengers": 26.75,
+          "ask": 41.7525,
+          "rpk": 37.1704,
+          "load_factor_pct": 89.03,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
@@ -60231,10 +60447,10 @@
           "reporting_scope": "公司及子公司",
           "region": "合计",
           "passengers": null,
-          "ask": 5878.0485,
-          "rpk": 5490.8588,
+          "ask": 5172.5882,
+          "rpk": 4783.1728,
           "load_factor_pct": null,
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
         }
       ],
       "china_airline_cargo_history": [
@@ -65655,6 +65871,48 @@
           "series": "春秋航空",
           "airline": "Spring Airlines",
           "value": 10293.6
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "value": 127369.7
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "value": 98820
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "value": 169190
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "value": 41720
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "value": 15338.41
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "value": 10142.88
         }
       ],
       "china_airline_freight_load_factor_history": [
@@ -71005,6 +71263,48 @@
           "series": "春秋航空",
           "airline": "Spring Airlines",
           "value": 21.67
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "value": 42.1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "value": 42.41
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "value": 54.66
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "value": 61.92
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "value": 33.82
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "value": 24.7
         }
       ],
       "china_airline_cargo_latest_snapshot": [
@@ -71012,67 +71312,67 @@
           "airline_code": "601111",
           "airline": "中国国航",
           "reporting_scope": "集团合并运营数据",
-          "cargo_tonnes": 135553.6,
-          "aftk": 1120.8,
-          "rftk": 483.2,
-          "freight_load_factor_pct": 43.1,
-          "overall_load_factor_pct": 73.6,
-          "observation_date": "2026-10-01"
+          "cargo_tonnes": 127369.7,
+          "aftk": 1072.1,
+          "rftk": 451.2,
+          "freight_load_factor_pct": 42.1,
+          "overall_load_factor_pct": 71.9,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600115",
           "airline": "东方航空",
           "reporting_scope": "集团合并运营数据",
-          "cargo_tonnes": 102600,
-          "aftk": 908.69,
-          "rftk": 381.14,
-          "freight_load_factor_pct": 41.94,
-          "overall_load_factor_pct": 75.29,
-          "observation_date": "2026-10-01"
+          "cargo_tonnes": 98820,
+          "aftk": 825.39,
+          "rftk": 350.03,
+          "freight_load_factor_pct": 42.41,
+          "overall_load_factor_pct": 75.35,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600029",
           "airline": "南方航空",
           "reporting_scope": "集团合并运营数据",
-          "cargo_tonnes": 167460,
-          "aftk": 1670.05,
-          "rftk": 880.89,
-          "freight_load_factor_pct": 52.75,
-          "overall_load_factor_pct": 73.75,
-          "observation_date": "2026-10-01"
+          "cargo_tonnes": 169190,
+          "aftk": 1651.09,
+          "rftk": 902.47,
+          "freight_load_factor_pct": 54.66,
+          "overall_load_factor_pct": 73.3,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600221",
           "airline": "海航控股",
           "reporting_scope": "海航集团合并；包括八家运营航司",
-          "cargo_tonnes": 44720,
-          "aftk": 268.64,
-          "rftk": 166.35,
+          "cargo_tonnes": 41720,
+          "aftk": 224.24,
+          "rftk": 138.85,
           "freight_load_factor_pct": 61.92,
-          "overall_load_factor_pct": 90.09,
-          "observation_date": "2026-10-01"
+          "overall_load_factor_pct": 89.91,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
           "airline": "吉祥航空",
           "reporting_scope": "公司及九元航空合并",
-          "cargo_tonnes": 16529.62,
-          "aftk": 173.1465,
-          "rftk": 56.1353,
-          "freight_load_factor_pct": 32.42,
-          "overall_load_factor_pct": 72.13,
-          "observation_date": "2026-10-01"
+          "cargo_tonnes": 15338.41,
+          "aftk": 153.1049,
+          "rftk": 51.7819,
+          "freight_load_factor_pct": 33.82,
+          "overall_load_factor_pct": 71.44,
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
           "airline": "春秋航空",
           "reporting_scope": "公司及子公司",
-          "cargo_tonnes": 10293.6,
-          "aftk": 88.0466,
-          "rftk": 19.0777,
-          "freight_load_factor_pct": 21.67,
-          "overall_load_factor_pct": 81.83,
-          "observation_date": "2026-10-01"
+          "cargo_tonnes": 10142.88,
+          "aftk": 77.0389,
+          "rftk": 19.0306,
+          "freight_load_factor_pct": 24.7,
+          "overall_load_factor_pct": 81.33,
+          "observation_date": "2026-11-01"
         }
       ],
       "china_airline_fleet_total_history": [
@@ -76269,6 +76569,48 @@
           "series": "春秋航空",
           "airline": "Spring Airlines",
           "value": 140
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "value": 975
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "value": 844
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "value": 977
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "value": 366
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "value": 132
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "value": 141
         }
       ],
       "china_airline_fleet_net_change_history": [
@@ -80653,6 +80995,48 @@
           "series": "吉祥航空",
           "airline": "Juneyao Airlines",
           "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "value": -1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "value": 6
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "海航控股",
+          "airline": "Hainan Airlines Holdings",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "value": -1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "value": 1
         }
       ],
       "china_airline_new_route_history": [
@@ -85009,6 +85393,41 @@
           "series": "春秋航空",
           "airline": "Spring Airlines",
           "value": 7
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "中国国航",
+          "airline": "Air China",
+          "value": 2
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "东方航空",
+          "airline": "China Eastern",
+          "value": 3
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "南方航空",
+          "airline": "China Southern",
+          "value": 1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "吉祥航空",
+          "airline": "Juneyao Airlines",
+          "value": 1
+        },
+        {
+          "date": "2026-11-01",
+          "month": "2026-11",
+          "series": "春秋航空",
+          "airline": "Spring Airlines",
+          "value": 0
         }
       ],
       "china_airline_operating_events_latest": [
@@ -85017,36 +85436,45 @@
           "airline": "中国国航",
           "reporting_scope": "集团合并运营数据",
           "event_type": "引进飞机",
+          "value": 1,
+          "detail": "引进 1 架 A320 系列飞机，",
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "601111",
+          "airline": "中国国航",
+          "reporting_scope": "集团合并运营数据",
+          "event_type": "退出／退租飞机",
           "value": 2,
-          "detail": "引进 2 架 A320 系列飞机",
-          "observation_date": "2026-10-01"
+          "detail": "退出 2 架 A320 系列飞机",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601111",
           "airline": "中国国航",
           "reporting_scope": "集团合并运营数据",
           "event_type": "机队总数",
-          "value": 976,
-          "detail": "合计运营976 架",
-          "observation_date": "2026-10-01"
+          "value": 975,
+          "detail": "合计运营975 架",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601111",
           "airline": "中国国航",
           "reporting_scope": "集团合并运营数据",
           "event_type": "新航线事件数",
-          "value": 4,
-          "detail": "新开北京首都-哥本哈根-雷克雅未克航线（每周三班）；新开成都天府-阿勒泰航线（每周六班）；新开重庆-汕头航线（每周三班）、沈阳-鄂尔多斯航线（每周三班）",
-          "observation_date": "2026-10-01"
+          "value": 2,
+          "detail": "新开呼和浩特-阿拉善左旗-成都天府航线（每周四班）；新开成都天府-井冈山航线（每周四班）",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600115",
           "airline": "东方航空",
           "reporting_scope": "集团合并运营数据",
           "event_type": "引进飞机",
-          "value": 2,
-          "detail": "引进2架A320系列飞机，",
-          "observation_date": "2026-10-01"
+          "value": 7,
+          "detail": "引进 7架飞机，包括 2架B737系列、4架A320系列、 1架C919飞机，",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600115",
@@ -85055,34 +85483,34 @@
           "event_type": "退出／退租飞机",
           "value": 1,
           "detail": "退出1架A320系列飞机",
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600115",
           "airline": "东方航空",
           "reporting_scope": "集团合并运营数据",
           "event_type": "机队总数",
-          "value": 838,
-          "detail": "合计 388 268 182 838",
-          "observation_date": "2026-10-01"
+          "value": 844,
+          "detail": "合计 397 264 183 844",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600115",
           "airline": "东方航空",
           "reporting_scope": "集团合并运营数据",
           "event_type": "新航线事件数",
-          "value": 5,
-          "detail": "新开上海虹桥-西安-金昌、北京大兴-巴里坤、佛山-重庆、佛山- 景德镇、南昌-运城等航线",
-          "observation_date": "2026-10-01"
+          "value": 3,
+          "detail": "新开上海浦东-邵阳-昆明、温州-黄果树等航线；新开南京-河内等航线",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600029",
           "airline": "南方航空",
           "reporting_scope": "集团合并运营数据",
           "event_type": "引进飞机",
-          "value": 2,
-          "detail": "引进2架A321NEO飞机，",
-          "observation_date": "2026-10-01"
+          "value": 3,
+          "detail": "引进3架飞机（包括2架A320NEO飞机和1 架A321NEO飞机），",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600029",
@@ -85090,8 +85518,8 @@
           "reporting_scope": "集团合并运营数据",
           "event_type": "退出／退租飞机",
           "value": 3,
-          "detail": "退出3架飞机（包含1架A319飞机、1架B787-8飞机和1架B737-700飞机）",
-          "observation_date": "2026-10-01"
+          "detail": "退出3架飞机（包含1架B787-8飞机和2架 B737-700飞机）",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600029",
@@ -85100,16 +85528,34 @@
           "event_type": "机队总数",
           "value": 977,
           "detail": "合计运营977架",
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600029",
           "airline": "南方航空",
           "reporting_scope": "集团合并运营数据",
           "event_type": "新航线事件数",
-          "value": 4,
-          "detail": "新增广州-长沙- 亚的斯亚贝巴-长沙-广州（每周两班）、广州-亳州-广州（每周四班）、上海浦东-佳木斯-上海浦东（每周三班）、重庆-三明- 重庆（每周两班）",
-          "observation_date": "2026-10-01"
+          "value": 1,
+          "detail": "新增厦门-亚的斯亚贝巴-厦门（每周一班）",
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600221",
+          "airline": "海航控股",
+          "reporting_scope": "海航集团合并；包括八家运营航司",
+          "event_type": "引进飞机",
+          "value": 1,
+          "detail": "引进1架A321NEO 飞机，",
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "600221",
+          "airline": "海航控股",
+          "reporting_scope": "海航集团合并；包括八家运营航司",
+          "event_type": "退出／退租飞机",
+          "value": 1,
+          "detail": "退出1架A330-300 飞机，",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "600221",
@@ -85118,16 +85564,7 @@
           "event_type": "机队总数",
           "value": 366,
           "detail": "合计运营366架",
-          "observation_date": "2026-10-01"
-        },
-        {
-          "airline_code": "600221",
-          "airline": "海航控股",
-          "reporting_scope": "海航集团合并；包括八家运营航司",
-          "event_type": "新航线事件数",
-          "value": 1,
-          "detail": "新开海口=槟城（每周两班）",
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
@@ -85136,25 +85573,25 @@
           "event_type": "引进飞机",
           "value": 0,
           "detail": "引进飞机0架，",
-          "observation_date": "2026-10-01"
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
           "airline": "吉祥航空",
           "reporting_scope": "公司及九元航空合并",
           "event_type": "退出／退租飞机",
-          "value": 0,
-          "detail": "退役飞机0架",
-          "observation_date": "2026-10-01"
+          "value": 1,
+          "detail": "退役飞机1架",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
           "airline": "吉祥航空",
           "reporting_scope": "公司及九元航空合并",
           "event_type": "机队总数",
-          "value": 133,
-          "detail": "合计 — 133",
-          "observation_date": "2026-10-01"
+          "value": 132,
+          "detail": "合计 — 132",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "603885",
@@ -85162,26 +85599,35 @@
           "reporting_scope": "公司及九元航空合并",
           "event_type": "新航线事件数",
           "value": 1,
-          "detail": "新增成都天府—柳州往返航线（每周7班） 新增浦东—柳州往返航线（每周7班） 新增浦东—芒市往返航线（每周7班） 新增南京—呼和浩特—乌海往返航线（每周4班） 新增无锡—深圳往返航线（每周7班） 新增无锡—惠州—西双版纳往返航线（每周7班） 新增浦东—",
-          "observation_date": "2026-10-01"
+          "detail": "新增浦东—鞍山往返航线（每周4班） 新增南京—芒市往返航线（每周3班）",
+          "observation_date": "2026-11-01"
+        },
+        {
+          "airline_code": "601021",
+          "airline": "春秋航空",
+          "reporting_scope": "公司及子公司",
+          "event_type": "引进飞机",
+          "value": 1,
+          "detail": "新增1架空客A320neo型飞机",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
           "airline": "春秋航空",
           "reporting_scope": "公司及子公司",
           "event_type": "机队总数",
-          "value": 140,
-          "detail": "合计 101 35 4 140",
-          "observation_date": "2026-10-01"
+          "value": 141,
+          "detail": "合计 102 35 4 141",
+          "observation_date": "2026-11-01"
         },
         {
           "airline_code": "601021",
           "airline": "春秋航空",
           "reporting_scope": "公司及子公司",
           "event_type": "新航线事件数",
-          "value": 7,
-          "detail": "新增航线情况本月新增航线：浦东=通辽=霍林郭勒（周 1357）、浦东=石家庄=乌海（周 246）、成都天府=喀什（周 246）、沈阳=扬州=泉州（天天班）、沈阳=菏泽=厦门（周 1357）、兰州=武汉=揭阳（周 246）、沈阳=石家庄=嘉",
-          "observation_date": "2026-10-01"
+          "value": 0,
+          "detail": "无新增航线",
+          "observation_date": "2026-11-01"
         }
       ],
       "airline_h1_revenue_mae_comparison": [
@@ -94586,17 +95032,38 @@
           "series": "客运车辆",
           "value": 1331211,
           "is_estimate": false
+        },
+        {
+          "date": "2026-10-01",
+          "month": "2026-10",
+          "series": "飞机",
+          "value": 34690,
+          "is_estimate": false
+        },
+        {
+          "date": "2026-10-01",
+          "month": "2026-10",
+          "series": "货运车辆",
+          "value": 405724,
+          "is_estimate": false
+        },
+        {
+          "date": "2026-10-01",
+          "month": "2026-10",
+          "series": "客运车辆",
+          "value": 1435384,
+          "is_estimate": false
         }
       ],
       "censtatd_boundary_movements_latest": [
         {
-          "summary": "飞机：32,175.0 移动次数（2026-09）"
+          "summary": "飞机：34,690.0 移动次数（2026-10）"
         },
         {
-          "summary": "客运车辆：1,331,211.0 移动次数（2026-09）"
+          "summary": "客运车辆：1,435,384.0 移动次数（2026-10）"
         },
         {
-          "summary": "货运车辆：431,326.0 移动次数（2026-09）"
+          "summary": "货运车辆：405,724.0 移动次数（2026-10）"
         }
       ],
       "hk_private_car_fleet_ev_share_history": [
@@ -97295,64 +97762,64 @@
       ],
       "hk_private_car_ev_model_latest": [
         {
-          "summary": "BYD BYD ATTO 2: 292 first registrations (2026-09)"
+          "summary": "TESLA MODEL Y L: 160 first registrations (2026-10)"
         },
         {
-          "summary": "DONGFENG NAMMI VIGO PRO: 138 first registrations (2026-09)"
+          "summary": "ICAUR V23 SPORT: 106 first registrations (2026-10)"
         },
         {
-          "summary": "TESLA MODEL Y L: 66 first registrations (2026-09)"
+          "summary": "DONGFENG NAMMI VIGO PRO: 77 first registrations (2026-10)"
         },
         {
-          "summary": "XPENG G6 STANDARD RANGE RWD (F30BR): 52 first registrations (2026-09)"
+          "summary": "WULING DARION EV: 59 first registrations (2026-10)"
         },
         {
-          "summary": "ICAUR V23 SPORT: 51 first registrations (2026-09)"
+          "summary": "XPENG G6 STANDARD RANGE RWD (F30BR): 54 first registrations (2026-10)"
         },
         {
-          "summary": "ICAUR V23: 50 first registrations (2026-09)"
+          "summary": "MG MG4 URBAN TROPHY: 49 first registrations (2026-10)"
         },
         {
-          "summary": "B.M.W. IX1 EDRIVE20L M SPORT EDITION (U12): 45 first registrations (2026-09)"
+          "summary": "ICAUR V23: 48 first registrations (2026-10)"
         },
         {
-          "summary": "MG MG4 URBAN TROPHY: 39 first registrations (2026-09)"
+          "summary": "ZEEKR 7X PLATINUM: 47 first registrations (2026-10)"
         },
         {
-          "summary": "WULING DARION EV: 38 first registrations (2026-09)"
+          "summary": "BYD BYD ATTO 2: 45 first registrations (2026-10)"
         },
         {
-          "summary": "MAXUS MIFA 7 ELITE: 31 first registrations (2026-09)"
+          "summary": "B.M.W. IX1 EDRIVE20L M SPORT EDITION (U12): 38 first registrations (2026-10)"
         },
         {
-          "summary": "TESLA MODEL Y PREMIUM REAR-WHEEL DRIVE: 30 first registrations (2026-09)"
+          "summary": "TESLA MODEL Y PREMIUM REAR-WHEEL DRIVE: 33 first registrations (2026-10)"
         },
         {
-          "summary": "GAC AION AION UT PREMIUM: 27 first registrations (2026-09)"
+          "summary": "LEAPMOTOR B10: 31 first registrations (2026-10)"
         },
         {
-          "summary": "XPENG G6 PERFORMANCE AWD (F30BR): 22 first registrations (2026-09)"
+          "summary": "GAC AION AION V PREMIUM: 26 first registrations (2026-10)"
         },
         {
-          "summary": "GEELY EX5 MAX PLUS: 18 first registrations (2026-09)"
+          "summary": "DENZA DENZA D9: 22 first registrations (2026-10)"
         },
         {
-          "summary": "ZEEKR 7X PLATINUM: 17 first registrations (2026-09)"
+          "summary": "ZEEKR 009: 22 first registrations (2026-10)"
         },
         {
-          "summary": "B.M.W. IX3 50 XDRIVE M SPORT EDITION (NA5): 16 first registrations (2026-09)"
+          "summary": "BYD BYD ATTO 1: 19 first registrations (2026-10)"
         },
         {
-          "summary": "MAXUS MIFA 7 PLUS: 16 first registrations (2026-09)"
+          "summary": "DEEPAL S07 STANDARD RANGE: 19 first registrations (2026-10)"
         },
         {
-          "summary": "XPENG X9 STANDARD RANGE FWD (H93AER): 16 first registrations (2026-09)"
+          "summary": "MAXUS MIFA 7 ELITE: 18 first registrations (2026-10)"
         },
         {
-          "summary": "ZEEKR 009: 16 first registrations (2026-09)"
+          "summary": "GAC AION AION UT PREMIUM: 15 first registrations (2026-10)"
         },
         {
-          "summary": "DENZA DENZA D9: 15 first registrations (2026-09)"
+          "summary": "ZEEKR X PLATINUM: 15 first registrations (2026-10)"
         }
       ],
       "hk_parking_vacancy_history": [
@@ -97467,71 +97934,79 @@
           "parks_reporting_exact": 458,
           "parks_with_unknown_count": 93,
           "participating_parks": 551
+        },
+        {
+          "date": "2026-12-20 12:15",
+          "month": "2026-12",
+          "value": 12028,
+          "parks_reporting_exact": 456,
+          "parks_with_unknown_count": 97,
+          "participating_parks": 553
         }
       ],
       "hk_parking_current_district": [
         {
-          "summary": "沙田区：2,098 个确切空置车位（共 44 个停车场）"
+          "summary": "观塘区：1,440 个确切空置车位（共 65 个停车场）"
         },
         {
-          "summary": "观塘区：2,017 个确切空置车位（共 68 个停车场）"
+          "summary": "沙田区：1,426 个确切空置车位（共 44 个停车场）"
         },
         {
-          "summary": "离岛区：1,726 个确切空置车位（共 14 个停车场）"
+          "summary": "离岛区：1,082 个确切空置车位（共 14 个停车场）"
         },
         {
-          "summary": "油尖旺区：1,442 个确切空置车位（共 8 个停车场）"
+          "summary": "西贡区：1,069 个确切空置车位（共 32 个停车场）"
         },
         {
-          "summary": "西贡区：1,306 个确切空置车位（共 33 个停车场）"
+          "summary": "中西区：1,022 个确切空置车位（共 9 个停车场）"
         },
         {
-          "summary": "中西区：1,191 个确切空置车位（共 9 个停车场）"
+          "summary": "南区：753 个确切空置车位（共 12 个停车场）"
         },
         {
-          "summary": "九龙城区：1,185 个确切空置车位（共 17 个停车场）"
+          "summary": "黄大仙区：711 个确切空置车位（共 34 个停车场）"
         },
         {
-          "summary": "北区：1,148 个确切空置车位（共 23 个停车场）"
+          "summary": "北区：622 个确切空置车位（共 20 个停车场）"
         },
         {
-          "summary": "黄大仙区：1,061 个确切空置车位（共 34 个停车场）"
+          "summary": "东区：539 个确切空置车位（共 29 个停车场）"
         },
         {
-          "summary": "荃湾区：1,018 个确切空置车位（共 15 个停车场）"
+          "summary": "大埔区：496 个确切空置车位（共 21 个停车场）"
         },
         {
-          "summary": "元朗区：972 个确切空置车位（共 29 个停车场）"
+          "summary": "葵青区：493 个确切空置车位（共 31 个停车场）"
         },
         {
-          "summary": "南区：928 个确切空置车位（共 12 个停车场）"
+          "summary": "油尖旺区：489 个确切空置车位（共 12 个停车场）"
         },
         {
-          "summary": "大埔区：907 个确切空置车位（共 22 个停车场）"
+          "summary": "元朗区：486 个确切空置车位（共 28 个停车场）"
         },
         {
-          "summary": "葵青区：906 个确切空置车位（共 30 个停车场）"
+          "summary": "荃湾区：414 个确切空置车位（共 15 个停车场）"
         },
         {
-          "summary": "湾仔区：900 个确切空置车位（共 10 个停车场）"
+          "summary": "屯门区：309 个确切空置车位（共 29 个停车场）"
         },
         {
-          "summary": "东区：871 个确切空置车位（共 30 个停车场）"
+          "summary": "九龙城区：286 个确切空置车位（共 16 个停车场）"
         },
         {
-          "summary": "屯门区：798 个确切空置车位（共 29 个停车场）"
+          "summary": "深水埗区：247 个确切空置车位（共 35 个停车场）"
         },
         {
-          "summary": "深水埗区：434 个确切空置车位（共 31 个停车场）"
+          "summary": "湾仔区：144 个确切空置车位（共 10 个停车场）"
         }
       ],
       "kpi_carpark_occupancy": [
         {
-          "occupancy_pct": 76.632,
-          "capacity_spaces": 20695,
-          "vacant_spaces": 4836,
-          "sample_size": 20695,
-          "observation_date": "2026-12-05 15:39"
+          "occupancy_pct": 80.142,
+          "capacity_spaces": 20707,
+          "vacant_spaces": 4112,
+          "sample_size": 20707,
+          "observation_date": "2026-12-20 12:15"
         }
       ],
       "td_carpark_occupancy_history": [
@@ -97654,62 +98129,70 @@
           "sample_size": 20695,
           "capacity_spaces": 20695,
           "vacant_spaces": 4836
+        },
+        {
+          "date": "2026-12-20 12:15",
+          "month": "2026-12",
+          "value": 80.142,
+          "sample_size": 20707,
+          "capacity_spaces": 20707,
+          "vacant_spaces": 4112
         }
       ],
       "td_carpark_occupancy_latest_district": [
         {
+          "summary": "油尖旺区：95.3% 占用（2004 个已观测计量车位）"
+        },
+        {
           "summary": "黄大仙区：93.3% 占用（417 个已观测计量车位）"
         },
         {
-          "summary": "观塘区：91.2% 占用（650 个已观测计量车位）"
+          "summary": "深水埗区：92.7% 占用（1415 个已观测计量车位）"
         },
         {
-          "summary": "屯门区：87.4% 占用（1349 个已观测计量车位）"
+          "summary": "东区：92.0% 占用（589 个已观测计量车位）"
         },
         {
-          "summary": "油尖旺区：87.0% 占用（1966 个已观测计量车位）"
+          "summary": "观塘区：88.2% 占用（650 个已观测计量车位）"
         },
         {
-          "summary": "东区：86.1% 占用（589 个已观测计量车位）"
+          "summary": "九龙城区：86.8% 占用（2642 个已观测计量车位）"
         },
         {
-          "summary": "北区：84.1% 占用（1119 个已观测计量车位）"
+          "summary": "湾仔区：85.6% 占用（1032 个已观测计量车位）"
         },
         {
-          "summary": "深水埗区：84.0% 占用（1415 个已观测计量车位）"
+          "summary": "葵青区：84.0% 占用（637 个已观测计量车位）"
         },
         {
-          "summary": "沙田区：83.5% 占用（1705 个已观测计量车位）"
+          "summary": "荃湾区：82.1% 占用（698 个已观测计量车位）"
         },
         {
-          "summary": "葵青区：82.1% 占用（637 个已观测计量车位）"
+          "summary": "中西区：81.1% 占用（598 个已观测计量车位）"
         },
         {
-          "summary": "元朗区：78.5% 占用（1244 个已观测计量车位）"
+          "summary": "屯门区：80.6% 占用（1349 个已观测计量车位）"
         },
         {
-          "summary": "荃湾区：77.4% 占用（698 个已观测计量车位）"
+          "summary": "沙田区：80.2% 占用（1705 个已观测计量车位）"
         },
         {
-          "summary": "九龙城区：76.0% 占用（2642 个已观测计量车位）"
+          "summary": "元朗区：78.3% 占用（1244 个已观测计量车位）"
         },
         {
-          "summary": "中西区：72.9% 占用（598 个已观测计量车位）"
+          "summary": "北区：77.4% 占用（1119 个已观测计量车位）"
         },
         {
-          "summary": "大埔区：72.2% 占用（1641 个已观测计量车位）"
+          "summary": "大埔区：69.5% 占用（1641 个已观测计量车位）"
         },
         {
-          "summary": "湾仔区：64.7% 占用（1032 个已观测计量车位）"
+          "summary": "离岛区：59.2% 占用（338 个已观测计量车位）"
         },
         {
-          "summary": "西贡区：53.5% 占用（1977 个已观测计量车位）"
+          "summary": "西贡区：55.8% 占用（1951 个已观测计量车位）"
         },
         {
-          "summary": "南区：52.8% 占用（678 个已观测计量车位）"
-        },
-        {
-          "summary": "离岛区：52.1% 占用（338 个已观测计量车位）"
+          "summary": "南区：55.8% 占用（678 个已观测计量车位）"
         }
       ]
     }
@@ -97930,7 +98413,7 @@
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-transport/",
-    "snapshotId": "c3dd693291639ab1",
-    "dataAsOf": "2026-12-05"
+    "snapshotId": "e0e19db14843dac6",
+    "dataAsOf": "2026-12-20"
   }
 }
