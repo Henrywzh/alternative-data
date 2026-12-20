@@ -1,8 +1,8 @@
 # alternative_signals research feed
 
-Generated: 2026-12-19T19:51:03.749921Z · Status: **degraded**
+Generated: 2026-12-20T13:22:39.723303Z · Status: **degraded**
 
-Source commit: `7e86b6a7ecec63883278fbb56b87f42ded32b27f`
+Source commit: `2f00e5e5d75d868dd749310815d4c9fd6b0f72cd`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -17,12 +17,12 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-12-18 | current | value: 3.276 USD_per_million_tokens |
 | OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-12-18 | current | value: 35861.227252733006 tokens_per_request |
 | OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-12-18 | current | value: 34908.565828705665 tokens_per_request |
-| PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-18 | current | downloads: 7952205 downloads |
-| PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-12-18 | current | downloads: 6253335 downloads |
-| PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-12-18 | current | downloads: 255705 downloads |
-| PyPI core SDK downloads (without mirrors) | mistral/mistralai | 2026-12-18 | current | downloads: 535579 downloads |
-| PyPI core SDK downloads (without mirrors) | openai/openai | 2026-12-18 | current | downloads: 14707054 downloads |
-| PyPI core SDK downloads (without mirrors) | qwen/dashscope | 2026-12-18 | current | downloads: 54379 downloads |
+| PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-19 | current | downloads: 5090173 downloads |
+| PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-12-19 | current | downloads: 4061329 downloads |
+| PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-12-19 | current | downloads: 174862 downloads |
+| PyPI core SDK downloads (without mirrors) | mistral/mistralai | 2026-12-19 | current | downloads: 229846 downloads |
+| PyPI core SDK downloads (without mirrors) | openai/openai | 2026-12-19 | current | downloads: 10295710 downloads |
+| PyPI core SDK downloads (without mirrors) | qwen/dashscope | 2026-12-19 | current | downloads: 42578 downloads |
 | Taiwan semiconductor / AI supply-chain monthly revenue | 聯電 | 2026-11 | current | monthly_revenue_ntd: 24949570.0 TWD_thousand; yoy_pct: 17.5 percent; mom_pct: -0.9840725671 percent; ytd_revenue_ntd: 254156783.0 TWD_thousand |
 | Taiwan semiconductor / AI supply-chain monthly revenue | 鴻海 | 2026-11 | current | monthly_revenue_ntd: 1260797140.0 TWD_thousand; yoy_pct: 49.33 percent; mom_pct: -3.4108483157 percent; ytd_revenue_ntd: 10235889261.0 TWD_thousand |
 | Taiwan semiconductor / AI supply-chain monthly revenue | 台積電 | 2026-11 | current | monthly_revenue_ntd: 561906541.0 TWD_thousand; yoy_pct: 63.53 percent; mom_pct: -4.2569756548 percent; ytd_revenue_ntd: 5047523834.0 TWD_thousand |
@@ -50,15 +50,12 @@ Observation dates differ by record. Generated time is not a market-data timestam
 
 ## Changes
 
-- new_observation: openrouter_economics/completion_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/completion_tokens_per_request/all_models/7
-- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/7
-- new_observation: openrouter_economics/realized_market_average/all_models/7
-- new_observation: openrouter_economics/realized_sota_price/sota/7
-- new_observation: openrouter_economics/sota_median_list_price/sota/1
-- new_observation: openrouter_economics/total_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/total_tokens_per_request/all_models/7
+- new_observation: developer_adoption/anthropic/anthropic
+- new_observation: developer_adoption/google/google-genai
+- new_observation: developer_adoption/google/google-generativeai
+- new_observation: developer_adoption/mistral/mistralai
+- new_observation: developer_adoption/openai/openai
+- new_observation: developer_adoption/qwen/dashscope
 
 ## Excluded coverage
 
