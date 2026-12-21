@@ -6,7 +6,7 @@
     "title": "香港公用事业与基础设施监测",
     "description": "中电控股（CLP）季度售电量拆解、中华煤气（Towngas）代理数据、香港天文台日均气温、电能实业（Power Assets）分部业绩、渠务署污水流量/实验室数据及水务署停水通告。",
     "sector": "hk-utilities",
-    "generatedAt": "2026-12-20T12:22:39.448104Z",
+    "generatedAt": "2026-12-21T15:19:21.563056Z",
     "cards": [
       {
         "id": "clp_card",
@@ -397,7 +397,7 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-20T12:22:39.448104Z",
+    "generatedAt": "2026-12-21T15:19:21.563056Z",
     "status": "ready",
     "datasets": {
       "kpi_clp": [
@@ -4500,9 +4500,9 @@
       "kpi_water_suspension": [
         {
           "active_notices": 21,
-          "total_notices": 123,
-          "recent_emergency_notices": 100,
-          "observation_date": "2026-12-20"
+          "total_notices": 128,
+          "recent_emergency_notices": 108,
+          "observation_date": "2026-12-21"
         }
       ],
       "sewage_flow_history": [
@@ -12018,15 +12018,54 @@
       ],
       "water_suspension_events": [
         {
-          "suspension_id": "2026121617241",
-          "water_type": "鹹水",
-          "district": "Wan Chai",
+          "suspension_id": "2026122117435",
+          "water_type": "食水及鹹水",
+          "district": "Yuen Long",
           "nature": "计划",
-          "suspension_start": "2026-12-23 10:00",
-          "suspension_date": "2026-12-23",
+          "suspension_start": "2026-12-28 14:00",
+          "suspension_date": "2026-12-28",
           "actual_resumption": null,
-          "address": "China Huarong Tower, The Phoenix, East Town Building, SPA Centre, Wharney Guang Dong Hotel, 81 Lockhart Road, Henan Building, Pico Tower, Dannies House, Luk Kwok Centre, Fortis Tower, Heung Hoi Mansion, No. 80 Gloucester Road, Mercantile House, Yee On Mansion, Hong Kong Building, Koon Mei Building",
+          "address": "Area of Ping Shan San Tsuen and Tong Fung Tsuen",
+          "cause": "Improvement work of water main/installation",
+          "status": "停水尚未开始",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026121617238",
+          "water_type": "食水",
+          "district": "Yuen Long",
+          "nature": "计划",
+          "suspension_start": "2026-12-28 10:00",
+          "suspension_date": "2026-12-28",
+          "actual_resumption": null,
+          "address": "Manhattan Plaza",
           "cause": "Replacement and rehabilitation of water mains",
+          "status": "停水尚未开始",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117418",
+          "water_type": "食水",
+          "district": "Tsuen Wan",
+          "nature": "计划",
+          "suspension_start": "2026-12-28 10:00",
+          "suspension_date": "2026-12-28",
+          "actual_resumption": null,
+          "address": "No.20-38 Kwan Mun Hau Tsuen",
+          "cause": "Improvement work of water main/installation",
+          "status": "停水尚未开始",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026121817331",
+          "water_type": "鹹水",
+          "district": "Islands",
+          "nature": "计划",
+          "suspension_start": "2026-12-28 09:00",
+          "suspension_date": "2026-12-28",
+          "actual_resumption": null,
+          "address": "Yu Hing Court and Nearby construction sites along Wui Tung Street",
+          "cause": "Improvement work of water main/installation",
           "status": "停水尚未开始",
           "is_active": true
         },
@@ -12040,6 +12079,19 @@
           "actual_resumption": null,
           "address": "King’s Park Villa **AFFECT FIRE SERVICE WATER SUPPLY ONLY**",
           "cause": "水錶安裝工程",
+          "status": "停水尚未开始",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026121617241",
+          "water_type": "鹹水",
+          "district": "Wan Chai",
+          "nature": "计划",
+          "suspension_start": "2026-12-23 10:00",
+          "suspension_date": "2026-12-23",
+          "actual_resumption": null,
+          "address": "China Huarong Tower, The Phoenix, East Town Building, SPA Centre, Wharney Guang Dong Hotel, 81 Lockhart Road, Henan Building, Pico Tower, Dannies House, Luk Kwok Centre, Fortis Tower, Heung Hoi Mansion, No. 80 Gloucester Road, Mercantile House, Yee On Mansion, Hong Kong Building, Koon Mei Building",
+          "cause": "Replacement and rehabilitation of water mains",
           "status": "停水尚未开始",
           "is_active": true
         },
@@ -12070,6 +12122,32 @@
           "is_active": true
         },
         {
+          "suspension_id": "2026122117456",
+          "water_type": "食水",
+          "district": "Central & Western",
+          "nature": "紧急",
+          "suspension_start": "2026-12-22 00:00",
+          "suspension_date": "2026-12-22",
+          "actual_resumption": null,
+          "address": "Nos. 22 - 34B(EVEN) STAUNTON STREET",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "停水尚未开始",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117462",
+          "water_type": "食水",
+          "district": "Wan Chai",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 22:48",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "UNIVERSAL COMMERCIAL HOUSE",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
           "suspension_id": "2026121417132",
           "water_type": "食水",
           "district": "Wan Chai",
@@ -12079,21 +12157,307 @@
           "actual_resumption": null,
           "address": "Wanchai Tower, Immigration Tower, Revenue Tower",
           "cause": "Replacement and rehabilitation of water mains",
-          "status": "停水尚未开始",
+          "status": "供水暂停中",
           "is_active": true
         },
         {
-          "suspension_id": "2026121417129",
-          "water_type": "食水",
-          "district": "Sham Shui Po",
+          "suspension_id": "2026122117461",
+          "water_type": "鹹水",
+          "district": "Southern",
           "nature": "紧急",
-          "suspension_start": "2026-12-21 10:00",
+          "suspension_start": "2026-12-21 20:45",
           "suspension_date": "2026-12-21",
           "actual_resumption": null,
-          "address": "Cheung Sha Wan Temporary Wholesale Poultry Market Fire Hydrant No. PH27687",
-          "cause": "Replacement and rehabilitation of water mains",
-          "status": "停水尚未开始",
+          "address": "NO. 2 SAI ON STREET, NO. 26 TUNG SING ROAD",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
           "is_active": true
+        },
+        {
+          "suspension_id": "2026122117459",
+          "water_type": "鹹水",
+          "district": "Central & Western",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 20:00",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "CITIC TOWER, CENTRAL GOVERNMENT OFFICES, CHIEF EXECUTIVE'S OFFICE, LEGISLATIVE COUNCIL COMPLEX",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117460",
+          "water_type": "食水",
+          "district": "Wan Chai",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 19:17",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 21:35",
+          "address": "HOI KUNG COURT, HOI TO COURT, MALAHON APARTMENTS, NO. 517 JAFFE ROAD",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117458",
+          "water_type": "食水",
+          "district": "Wan Chai",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 18:50",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 19:16",
+          "address": "HOI KUNG COURT, HOI TO COURT, MALAHON APARTMENTS, NO. 517 JAFFE ROAD",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117457",
+          "water_type": "食水",
+          "district": "Southern",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 18:22",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 19:26",
+          "address": "NO. 2 SAI ON STREET",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117455",
+          "water_type": "鹹水",
+          "district": "Central & Western",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 18:00",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 22:50",
+          "address": "(EVEN) 64-90 STAUNTON STREET, 2-14 WA IN FONG WEST, (EVEN) 2-14 SHING WONG STREET, 1-12 WING LEE STREET",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117454",
+          "water_type": "食水",
+          "district": "Tai Po",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 17:54",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 19:46",
+          "address": "HA HANG TSUEN",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117453",
+          "water_type": "食水",
+          "district": "Yuen Long",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 17:39",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 20:25",
+          "address": "AREA AROUND L/P VA8907 IN FAN TIN TSUEN",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117452",
+          "water_type": "食水",
+          "district": "North",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 17:00",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "LIU POK, NEAR LAMP POST V2591",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117449",
+          "water_type": "鹹水",
+          "district": "Central & Western",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 15:48",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "WEAK OR NO WATER SUPPLY: QUEEN VICTORIA STREET, GILMAN STREET, JUBILEE STREET",
+          "cause": "Valve exercise",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117447",
+          "water_type": "食水及鹹水",
+          "district": "Yuen Long",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 15:18",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 15:51",
+          "address": "AREA AROUND L/P V0485 IN WANG TOI SHAN WING NING LEI",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117445",
+          "water_type": "食水",
+          "district": "Tai Po",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 15:12",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 17:12",
+          "address": "AREA AROUND SHAN LIU ROAD, ELLE VILLAS, 富雅庭苑, 富恆苑, YU MING HOUSE",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117444",
+          "water_type": "鹹水",
+          "district": "Tuen Mun",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 15:10",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 19:00",
+          "address": "TSING FAT STREET LIGHT PUBLIC HOUSING",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117443",
+          "water_type": "食水",
+          "district": "North",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 15:08",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 17:00",
+          "address": "LIU POK, NEAR LAMP POST V2591",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117440",
+          "water_type": "食水",
+          "district": "Sai Kung",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 14:19",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 14:55",
+          "address": "NO.56 PAK SHA WAN TSUEN",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117441",
+          "water_type": "鹹水",
+          "district": "Tsuen Wan",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 14:10",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "CHEONG WAH BUILDING, TSUEN WAN TELEPHONE EXCHANGE BUILDING",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117438",
+          "water_type": "鹹水",
+          "district": "Central & Western",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 14:09",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 20:00",
+          "address": "NOS. 34-66,84-90 (EVEN) KO SHING STREET, NO. 8 KOM U STREET, NO.115-119,189 QUEEN'S ROAD WEST,(EVEN) 94-102 DES VOEUX ROAD WEST, 16  SUTHERLAND STREET",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117439",
+          "water_type": "食水",
+          "district": "Yuen Long",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 14:09",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 15:23",
+          "address": "SHING MUN SAN TSUEN, NEAR LAMP POST VD4077",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117434",
+          "water_type": "食水",
+          "district": "Tuen Mun",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:54",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 11:15",
+          "address": "NG LAU ROAD, NEAR LAMP POST H0761",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117433",
+          "water_type": "食水",
+          "district": "North",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:44",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 11:20",
+          "address": "AREA AROUND KWAN TEI NORTH TSUEN NEAR LAMPPOST BD0803, KWAN TEI NORTH TSUEN",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117431",
+          "water_type": "食水",
+          "district": "North",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:18",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 11:24",
+          "address": "AREA AROUND HO SHEUNG HEUNG SAN TSUEN",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117430",
+          "water_type": "食水",
+          "district": "Central & Western",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:09",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 17:00",
+          "address": "54-56 HILL ROAD",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117429",
+          "water_type": "食水",
+          "district": "Islands",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:04",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 13:40",
+          "address": "NOS 1-6 YUNG SHUE LONG NEW VILLAGE, NO. 46-47 PO WAH YUEN",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026121417115",
@@ -12102,11 +12466,11 @@
           "nature": "计划",
           "suspension_start": "2026-12-21 10:00",
           "suspension_date": "2026-12-21",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 14:12",
           "address": "One Silversea The Olympian Hong Kong  Remark: only fire service water is affected",
           "cause": "Installation of meter(s)",
-          "status": "停水尚未开始",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026120416745",
@@ -12115,11 +12479,11 @@
           "nature": "计划",
           "suspension_start": "2026-12-21 10:00",
           "suspension_date": "2026-12-21",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 15:48",
           "address": "Scenic Gardens **AFFECT FIRE SERVICE WATER SUPPLY ONLY**",
           "cause": "Installation of Electromagnetic Flowmeter",
-          "status": "停水尚未开始",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026121417130",
@@ -12128,24 +12492,128 @@
           "nature": "计划",
           "suspension_start": "2026-12-21 10:00",
           "suspension_date": "2026-12-21",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 18:44",
           "address": "Nos. 1 – 63 Tsing Yi Hui, Refuse Collection Point (Tsing Yi Hui) Fire Hydrant Nos.: PH7032, PH7033, PH7034 and PH7035",
           "cause": "Replacement and rehabilitation of water mains",
-          "status": "停水尚未开始",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
-          "suspension_id": "2026121617236",
-          "water_type": "食水及鹹水",
-          "district": "North",
-          "nature": "计划",
-          "suspension_start": "2026-12-21 09:00",
+          "suspension_id": "2026122117428",
+          "water_type": "鹹水",
+          "district": "Tuen Mun",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:00",
           "suspension_date": "2026-12-21",
-          "actual_resumption": null,
-          "address": "No. 34 Au Ha and Temporary Structures in the vicinity Lot Nos.: DD39 252、253、341 S.B、343、345、350 S.B、352 S.B、358、360、379 Au Ha",
+          "actual_resumption": "2026-12-21 21:00",
+          "address": "AEGEAN COAST, THE ROYALE, PALM BEACH, THE BLOOMSWAY, CASTLE PEAK BAY IMMIGRATION CENTRE, IMMIGRATION SERVICE INSTITUTE OF TRAINING AND DEVELOPMENT, HONG KONG CHU HAI COLLEGE, CROSSROADS FOUNDATION, PINE VILLAS, SOUTH CREST, PART OF CASTLE PEAK ROAD – CASTLE",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026121417129",
+          "water_type": "食水",
+          "district": "Sham Shui Po",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 10:00",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 15:24",
+          "address": "Cheung Sha Wan Temporary Wholesale Poultry Market Fire Hydrant No. PH27687",
           "cause": "Replacement and rehabilitation of water mains",
-          "status": "停水尚未开始",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117427",
+          "water_type": "鹹水",
+          "district": "Southern",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:53",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 20:30",
+          "address": "WELFARE ROAD",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117426",
+          "water_type": "食水",
+          "district": "Yuen Long",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:49",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 11:31",
+          "address": "AREA AROUND LAMP POST AD5509 AT KAM HING ROAD **Fresh water for flushing purpose is also affected**",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117425",
+          "water_type": "食水",
+          "district": "North",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:49",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 11:23",
+          "address": "YING PUN",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117424",
+          "water_type": "食水",
+          "district": "North",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:37",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 11:23",
+          "address": "NG UK TSUEN, CHUNG TSAI YUEN TOILET",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117423",
+          "water_type": "食水",
+          "district": "Kwai Tsing",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:34",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 10:06",
+          "address": "KWAI LOK BUILDING",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117422",
+          "water_type": "食水及鹹水",
+          "district": "Yuen Long",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:32",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 10:05",
+          "address": "SHING MUN SAN TSUEN",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117419",
+          "water_type": "鹹水",
+          "district": "Tuen Mun",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 09:20",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 10:48",
+          "address": "PART OF SIU HANG TSUEN",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026120816887",
@@ -12154,11 +12622,141 @@
           "nature": "计划",
           "suspension_start": "2026-12-21 09:00",
           "suspension_date": "2026-12-21",
-          "actual_resumption": null,
-          "address": "The area of the North of Ho Chau Road, Drainage Services Department Yuen Long Bypass Floodway Inflatable Dam & Low Flow Pumping Station, Yuen Long (Remarks - temporary mains water for flushing is also suspended)",
+          "actual_resumption": "2026-12-21 15:33",
+          "address": "The area of the North of Ho Chau Road, Drainage Services Department Yuen Long Bypass Floodway Inflatable Dam & Low Flow Pumping Station, Yuen Long, CHUNG HAU YU MAN SAN TSUEN (Remarks - temporary mains water for flushing is also suspended)",
           "cause": "Improvement work of water main/installation",
-          "status": "停水尚未开始",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026121117051",
+          "water_type": "食水",
+          "district": "Yuen Long",
+          "nature": "计划",
+          "suspension_start": "2026-12-21 09:00",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 12:25",
+          "address": "Area of Kung Um Road, La Grove & Park Signature, Yuen Long (Remarks - temporary mains water for flushing is also suspended)",
+          "cause": "Improvement work of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026121617236",
+          "water_type": "食水及鹹水",
+          "district": "North",
+          "nature": "计划",
+          "suspension_start": "2026-12-21 09:00",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 10:01",
+          "address": "No. 34 Au Ha and Temporary Structures in the vicinity Lot Nos.: DD39 252、253、341 S.B、343、345、350 S.B、352 S.B、358、360、379 Au Ha",
+          "cause": "Replacement and rehabilitation of water mains",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117416",
+          "water_type": "鹹水",
+          "district": "Sha Tin",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 08:43",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "THE PALAZZO, FO TAN STATION, FO TAN RAILWAY HOUSE",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
           "is_active": true
+        },
+        {
+          "suspension_id": "2026122117413",
+          "water_type": "食水",
+          "district": "Tsuen Wan",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 07:55",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 18:27",
+          "address": "CHEONG WAH BUILDING",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117412",
+          "water_type": "鹹水",
+          "district": "Eastern",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 07:25",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "NOS 692-888 KING'S ROAD (EVEN NOS), NOS 178-208 TSAT TSZ MUI ROAD (EVEN NOS), MODEL LANE, MODEL HOUSING ESTATE, HEALTHY VILLAGE, NOS 21-29 HEALTHY STREET EAST (ODD NOS), NOS 8-10 HEALTHY STREET CENTRAL, NO. 21 PAK FUK ROAD",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122117410",
+          "water_type": "鹹水",
+          "district": "Sha Tin",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 06:56",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": "2026-12-21 08:38",
+          "address": "THE PALAZZO",
+          "cause": "Valve exercise",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122117409",
+          "water_type": "鹹水",
+          "district": "Sham Shui Po",
+          "nature": "紧急",
+          "suspension_start": "2026-12-21 04:38",
+          "suspension_date": "2026-12-21",
+          "actual_resumption": null,
+          "address": "MEI FOO SUN CHUEN PHASE 5,6",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122017407",
+          "water_type": "食水",
+          "district": "Yau Tsim Mong",
+          "nature": "紧急",
+          "suspension_start": "2026-12-20 22:49",
+          "suspension_date": "2026-12-20",
+          "actual_resumption": null,
+          "address": "7 BOUNDARY STREET",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水暂停中",
+          "is_active": true
+        },
+        {
+          "suspension_id": "2026122017406",
+          "water_type": "鹹水",
+          "district": "Tsuen Wan",
+          "nature": "紧急",
+          "suspension_start": "2026-12-20 21:00",
+          "suspension_date": "2026-12-20",
+          "actual_resumption": "2026-12-21 14:30",
+          "address": "WATERSIDE PLAZA, RIVIERA GARDENS, THE PAVILIA BAY",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026122017405",
+          "water_type": "食水",
+          "district": "Islands",
+          "nature": "紧急",
+          "suspension_start": "2026-12-20 20:23",
+          "suspension_date": "2026-12-20",
+          "actual_resumption": "2026-12-20 21:37",
+          "address": "PART OF MOK KA TSUEN",
+          "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017404",
@@ -12167,11 +12765,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 17:51",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 00:12",
           "address": "WAI WAH CENTRE, NEW TOWN PLAZA AND AREA AROUND SHA TIN CENTRE STREET",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017403",
@@ -12180,11 +12778,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 17:31",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-20 22:31",
           "address": "100-114 KING FUK STREET",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017402",
@@ -12193,11 +12791,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 16:10",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-20 21:04",
           "address": "KERRY WAREHOUSE (FANLING 1)",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017401",
@@ -12219,11 +12817,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 15:10",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 03:00",
           "address": "NO.45-55 CADOGAN STREET",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017397",
@@ -12232,11 +12830,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 14:39",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-20 23:02",
           "address": "(EVEN) 82-96A,B,C POK FU LAM ROAD AND 109 POK FU LAM ROAD",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017396",
@@ -12245,11 +12843,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 14:16",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 00:16",
           "address": "BLOCK 41-44 BAGUIO VILLA **AFFECT FIRE SERVICE WATER SUPPLY ONLY**",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017395",
@@ -12297,11 +12895,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 10:00",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-20 20:00",
           "address": "PART OF HOI WAH ROAD",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017391",
@@ -12310,11 +12908,11 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 09:50",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-21 15:42",
           "address": "NO.44 GRAMPIAN ROAD",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
-          "is_active": true
+          "status": "供水已恢复",
+          "is_active": false
         },
         {
           "suspension_id": "2026122017389",
@@ -12336,10 +12934,10 @@
           "nature": "紧急",
           "suspension_start": "2026-12-20 08:53",
           "suspension_date": "2026-12-20",
-          "actual_resumption": null,
+          "actual_resumption": "2026-12-20 14:40",
           "address": "SHEK YAM LEI MUK ROAD PARK",
           "cause": "Emergency repairing of water main/installation",
-          "status": "供水暂停中",
+          "status": "Suspension cancelled",
           "is_active": true
         },
         {
@@ -12460,19 +13058,6 @@
           "is_active": false
         },
         {
-          "suspension_id": "2026121917372",
-          "water_type": "食水",
-          "district": "Tuen Mun",
-          "nature": "紧急",
-          "suspension_start": "2026-12-19 13:30",
-          "suspension_date": "2026-12-19",
-          "actual_resumption": "2026-12-19 14:30",
-          "address": "PART OF TSZ TIN TSUEN",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
           "suspension_id": "2026121917371",
           "water_type": "食水",
           "district": "Sai Kung",
@@ -12482,6 +13067,19 @@
           "actual_resumption": "2026-12-19 15:17",
           "address": "AREA AROUND TAI PO TSAI HA TSUEN NEARBY LAMP POST VA8801",
           "cause": "Emergency repairing of water main/installation",
+          "status": "供水已恢复",
+          "is_active": false
+        },
+        {
+          "suspension_id": "2026121917372",
+          "water_type": "食水",
+          "district": "Tuen Mun",
+          "nature": "紧急",
+          "suspension_start": "2026-12-19 13:30",
+          "suspension_date": "2026-12-19",
+          "actual_resumption": "2026-12-19 14:30",
+          "address": "PART OF TSZ TIN TSUEN",
+          "cause": "Valve exercise",
           "status": "供水已恢复",
           "is_active": false
         },
@@ -12970,12 +13568,12 @@
           "suspension_id": "2026121817314",
           "water_type": "食水",
           "district": "Kwun Tong",
-          "nature": "紧急",
+          "nature": "计划",
           "suspension_start": "2026-12-18 10:00",
           "suspension_date": "2026-12-18",
           "actual_resumption": "2026-12-18 10:55",
           "address": "SEA VIEW MANSION",
-          "cause": "Replacement and rehabilitation of water mains",
+          "cause": "Valve exercise",
           "status": "供水已恢复",
           "is_active": false
         },
@@ -13082,547 +13680,26 @@
           "cause": "Night leakage/flow test",
           "status": "供水已恢复",
           "is_active": false
-        },
-        {
-          "suspension_id": "2026121016994",
-          "water_type": "食水",
-          "district": "Yau Tsim Mong",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 23:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-18 03:15",
-          "address": "Construction site near Man Wui street The Austin(Fresh water and Fire service)  Austin Station irrigation System Wui Man Road Fire Hydrant near Austin Station(Hydrant No.:AUS-SFH-11,12,13)",
-          "cause": "Tee connection works for new customer",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717310",
-          "water_type": "鹹水",
-          "district": "Kowloon City",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 22:44",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-18 05:45",
-          "address": "AREA AROUND (CONCORDE ROAD, KAI SAN ROAD, MUK YUEN STREET, MUK LAI STREET, MUK WO STREET, OLYMPIC AVENUE, MUK NING STREET, MUK ON STREET)",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717309",
-          "water_type": "鹹水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 22:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-18 01:00",
-          "address": "YUEN LONG TOWN, TIN SHUI WAI, UPTOWN, HUNG FUK ESTATE, MEADOWLANDS",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717308",
-          "water_type": "鹹水",
-          "district": "Central & Western",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 20:17",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-18 03:39",
-          "address": "NO.46-210 (EVEN) AND NO.163-245 (ODD) WING LOK STREET (EVEN), NO.5-85 BONHAM STRAND WEST, NO.8-48 (EVEN) AND NO.15-47 (ODD) NEW MARKET STREET, NO.3-48 CONNAUGHT ROAD WEST, NO.4-30 TUNG LOI LANE (EVEN), NO.254-322 (EVEN) AND NO.323 DES VOEUX ROAD CENTRAL",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717307",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 18:39",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 19:52",
-          "address": "AROUND WING HING WAI CLOSE TO LAMP POST VD8446",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717305",
-          "water_type": "鹹水",
-          "district": "Kwai Tsing",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 17:13",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 20:50",
-          "address": "NO.83-90 CHUNG MEI LO UK VILLAGE",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717304",
-          "water_type": "食水",
-          "district": "Tai Po",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 16:25",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 18:25",
-          "address": "AREA AROUND SHUI WO TSUEN NEARBY LAMP POST V4580",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717303",
-          "water_type": "鹹水",
-          "district": "Kowloon City",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 16:15",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 21:45",
-          "address": "NOS 5-9 VICTORY AVENUE, NOS 11 LIBERTY AVENUE",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717302",
-          "water_type": "食水",
-          "district": "Sai Kung",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 15:50",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 17:26",
-          "address": "AREA AROUND L/P EB9724 ALONG TAI WAN TAU ROAD",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717301",
-          "water_type": "食水",
-          "district": "Tai Po",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 15:40",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 17:40",
-          "address": "AREA AROUND TAI WO TSUEN",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717300",
-          "water_type": "鹹水",
-          "district": "Tai Po",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 15:36",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 20:39",
-          "address": "HA HANG VILLAGE",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717299",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 15:12",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 16:00",
-          "address": "AREA AROUND LAMP POST V0102 SHEUNG CHUK YUEN",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717298",
-          "water_type": "食水",
-          "district": "Sai Kung",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 14:35",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 15:53",
-          "address": "AREA AROUND L/P BE1780 ALONG MANG KUNG UK ROAD",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717297",
-          "water_type": "鹹水",
-          "district": "Yau Tsim Mong",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 14:19",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-18 18:36",
-          "address": "NO.118-148 WOO SUNG STREET, NO.37-65 PARKES STREET, NO.24-26 JORDAN ROAD",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717296",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 14:19",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 14:57",
-          "address": "CHAU TAU TSUEN ,NEAR LAMP POST VD2320",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717294",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 14:03",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 15:11",
-          "address": "AREA AROUND LAMP POST FC4572 MAPLE GARDENS 1ST STREET",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717293",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 13:59",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 16:00",
-          "address": "TSUENG KONG WAI, NEAR LAMP POST VA7693",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717292",
-          "water_type": "鹹水",
-          "district": "Eastern",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 13:45",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 17:30",
-          "address": "OI TUNG ESTATE (OI PING HOUSE, OI CHAK HOUSE, OI YUK HOUSE), TUNG YUK COURT",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717291",
-          "water_type": "食水",
-          "district": "Sai Kung",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 13:30",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 15:41",
-          "address": "SILVER STAR PATH, NEAR LAMP POST N8686",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717290",
-          "water_type": "食水",
-          "district": "Kwai Tsing",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:44",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 17:13",
-          "address": "83 CHUNG MEI LO UK VILLAGE",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717288",
-          "water_type": "食水",
-          "district": "North",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:35",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 12:02",
-          "address": "LENG PEI TSUEN, NEAR LAMP POST V1189",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717287",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:32",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 11:32",
-          "address": "AREA AROUND LAMP POST VA1266 SHAN HA TSUEN",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717286",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:25",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 11:26",
-          "address": "AREA AROUND LAMP POST V3371 AT NGAU KENG TSUEN  FLUSHING WATER IS ALSO SUSPENDED",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717285",
-          "water_type": "食水",
-          "district": "North",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:16",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 12:16",
-          "address": "AREA AROUND LAMP POST EA1693 ON CHUEN STREET",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717284",
-          "water_type": "食水",
-          "district": "North",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:10",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 12:10",
-          "address": "AREA AROUND LAMP POST VD7267 AT  TSUNG PAK LONG,",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121617230",
-          "water_type": "鹹水",
-          "district": "Tuen Mun",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 10:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": null,
-          "address": "Area bounded by Pui To Road, Tsing Wun Road, San Ping Circuit, Hung Cheung Road, Tin Hau Road and San Hop Lane Fire Hydrant Nos.:PH24291, PH24298, PH915, PH 24300, PH 24301, PH 24222, PH 24212, PH 24223,PH 24211",
-          "cause": "Replacement and rehabilitation of water mains",
-          "status": "Suspension cancelled",
-          "is_active": true
-        },
-        {
-          "suspension_id": "2026120516783",
-          "water_type": "食水",
-          "district": "Eastern",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 10:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 15:02",
-          "address": "杏翠苑",
-          "cause": "Replacement and rehabilitation of water mains",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026120516796",
-          "water_type": "食水",
-          "district": "Kwun Tong",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 10:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 15:54",
-          "address": "Kiu Yip Mansion",
-          "cause": "Installation of Electromagnetic Flowmeter",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121417137",
-          "water_type": "鹹水",
-          "district": "Tuen Mun",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 10:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 16:37",
-          "address": "Area bounded by Pui To Road, Tsing Wun Road, San Ping Circuit, Hung Cheung Road, Tin Hau Road and San Hop Lane Fire Hydrant Nos.:PH24291, PH24298, PH915, PH 24300, PH 24301, PH 24222, PH 24212, PH 24223,PH 24211",
-          "cause": "Replacement and rehabilitation of water mains",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026120416746",
-          "water_type": "食水",
-          "district": "Tuen Mun",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 10:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 12:50",
-          "address": "Kam Fai Garden  **AFFECT FIRE SERVICE WATER SUPPLY ONLY**",
-          "cause": "Installation of Electromagnetic Flowmeter",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717283",
-          "water_type": "食水",
-          "district": "Sai Kung",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 10:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 10:39",
-          "address": "CHUI LING ROAD, NEAR LAMP POST AE1832",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717282",
-          "water_type": "食水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 09:48",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 10:31",
-          "address": "AREA AROUND LAMP POST FC4571 MAPLE GARDENS 1ST STREET",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717281",
-          "water_type": "鹹水",
-          "district": "Kwun Tong",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 09:40",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 23:21",
-          "address": "NO.3-5 LAM HING STREET",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717280",
-          "water_type": "食水",
-          "district": "Sai Kung",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 09:38",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 11:10",
-          "address": "AREA AROUND LAMP POST BE1780 MANG KUNG UK ROAD",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121016975",
-          "water_type": "食水",
-          "district": "North",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 09:30",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 09:40",
-          "address": "Fu Tei Au Road, Fu Tei Au Tsuen, Fu Tei Au Public Toilet, Sheung Shui Water Treatment Works, Sheung Shui",
-          "cause": "Improvement work of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717277",
-          "water_type": "食水",
-          "district": "Tuen Mun",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 09:22",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 09:41",
-          "address": "AREA AROUND LAMP POST FB1518 TUNG FUK ROAD",
-          "cause": "Valve exercise",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121117027",
-          "water_type": "食水",
-          "district": "Sham Shui Po, Kwai Tsing",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 09:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 17:00",
-          "address": "Lai Chi Kok Park, Lai Chi Kok Traction Substation, Lai Wan Interchange Substation Cham Kee Johnson Yard, Universal Cleaning Services Company Emergency Access Entrance at Lai Po Road, Tsing Sha Control Area  Fire Hydrant : PH7064, PH7106, PH7727, P7728, PH7729, PH7730, PH7731, PH7732,  PH7733, PH7739, PH7906",
-          "cause": "Improvement work of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121016991",
-          "water_type": "食水及鹹水",
-          "district": "North",
-          "nature": "计划",
-          "suspension_start": "2026-12-17 09:00",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 14:35",
-          "address": "Sha Tau Kok Road Ma Liu Shui San Tsuen Sewage Pumping Station   Temporary mains water for flushing is also suspended",
-          "cause": "Improvement work of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717275",
-          "water_type": "鹹水",
-          "district": "Yuen Long",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 07:25",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 16:00",
-          "address": "TIN SHUI  ESTATE, TIN SHUI SHOPPING CENTRE, TIN OI COURT, CHESTWOOD COURT, TIN SHUI WAI GOVERNMENT PRIMARY SCHOOL",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717273",
-          "water_type": "食水",
-          "district": "Southern",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 04:30",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 08:19",
-          "address": "VILLA CECIL, JADE GARDEN",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
-        },
-        {
-          "suspension_id": "2026121717272",
-          "water_type": "鹹水",
-          "district": "Kowloon City",
-          "nature": "紧急",
-          "suspension_start": "2026-12-17 00:15",
-          "suspension_date": "2026-12-17",
-          "actual_resumption": "2026-12-17 23:11",
-          "address": "(ODD) NOS.33-37 SHEUNG HEUNG ROAD",
-          "cause": "Emergency repairing of water main/installation",
-          "status": "供水已恢复",
-          "is_active": false
         }
       ],
       "water_suspension_summary": [
         {
-          "summary": "2026121617241 (2026-12-23 10:00): Wan Chai; Salt Water; Planned; Suspension not yet started"
+          "summary": "2026122117435 (2026-12-28 14:00): Yuen Long; Fresh And Salt Water; Planned; Suspension not yet started"
+        },
+        {
+          "summary": "2026121617238 (2026-12-28 10:00): Yuen Long; Fresh Water; Planned; Suspension not yet started"
+        },
+        {
+          "summary": "2026122117418 (2026-12-28 10:00): Tsuen Wan; Fresh Water; Planned; Suspension not yet started"
+        },
+        {
+          "summary": "2026121817331 (2026-12-28 09:00): Islands; Salt Water; Planned; Suspension not yet started"
         },
         {
           "summary": "2026121016990 (2026-12-23 10:00): Yau Tsim Mong; Fresh Water; Planned; Suspension not yet started"
+        },
+        {
+          "summary": "2026121617241 (2026-12-23 10:00): Wan Chai; Salt Water; Planned; Suspension not yet started"
         },
         {
           "summary": "2026121417149 (2026-12-23 09:30): Central & Western; Fresh Water; Planned; Suspension not yet started"
@@ -13631,46 +13708,172 @@
           "summary": "2026121517200 (2026-12-23 09:00): Wong Tai Sin; Fresh Water; Planned; Suspension not yet started"
         },
         {
-          "summary": "2026121417132 (2026-12-21 22:00): Wan Chai; Fresh Water; Planned; Suspension not yet started"
+          "summary": "2026122117456 (2026-12-22 00:00): Central & Western; Fresh Water; Emergency; Suspension not yet started"
         },
         {
-          "summary": "2026121417129 (2026-12-21 10:00): Sham Shui Po; Fresh Water; Emergency; Suspension not yet started"
+          "summary": "2026122117462 (2026-12-21 22:48): Wan Chai; Fresh Water; Emergency; Supply being suspended"
         },
         {
-          "summary": "2026121417115 (2026-12-21 10:00): Yau Tsim Mong; Fresh Water; Planned; Suspension not yet started"
+          "summary": "2026121417132 (2026-12-21 22:00): Wan Chai; Fresh Water; Planned; Supply being suspended"
         },
         {
-          "summary": "2026120416745 (2026-12-21 10:00): Yuen Long; Fresh Water; Planned; Suspension not yet started"
+          "summary": "2026122117461 (2026-12-21 20:45): Southern; Salt Water; Emergency; Supply being suspended"
         },
         {
-          "summary": "2026121417130 (2026-12-21 10:00): Kwai Tsing; Fresh Water; Planned; Suspension not yet started"
+          "summary": "2026122117459 (2026-12-21 20:00): Central & Western; Salt Water; Emergency; Supply being suspended"
         },
         {
-          "summary": "2026121617236 (2026-12-21 09:00): North; Fresh And Salt Water; Planned; Suspension not yet started"
+          "summary": "2026122117460 (2026-12-21 19:17): Wan Chai; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026120816887 (2026-12-21 09:00): Yuen Long; Fresh Water; Planned; Suspension not yet started"
+          "summary": "2026122117458 (2026-12-21 18:50): Wan Chai; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017404 (2026-12-20 17:51): Sha Tin; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122117457 (2026-12-21 18:22): Southern; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017403 (2026-12-20 17:31): Wong Tai Sin; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122117455 (2026-12-21 18:00): Central & Western; Salt Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017402 (2026-12-20 16:10): North; Fresh Water; Emergency; Supply being suspended"
+          "summary": "2026122117454 (2026-12-21 17:54): Tai Po; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117453 (2026-12-21 17:39): Yuen Long; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117452 (2026-12-21 17:00): North; Fresh Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122117449 (2026-12-21 15:48): Central & Western; Salt Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122117447 (2026-12-21 15:18): Yuen Long; Fresh And Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117445 (2026-12-21 15:12): Tai Po; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117444 (2026-12-21 15:10): Tuen Mun; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117443 (2026-12-21 15:08): North; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117440 (2026-12-21 14:19): Sai Kung; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117441 (2026-12-21 14:10): Tsuen Wan; Salt Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122117438 (2026-12-21 14:09): Central & Western; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117439 (2026-12-21 14:09): Yuen Long; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117434 (2026-12-21 10:54): Tuen Mun; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117433 (2026-12-21 10:44): North; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117431 (2026-12-21 10:18): North; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117430 (2026-12-21 10:09): Central & Western; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117429 (2026-12-21 10:04): Islands; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026121417115 (2026-12-21 10:00): Yau Tsim Mong; Fresh Water; Planned; Supply resumed"
+        },
+        {
+          "summary": "2026120416745 (2026-12-21 10:00): Yuen Long; Fresh Water; Planned; Supply resumed"
+        },
+        {
+          "summary": "2026121417130 (2026-12-21 10:00): Kwai Tsing; Fresh Water; Planned; Supply resumed"
+        },
+        {
+          "summary": "2026122117428 (2026-12-21 10:00): Tuen Mun; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026121417129 (2026-12-21 10:00): Sham Shui Po; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117427 (2026-12-21 09:53): Southern; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117426 (2026-12-21 09:49): Yuen Long; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117425 (2026-12-21 09:49): North; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117424 (2026-12-21 09:37): North; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117423 (2026-12-21 09:34): Kwai Tsing; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117422 (2026-12-21 09:32): Yuen Long; Fresh And Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117419 (2026-12-21 09:20): Tuen Mun; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026120816887 (2026-12-21 09:00): Yuen Long; Fresh Water; Planned; Supply resumed"
+        },
+        {
+          "summary": "2026121117051 (2026-12-21 09:00): Yuen Long; Fresh Water; Planned; Supply resumed"
+        },
+        {
+          "summary": "2026121617236 (2026-12-21 09:00): North; Fresh And Salt Water; Planned; Supply resumed"
+        },
+        {
+          "summary": "2026122117416 (2026-12-21 08:43): Sha Tin; Salt Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122117413 (2026-12-21 07:55): Tsuen Wan; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117412 (2026-12-21 07:25): Eastern; Salt Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122117410 (2026-12-21 06:56): Sha Tin; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122117409 (2026-12-21 04:38): Sham Shui Po; Salt Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122017407 (2026-12-20 22:49): Yau Tsim Mong; Fresh Water; Emergency; Supply being suspended"
+        },
+        {
+          "summary": "2026122017406 (2026-12-20 21:00): Tsuen Wan; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122017405 (2026-12-20 20:23): Islands; Fresh Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122017404 (2026-12-20 17:51): Sha Tin; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122017403 (2026-12-20 17:31): Wong Tai Sin; Salt Water; Emergency; Supply resumed"
+        },
+        {
+          "summary": "2026122017402 (2026-12-20 16:10): North; Fresh Water; Emergency; Supply resumed"
         },
         {
           "summary": "2026122017401 (2026-12-20 15:48): Wan Chai; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017399 (2026-12-20 15:10): Central & Western; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122017399 (2026-12-20 15:10): Central & Western; Salt Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017397 (2026-12-20 14:39): Central & Western; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122017397 (2026-12-20 14:39): Central & Western; Salt Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017396 (2026-12-20 14:16): Southern; Fresh Water; Emergency; Supply being suspended"
+          "summary": "2026122017396 (2026-12-20 14:16): Southern; Fresh Water; Emergency; Supply resumed"
         },
         {
           "summary": "2026122017395 (2026-12-20 13:57): Central & Western; Salt Water; Emergency; Supply resumed"
@@ -13682,16 +13885,16 @@
           "summary": "2026122017393 (2026-12-20 10:46): Yuen Long; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017392 (2026-12-20 10:00): Tuen Mun; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122017392 (2026-12-20 10:00): Tuen Mun; Salt Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017391 (2026-12-20 09:50): Kowloon City; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122017391 (2026-12-20 09:50): Kowloon City; Salt Water; Emergency; Supply resumed"
         },
         {
           "summary": "2026122017389 (2026-12-20 09:29): Islands; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026122017387 (2026-12-20 08:53): Kwai Tsing; Salt Water; Emergency; Supply being suspended"
+          "summary": "2026122017387 (2026-12-20 08:53): Kwai Tsing; Salt Water; Emergency; Suspension cancelled"
         },
         {
           "summary": "2026122017385 (2026-12-20 08:30): Kwai Tsing; Salt Water; Emergency; Supply resumed"
@@ -13721,10 +13924,10 @@
           "summary": "2026121917373 (2026-12-19 14:00): Sham Shui Po; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026121917372 (2026-12-19 13:30): Tuen Mun; Fresh Water; Emergency; Supply resumed"
+          "summary": "2026121917371 (2026-12-19 13:30): Sai Kung; Fresh Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026121917371 (2026-12-19 13:30): Sai Kung; Fresh Water; Emergency; Supply resumed"
+          "summary": "2026121917372 (2026-12-19 13:30): Tuen Mun; Fresh Water; Emergency; Supply resumed"
         },
         {
           "summary": "2026121917370 (2026-12-19 12:15): Kwun Tong; Salt Water; Emergency; Supply resumed"
@@ -13838,7 +14041,7 @@
           "summary": "2026121817322 (2026-12-18 10:00): Tuen Mun; Salt Water; Emergency; Supply resumed"
         },
         {
-          "summary": "2026121817314 (2026-12-18 10:00): Kwun Tong; Fresh Water; Emergency; Supply resumed"
+          "summary": "2026121817314 (2026-12-18 10:00): Kwun Tong; Fresh Water; Planned; Supply resumed"
         },
         {
           "summary": "2026121016989 (2026-12-18 10:00): Southern; Fresh Water; Planned; Supply resumed"
@@ -13863,129 +14066,6 @@
         },
         {
           "summary": "2026121016983 (2026-12-18 01:00): Wan Chai; Fresh And Salt Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121016994 (2026-12-17 23:00): Yau Tsim Mong; Fresh Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121717310 (2026-12-17 22:44): Kowloon City; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717309 (2026-12-17 22:00): Yuen Long; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717308 (2026-12-17 20:17): Central & Western; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717307 (2026-12-17 18:39): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717305 (2026-12-17 17:13): Kwai Tsing; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717304 (2026-12-17 16:25): Tai Po; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717303 (2026-12-17 16:15): Kowloon City; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717302 (2026-12-17 15:50): Sai Kung; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717301 (2026-12-17 15:40): Tai Po; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717300 (2026-12-17 15:36): Tai Po; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717299 (2026-12-17 15:12): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717298 (2026-12-17 14:35): Sai Kung; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717297 (2026-12-17 14:19): Yau Tsim Mong; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717296 (2026-12-17 14:19): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717294 (2026-12-17 14:03): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717293 (2026-12-17 13:59): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717292 (2026-12-17 13:45): Eastern; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717291 (2026-12-17 13:30): Sai Kung; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717290 (2026-12-17 10:44): Kwai Tsing; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717288 (2026-12-17 10:35): North; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717287 (2026-12-17 10:32): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717286 (2026-12-17 10:25): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717285 (2026-12-17 10:16): North; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717284 (2026-12-17 10:10): North; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121617230 (2026-12-17 10:00): Tuen Mun; Salt Water; Planned; Suspension cancelled"
-        },
-        {
-          "summary": "2026120516783 (2026-12-17 10:00): Eastern; Fresh Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026120516796 (2026-12-17 10:00): Kwun Tong; Fresh Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121417137 (2026-12-17 10:00): Tuen Mun; Salt Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026120416746 (2026-12-17 10:00): Tuen Mun; Fresh Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121717283 (2026-12-17 10:00): Sai Kung; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717282 (2026-12-17 09:48): Yuen Long; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717281 (2026-12-17 09:40): Kwun Tong; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717280 (2026-12-17 09:38): Sai Kung; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121016975 (2026-12-17 09:30): North; Fresh Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121717277 (2026-12-17 09:22): Tuen Mun; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121117027 (2026-12-17 09:00): Sham Shui Po, Kwai Tsing; Fresh Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121016991 (2026-12-17 09:00): North; Fresh And Salt Water; Planned; Supply resumed"
-        },
-        {
-          "summary": "2026121717275 (2026-12-17 07:25): Yuen Long; Salt Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717273 (2026-12-17 04:30): Southern; Fresh Water; Emergency; Supply resumed"
-        },
-        {
-          "summary": "2026121717272 (2026-12-17 00:15): Kowloon City; Salt Water; Emergency; Supply resumed"
         }
       ]
     }
@@ -14066,7 +14146,7 @@
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-utilities/",
-    "snapshotId": "affc0c76da2ef6b0",
+    "snapshotId": "db463baab86c6333",
     "dataAsOf": "2026-11-30"
   }
 }
