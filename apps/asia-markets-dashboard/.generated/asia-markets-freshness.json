@@ -1,6 +1,6 @@
 {
   "version": "asia-markets-freshness.v1",
-  "auditedAt": "2026-12-21T08:37:03.045321Z",
+  "auditedAt": "2026-12-21T09:31:48.772956Z",
   "asOf": "2026-12-21",
   "status": "degraded",
   "requiredFailures": [
@@ -223,8 +223,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-19T12:06:24Z",
-      "latest_observation": "2026-12-19T12:06:24Z",
+      "expected_latest_period": "2026-12-21T09:26:06Z",
+      "latest_observation": "2026-12-21T09:26:06Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     }
   ]
