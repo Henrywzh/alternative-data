@@ -6,7 +6,7 @@
     "title": "香港劳动力市场与人才政策",
     "description": "劳动力、就业、失业、职位空缺、工资、就业收入及官方人才政策流量的来源快照。",
     "sector": "hk-labour-market",
-    "generatedAt": "2026-12-20T12:22:39.741596Z",
+    "generatedAt": "2026-12-21T15:13:29.324273Z",
     "cards": [
       {
         "id": "labour_force_card",
@@ -686,13 +686,13 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `49bd23c74c01312e` · 生成于 2026-12-20T12:22:39.741596Z。"
+        "body": "**数据快照：** `954520d2e5c79c3e` · 生成于 2026-12-21T15:13:29.324273Z。"
       }
     ]
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-20T12:22:39.741596Z",
+    "generatedAt": "2026-12-21T15:13:29.324273Z",
     "status": "ready",
     "datasets": {
       "kpi_labour_force": [
@@ -707,10 +707,10 @@
       ],
       "kpi_labour_demand": [
         {
-          "vacancies": 45380,
-          "persons_engaged": 2697387,
-          "vacancy_rate": 0.017,
-          "observation_date": "2026-06-30"
+          "vacancies": 45347,
+          "persons_engaged": 2710137,
+          "vacancy_rate": 0.016,
+          "observation_date": "2026-09-30"
         }
       ],
       "kpi_wage": [
@@ -14487,6 +14487,12 @@
           "value": 2697387
         },
         {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "就业人数",
+          "value": 2710137
+        },
+        {
           "month": "2000-03",
           "date": "2000-03-31",
           "series": "职位空缺",
@@ -15121,6 +15127,12 @@
           "date": "2026-06-30",
           "series": "职位空缺",
           "value": 45380
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "职位空缺",
+          "value": 45347
         }
       ],
       "vacancy_industry_history": [
@@ -15761,6 +15773,12 @@
           "value": 4915
         },
         {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "金融",
+          "value": 4771
+        },
+        {
           "month": "2000-03",
           "date": "2000-03-31",
           "series": "医疗",
@@ -16395,6 +16413,12 @@
           "date": "2026-06-30",
           "series": "医疗",
           "value": 7180
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "医疗",
+          "value": 6991
         },
         {
           "month": "2000-03",
@@ -17033,6 +17057,12 @@
           "value": 5282
         },
         {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "专业商用",
+          "value": 5734
+        },
+        {
           "month": "2000-03",
           "date": "2000-03-31",
           "series": "社会",
@@ -17667,6 +17697,12 @@
           "date": "2026-06-30",
           "series": "社会",
           "value": 14229
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "社会",
+          "value": 13958
         },
         {
           "month": "2000-03",
@@ -18305,6 +18341,12 @@
           "value": 45380
         },
         {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "职位空缺总数",
+          "value": 45347
+        },
+        {
           "month": "2000-03",
           "date": "2000-03-31",
           "series": "贸易",
@@ -18939,6 +18981,12 @@
           "date": "2026-06-30",
           "series": "贸易",
           "value": 6783
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "series": "贸易",
+          "value": 5763
         }
       ],
       "vacancy_rate_history": [
@@ -19471,87 +19519,92 @@
           "month": "2026-06",
           "date": "2026-06-30",
           "value": 0.017
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 0.016
         }
       ],
       "vacancies_by_industry_latest": [
         {
-          "industry": "建筑地盘",
-          "vacancies": 32,
-          "vacancy_rate": null
+          "industry": "艺术、娱乐及康乐",
+          "vacancies": 1215,
+          "vacancy_rate": 0.024
         },
         {
           "industry": "其他服务",
-          "vacancies": 1103,
-          "vacancy_rate": 0.015
+          "vacancies": 1382,
+          "vacancy_rate": 0.019
         },
         {
-          "industry": "艺术、娱乐及康乐",
-          "vacancies": 1386,
-          "vacancy_rate": 0.027
+          "industry": "建筑地盘",
+          "vacancies": 1564,
+          "vacancy_rate": 0.014
         },
         {
           "industry": "制造业",
-          "vacancies": 1683,
+          "vacancies": 1665,
           "vacancy_rate": 0.022
         },
         {
           "industry": "资讯及通讯",
-          "vacancies": 1800,
+          "vacancies": 1787,
           "vacancy_rate": 0.017
         },
         {
           "industry": "专业、科学及技术服务",
-          "vacancies": 2121,
-          "vacancy_rate": 0.011
+          "vacancies": 2438,
+          "vacancy_rate": 0.012
         },
         {
           "industry": "地产",
-          "vacancies": 2704,
+          "vacancies": 2872,
           "vacancy_rate": 0.018
         },
         {
-          "industry": "行政及支援服务",
-          "vacancies": 3161,
-          "vacancy_rate": 0.016
-        },
-        {
           "industry": "运输、仓储及速递",
-          "vacancies": 3462,
-          "vacancy_rate": 0.021
-        },
-        {
-          "industry": "住宿及膳食",
-          "vacancies": 4320,
+          "vacancies": 2938,
           "vacancy_rate": 0.017
         },
         {
+          "industry": "行政及支援服务",
+          "vacancies": 3296,
+          "vacancy_rate": 0.016
+        },
+        {
+          "industry": "住宿及膳食",
+          "vacancies": 4185,
+          "vacancy_rate": 0.016
+        },
+        {
           "industry": "教育",
-          "vacancies": 4560,
+          "vacancies": 4370,
           "vacancy_rate": 0.02
         },
         {
           "industry": "金融及保险",
-          "vacancies": 4915,
-          "vacancy_rate": 0.021
+          "vacancies": 4771,
+          "vacancy_rate": 0.02
         },
         {
           "industry": "专业及商用服务",
-          "vacancies": 5282,
-          "vacancy_rate": 0.013
+          "vacancies": 5734,
+          "vacancy_rate": 0.014
         },
         {
           "industry": "进出口、批发及零售",
-          "vacancies": 6783,
-          "vacancy_rate": 0.011
+          "vacancies": 5763,
+          "vacancy_rate": 0.009
         },
         {
           "industry": "医疗及社会工作",
-          "vacancies": 7180,
-          "vacancy_rate": 0.029
+          "vacancies": 6991,
+          "vacancy_rate": 0.028
         },
         {
           "industry": "社会及个人服务",
-          "vacancies": 14229,
+          "vacancies": 13958,
           "vacancy_rate": 0.024
         }
       ],
@@ -37554,8 +37607,8 @@
           "dataset": "按行业划分的职位空缺",
           "type": "指标",
           "status": "健康",
-          "latest_observation": "2026-06-30",
-          "records": 6996,
+          "latest_observation": "2026-09-30",
+          "records": 7062,
           "freshness": "构建时实时",
           "notes": "按季劳动力需求调查；不包括公务员职位空缺。"
         },
@@ -37656,7 +37709,7 @@
   ],
   "package_info": {
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-labour-market/",
-    "snapshotId": "49bd23c74c01312e",
+    "snapshotId": "954520d2e5c79c3e",
     "dataAsOf": "2026-11-30"
   }
 }

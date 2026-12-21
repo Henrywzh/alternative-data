@@ -1,11 +1,9 @@
 {
   "version": "asia-markets-freshness.v1",
-  "auditedAt": "2026-12-21T09:31:48.772956Z",
+  "auditedAt": "2026-12-21T15:13:30.374644Z",
   "asOf": "2026-12-21",
-  "status": "degraded",
-  "requiredFailures": [
-    "labour.vacancies"
-  ],
+  "status": "healthy",
+  "requiredFailures": [],
   "checks": [
     {
       "check_id": "labour.unemployment",
@@ -32,9 +30,9 @@
       "sector": "hk-labour-market",
       "dataset": "vacancy_history",
       "required": true,
-      "status": "stale",
+      "status": "healthy",
       "expected_latest_period": "2026-Q3",
-      "latest_observation": "2026-Q2",
+      "latest_observation": "2026-Q3",
       "notes": "C&SD persons-engaged and vacancy statistics are quarterly; the 2026 calendar schedules Q2 for 18 September."
     },
     {
@@ -163,8 +161,8 @@
       "dataset": "artifact-en/zh",
       "required": true,
       "status": "healthy",
-      "expected_latest_period": "2026-12-20T12:22:39.741596Z",
-      "latest_observation": "2026-12-20T12:22:39.741596Z",
+      "expected_latest_period": "2026-12-21T15:13:29.324273Z",
+      "latest_observation": "2026-12-21T15:13:29.324273Z",
       "notes": "EN and ZH must describe the same generated snapshot, dataset IDs and per-dataset row counts."
     },
     {
