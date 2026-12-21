@@ -1,15 +1,15 @@
 # asia_markets research feed
 
-Generated: 2026-12-20T20:06:39.389416Z · Status: **degraded**
+Generated: 2026-12-21T16:54:16.421366Z · Status: **degraded**
 
-Source commit: `21eb084c37e1bfbb72c69d26569dfce139edc65e`
+Source commit: `6b0596ddce44ea335edbdae4525586a2e66ec7f0`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
 | Section | Record | Observation | Quality | Values |
 |---|---|---|---|---|
 | Hong Kong Labour Market & Talent Policy | Labour Force | 2026-11-30 | current | labour_force_thousands: 3799.5 thousand_people; employed_thousands: 3653.6 thousand_people; unemployment_rate: 0.038 fraction; underemployment_rate: 0.019 fraction |
-| Hong Kong Labour Market & Talent Policy | Labour Demand | 2026-06-30 | stale | vacancies: 45380.0 jobs; persons_engaged: 2697387.0 people; vacancy_rate: 0.017 fraction |
+| Hong Kong Labour Market & Talent Policy | Labour Demand | 2026-09-30 | current | vacancies: 45347.0 jobs; persons_engaged: 2710137.0 people; vacancy_rate: 0.016 fraction |
 | Hong Kong Labour Market & Talent Policy | Wage | 2026-06-30 | current | nominal_wage_yoy: 0.034 fraction; real_wage_yoy: 0.016 fraction; nominal_payroll_yoy: 0.035 fraction |
 | Hong Kong Labour Market & Talent Policy | Income | 2026-10-31 | current | median_monthly_earnings: 20600.0 HKD_per_month |
 | Hong Kong Labour Market & Talent Policy | Talent Policy | 2025-12-31 | current | applications_received: 147454.0 applications; applications_approved: 124460.0 applications; qmas_quota: 7101.0 cases |
@@ -39,6 +39,7 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
+- new_observation: hk-labour-market/labour_demand_card
 
 ## Excluded coverage
 
