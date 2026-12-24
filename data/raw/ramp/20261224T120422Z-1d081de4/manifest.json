@@ -1,0 +1,18 @@
+{
+  "run_id": "20261224T120422Z-1d081de4",
+  "mode": "update",
+  "scraped_at": "2026-12-24T12:04:22.101973Z",
+  "status": "success",
+  "datasets": [
+    {
+      "dataset_id": "ramp_category_vendors",
+      "status": "ok",
+      "rows": 326
+    },
+    {
+      "dataset_id": "ramp_vendor_adoption_monthly",
+      "status": "ok",
+      "rows": 7367
+    }
+  ]
+}

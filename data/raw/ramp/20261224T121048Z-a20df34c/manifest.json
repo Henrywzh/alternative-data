@@ -1,0 +1,22 @@
+{
+  "run_id": "20261224T121048Z-a20df34c",
+  "mode": "tokenomics",
+  "scraped_at": "2026-12-24T12:10:48.927870Z",
+  "status": "failed",
+  "datasets": [
+    {
+      "dataset_id": "ramp_ai_token_activity",
+      "status": "rejected",
+      "rows": 0,
+      "note": "ramp_ai_token_activity: only 0 rows (expected >= 5000)"
+    },
+    {
+      "dataset_id": "ramp_ai_token_prices",
+      "status": "rejected",
+      "rows": 0,
+      "note": "ramp_ai_token_prices: only 0 rows (expected >= 100)"
+    }
+  ],
+  "quality": {},
+  "error": "ramp_ai_token_activity: only 0 rows (expected >= 5000); ramp_ai_token_prices: only 0 rows (expected >= 100)"
+}
