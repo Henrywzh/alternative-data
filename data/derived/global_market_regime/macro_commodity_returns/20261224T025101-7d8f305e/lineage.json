@@ -1,0 +1,24 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-24T02:51:01.599566Z",
+  "dataset_name": "macro_commodity_returns",
+  "run_id": "20261224T025101-7d8f305e",
+  "created_at": "2026-12-24T02:51:15.206454Z",
+  "records": 9,
+  "columns": [
+    "asset_id",
+    "date",
+    "close",
+    "symbol",
+    "label_en",
+    "label_zh",
+    "group",
+    "unit",
+    "return_1d_pct",
+    "return_1w_pct",
+    "return_1m_pct",
+    "return_3m_pct",
+    "return_ytd_pct"
+  ],
+  "sha256": "9ea34638777ff9aed9178679c08415030211afeb9285c0a262dc193f52b3990a"
+}

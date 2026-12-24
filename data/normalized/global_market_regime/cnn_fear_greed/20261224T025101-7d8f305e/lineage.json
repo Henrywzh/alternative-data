@@ -1,0 +1,22 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-24T02:51:01.599566Z",
+  "dataset_name": "cnn_fear_greed",
+  "run_id": "20261224T025101-7d8f305e",
+  "created_at": "2026-12-24T02:51:15.187229Z",
+  "records": 2004,
+  "columns": [
+    "date",
+    "component_id",
+    "label_en",
+    "label_zh",
+    "score",
+    "raw_value",
+    "rating",
+    "source",
+    "retrieved_at",
+    "series_id",
+    "source_name"
+  ],
+  "sha256": "7ce97c9513b4907318d81da053f337f35a2ebe860a572b39375bf56a3422b3b3"
+}
