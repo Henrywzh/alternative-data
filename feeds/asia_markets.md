@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-25T14:49:06.415883Z · Status: **degraded**
+Generated: 2026-12-25T21:20:31.593703Z · Status: **degraded**
 
-Source commit: `6bc35d5a98dd3c36371f537141075fcb0e89c6d8`
+Source commit: `604d554aac543d0b87647eb23a86842a1c9cfe13`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
