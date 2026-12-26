@@ -1,0 +1,27 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-26T02:29:03.818228Z",
+  "dataset_name": "cot_latest",
+  "run_id": "20261226T022903-780614d8",
+  "created_at": "2026-12-26T02:29:16.650659Z",
+  "records": 7,
+  "columns": [
+    "date",
+    "contract_id",
+    "label_en",
+    "label_zh",
+    "group",
+    "report",
+    "market_and_exchange_names",
+    "open_interest",
+    "long_pos",
+    "short_pos",
+    "net",
+    "weekly_change",
+    "retrieved_at",
+    "source",
+    "percentile",
+    "position_label"
+  ],
+  "sha256": "0fb778ed30d2d0537fafdd5f79d68df03e00acc2b08d5b618f4706c8fc81591d"
+}

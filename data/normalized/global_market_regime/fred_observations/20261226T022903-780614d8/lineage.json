@@ -1,0 +1,20 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-26T02:29:03.818228Z",
+  "dataset_name": "fred_observations",
+  "run_id": "20261226T022903-780614d8",
+  "created_at": "2026-12-26T02:29:16.639761Z",
+  "records": 45780,
+  "columns": [
+    "date",
+    "series_id",
+    "indicator_id",
+    "value",
+    "unit",
+    "source",
+    "retrieved_at",
+    "realtime_start",
+    "realtime_end"
+  ],
+  "sha256": "a6d1dcac42b88b8e245b1f22960567ae322d5f45f645b35067f4c56e0db5ec73"
+}
