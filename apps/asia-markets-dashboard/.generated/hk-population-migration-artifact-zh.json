@@ -6,8 +6,8 @@
     "title": "香港人口、迁移与跨境数据监测",
     "description": "入境处高频每日出入境净流量、政府统计处人口估算与净移动、积金局永久离港强积金申索、教资会内地生入学人数及大湾区跨境车流/高铁客流。",
     "sector": "hk-population-migration",
-    "generatedAt": "2026-12-26T13:03:38.633533Z",
-    "dataAsOf": "2026-12-25",
+    "generatedAt": "2026-12-27T13:18:12.180903Z",
+    "dataAsOf": "2026-12-26",
     "liveSourcesCount": 6,
     "totalSourcesCount": 6,
     "cards": [
@@ -344,7 +344,7 @@
       {
         "id": "snapshot_context",
         "type": "markdown",
-        "body": "**数据快照：** `6755a954e542f47f` · 生成于 2026-12-26T13:03:38.633533Z。这是已发布快照，不是实时连接。"
+        "body": "**数据快照：** `095070b75b7b68a2` · 生成于 2026-12-27T13:18:12.180903Z。这是已发布快照，不是实时连接。"
       },
       {
         "id": "kpi_grid",
@@ -404,17 +404,10 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-12-26T13:03:38.633533Z",
+    "generatedAt": "2026-12-27T13:18:12.180903Z",
     "status": "ready",
     "datasets": {
       "immd_daily_traffic": [
-        {
-          "date": "2025-12-26",
-          "hk_resident_net_flow": 62868,
-          "mainland_visitor_net_retention": -2427,
-          "hk_resident_departures_7d_ma": 479157.4,
-          "mainland_visitor_arrivals_7d_ma": 111005.1
-        },
         {
           "date": "2025-12-27",
           "hk_resident_net_flow": 143187,
@@ -2962,19 +2955,16 @@
           "mainland_visitor_net_retention": 106,
           "hk_resident_departures_7d_ma": 471664.7,
           "mainland_visitor_arrivals_7d_ma": 125586.3
+        },
+        {
+          "date": "2026-12-26",
+          "hk_resident_net_flow": 47472,
+          "mainland_visitor_net_retention": -2158,
+          "hk_resident_departures_7d_ma": 460778.6,
+          "mainland_visitor_arrivals_7d_ma": 124318.7
         }
       ],
       "immd_net_flow_history": [
-        {
-          "date": "2025-12-26",
-          "series": "香港居民净流量",
-          "value": 62868
-        },
-        {
-          "date": "2025-12-26",
-          "series": "内地访客净留存",
-          "value": -2427
-        },
         {
           "date": "2025-12-27",
           "series": "香港居民净流量",
@@ -6614,6 +6604,16 @@
           "date": "2026-12-25",
           "series": "内地访客净留存",
           "value": 106
+        },
+        {
+          "date": "2026-12-26",
+          "series": "香港居民净流量",
+          "value": 47472
+        },
+        {
+          "date": "2026-12-26",
+          "series": "内地访客净留存",
+          "value": -2158
         }
       ],
       "csd_population": [
@@ -18353,7 +18353,7 @@
       "label": "Immigration Department Daily Passenger Traffic",
       "status": "success",
       "records": 365,
-      "latest_observation": "2026-12-25",
+      "latest_observation": "2026-12-26",
       "freshness": "dated",
       "notes": "Daily passenger clearance by control point, direction and residency, used to derive HK-resident net flow and Mainland-visitor net retention."
     },
@@ -18407,8 +18407,8 @@
     "originUrl": "https://asia-markets-dashboard.pages.dev/sectors/hk-population-migration/",
     "sector_id": "hk-population-migration",
     "sector_name": "Hong Kong Population, Migration & Cross-Border Data Monitor",
-    "snapshotId": "6755a954e542f47f",
-    "generatedAt": "2026-12-26T13:03:38.633533Z",
-    "dataAsOf": "2026-12-25"
+    "snapshotId": "095070b75b7b68a2",
+    "generatedAt": "2026-12-27T13:18:12.180903Z",
+    "dataAsOf": "2026-12-26"
   }
 }
