@@ -1,8 +1,8 @@
 # alternative_signals research feed
 
-Generated: 2026-12-26T20:09:17.193203Z · Status: **degraded**
+Generated: 2026-12-27T14:36:48.791598Z · Status: **degraded**
 
-Source commit: `a92050c35d839f765e240df9e8304c8c1b6bb262`
+Source commit: `2d19f99dd9796eb3f62c22e3af96520a227a8812`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -17,48 +17,56 @@ Observation dates differ by record. Generated time is not a market-data timestam
 | OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-12-25 | current | value: 3.276 USD_per_million_tokens |
 | OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-12-25 | current | value: 42934.88370406187 tokens_per_request |
 | OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-12-25 | current | value: 39651.36051706362 tokens_per_request |
-| PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-25 | current | downloads: 5946195 downloads |
-| PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-12-25 | current | downloads: 4408598 downloads |
-| PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-12-25 | current | downloads: 204939 downloads |
-| PyPI core SDK downloads (without mirrors) | mistral/mistralai | 2026-12-25 | current | downloads: 276127 downloads |
-| PyPI core SDK downloads (without mirrors) | openai/openai | 2026-12-25 | current | downloads: 12172584 downloads |
-| PyPI core SDK downloads (without mirrors) | qwen/dashscope | 2026-12-25 | current | downloads: 48736 downloads |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 聯電 | 2026-11 | current | monthly_revenue_ntd: 24949570.0 TWD_thousand; yoy_pct: 17.5 percent; mom_pct: -0.9840725671 percent; ytd_revenue_ntd: 254156783.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 鴻海 | 2026-11 | current | monthly_revenue_ntd: 1260797140.0 TWD_thousand; yoy_pct: 49.33 percent; mom_pct: -3.4108483157 percent; ytd_revenue_ntd: 10235889261.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 台積電 | 2026-11 | current | monthly_revenue_ntd: 561906541.0 TWD_thousand; yoy_pct: 63.53 percent; mom_pct: -4.2569756548 percent; ytd_revenue_ntd: 5047523834.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 華邦電 | 2026-11 | current | monthly_revenue_ntd: 30520196.0 TWD_thousand; yoy_pct: 253.67 percent; mom_pct: 3.9494509192 percent; ytd_revenue_ntd: 240307943.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 廣達 | 2026-11 | current | monthly_revenue_ntd: 370243708.0 TWD_thousand; yoy_pct: 91.89 percent; mom_pct: 4.8105517578 percent; ytd_revenue_ntd: 3684852410.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 南亞科 | 2026-11 | current | monthly_revenue_ntd: 47328491.0 TWD_thousand; yoy_pct: 365.43 percent; mom_pct: 1.8341489469 percent; ytd_revenue_ntd: 359089513.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 緯創 | 2026-11 | current | monthly_revenue_ntd: 560866508.0 TWD_thousand; yoy_pct: 99.86 percent; mom_pct: 39.3059934721 percent; ytd_revenue_ntd: 3854317351.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 世界 | 2026-11 | current | monthly_revenue_ntd: 5302020.0 TWD_thousand; yoy_pct: 41.2 percent; mom_pct: 12.5370514427 percent; ytd_revenue_ntd: 52491875.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 力成 | 2026-11 | current | monthly_revenue_ntd: 9197987.0 TWD_thousand; yoy_pct: 28.82 percent; mom_pct: 5.3988512219 percent; ytd_revenue_ntd: 87689053.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 緯穎 | 2026-11 | current | monthly_revenue_ntd: 171565687.0 TWD_thousand; yoy_pct: 77.08 percent; mom_pct: 3.8961955899 percent; ytd_revenue_ntd: 1325975531.0 TWD_thousand |
-| Taiwan semiconductor / AI supply-chain monthly revenue | 群聯 | 2026-11 | current | monthly_revenue_ntd: 30215566.0 TWD_thousand; yoy_pct: 330.32 percent; mom_pct: -4.1700031309 percent; ytd_revenue_ntd: 256677491.0 TWD_thousand |
+| PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-26 | current | downloads: 5066023 downloads |
+| PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-12-26 | current | downloads: 4033162 downloads |
+| PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-12-26 | current | downloads: 187258 downloads |
+| PyPI core SDK downloads (without mirrors) | mistral/mistralai | 2026-12-26 | current | downloads: 245093 downloads |
+| PyPI core SDK downloads (without mirrors) | openai/openai | 2026-12-26 | current | downloads: 11271143 downloads |
+| PyPI core SDK downloads (without mirrors) | qwen/dashscope | 2026-12-26 | current | downloads: 43508 downloads |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 聯電 | 2026-11 | stale | monthly_revenue_ntd: 24949570.0 TWD_thousand; yoy_pct: 17.5 percent; mom_pct: -0.9840725671 percent; ytd_revenue_ntd: 254156783.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 鴻海 | 2026-11 | stale | monthly_revenue_ntd: 1260797140.0 TWD_thousand; yoy_pct: 49.33 percent; mom_pct: -3.4108483157 percent; ytd_revenue_ntd: 10235889261.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 台積電 | 2026-11 | stale | monthly_revenue_ntd: 561906541.0 TWD_thousand; yoy_pct: 63.53 percent; mom_pct: -4.2569756548 percent; ytd_revenue_ntd: 5047523834.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 華邦電 | 2026-11 | stale | monthly_revenue_ntd: 30520196.0 TWD_thousand; yoy_pct: 253.67 percent; mom_pct: 3.9494509192 percent; ytd_revenue_ntd: 240307943.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 廣達 | 2026-11 | stale | monthly_revenue_ntd: 370243708.0 TWD_thousand; yoy_pct: 91.89 percent; mom_pct: 4.8105517578 percent; ytd_revenue_ntd: 3684852410.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 南亞科 | 2026-11 | stale | monthly_revenue_ntd: 47328491.0 TWD_thousand; yoy_pct: 365.43 percent; mom_pct: 1.8341489469 percent; ytd_revenue_ntd: 359089513.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 緯創 | 2026-11 | stale | monthly_revenue_ntd: 560866508.0 TWD_thousand; yoy_pct: 99.86 percent; mom_pct: 39.3059934721 percent; ytd_revenue_ntd: 3854317351.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 世界 | 2026-11 | stale | monthly_revenue_ntd: 5302020.0 TWD_thousand; yoy_pct: 41.2 percent; mom_pct: 12.5370514427 percent; ytd_revenue_ntd: 52491875.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 力成 | 2026-11 | stale | monthly_revenue_ntd: 9197987.0 TWD_thousand; yoy_pct: 28.82 percent; mom_pct: 5.3988512219 percent; ytd_revenue_ntd: 87689053.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 緯穎 | 2026-11 | stale | monthly_revenue_ntd: 171565687.0 TWD_thousand; yoy_pct: 77.08 percent; mom_pct: 3.8961955899 percent; ytd_revenue_ntd: 1325975531.0 TWD_thousand |
+| Taiwan semiconductor / AI supply-chain monthly revenue | 群聯 | 2026-11 | stale | monthly_revenue_ntd: 30215566.0 TWD_thousand; yoy_pct: 330.32 percent; mom_pct: -4.1700031309 percent; ytd_revenue_ntd: 256677491.0 TWD_thousand |
 
 ## Rule candidates
 
-- **continuing** `262dc26f3e72230eea15adde`: taiwan_semiconductor/2317 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `524ddb985a98fbd09b9f0050`: taiwan_semiconductor/2330 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `6e00484f787a1a5fbb5cbf36`: taiwan_semiconductor/2344 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `e157e5d6fca9215e95cbbce6`: taiwan_semiconductor/2382 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `0ff46ea3805b80990202a585`: taiwan_semiconductor/2408 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `2eb5ae2e56606074873ecf8f`: taiwan_semiconductor/3231 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `6606cd86793947ba69c11088`: taiwan_semiconductor/5347 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `49f768858f6e0e0d632ccdcd`: taiwan_semiconductor/6239 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `17fe04ed3f913704b2179a42`: taiwan_semiconductor/6669 / tw.revenue.yoy_abs_20pct.v1
-- **continuing** `d0ed99bb349b83460ae0dd4a`: taiwan_semiconductor/8299 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `262dc26f3e72230eea15adde`: taiwan_semiconductor/2317 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `524ddb985a98fbd09b9f0050`: taiwan_semiconductor/2330 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `6e00484f787a1a5fbb5cbf36`: taiwan_semiconductor/2344 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `e157e5d6fca9215e95cbbce6`: taiwan_semiconductor/2382 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `0ff46ea3805b80990202a585`: taiwan_semiconductor/2408 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `2eb5ae2e56606074873ecf8f`: taiwan_semiconductor/3231 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `6606cd86793947ba69c11088`: taiwan_semiconductor/5347 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `49f768858f6e0e0d632ccdcd`: taiwan_semiconductor/6239 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `17fe04ed3f913704b2179a42`: taiwan_semiconductor/6669 / tw.revenue.yoy_abs_20pct.v1
+- **unknown** `d0ed99bb349b83460ae0dd4a`: taiwan_semiconductor/8299 / tw.revenue.yoy_abs_20pct.v1
 
 ## Changes
 
-- new_observation: openrouter_economics/completion_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/completion_tokens_per_request/all_models/7
-- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/7
-- new_observation: openrouter_economics/realized_market_average/all_models/7
-- new_observation: openrouter_economics/realized_sota_price/sota/7
-- new_observation: openrouter_economics/sota_median_list_price/sota/1
-- new_observation: openrouter_economics/total_tokens_per_request/all_models/1
-- new_observation: openrouter_economics/total_tokens_per_request/all_models/7
+- new_observation: developer_adoption/anthropic/anthropic
+- new_observation: developer_adoption/google/google-genai
+- new_observation: developer_adoption/google/google-generativeai
+- new_observation: developer_adoption/mistral/mistralai
+- new_observation: developer_adoption/openai/openai
+- new_observation: developer_adoption/qwen/dashscope
+- quality_change: taiwan_semiconductor/2303
+- quality_change: taiwan_semiconductor/2317
+- quality_change: taiwan_semiconductor/2330
+- quality_change: taiwan_semiconductor/2344
+- quality_change: taiwan_semiconductor/2382
+- quality_change: taiwan_semiconductor/2408
+- quality_change: taiwan_semiconductor/3231
+- quality_change: taiwan_semiconductor/5347
+- quality_change: taiwan_semiconductor/6239
+- quality_change: taiwan_semiconductor/6669
+- quality_change: taiwan_semiconductor/8299
 
 ## Excluded coverage
 
