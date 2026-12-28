@@ -21,10 +21,10 @@
   ],
   "grain": "Curated crypto Wikipedia page basket × agent × complete Monday-Sunday week",
   "history_start": "2015-06-29",
-  "history_end": "2026-12-14",
-  "records": 2396,
+  "history_end": "2026-12-21",
+  "records": 2400,
   "source_status": "live",
   "source_granularity": "daily",
   "caveat": "Wikipedia pageviews are page loads, not unique people, trading activity, or Hong Kong adoption.",
-  "fetched_at": "2026-12-27T13:19:06.685944+00:00"
+  "fetched_at": "2026-12-28T10:10:02.012823+00:00"
 }
