@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-29T15:49:09.233708Z · Status: **degraded**
+Generated: 2026-12-29T22:14:53.499927Z · Status: **degraded**
 
-Source commit: `9b5d8ab4ad95237654b37c6eaae4dbf80de2e63e`
+Source commit: `7092eb6778d0d042c7ba1ef30b5d116e4872a81f`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,10 +39,6 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
-- new_observation: hk-labour-market/wage_card
-- new_observation: hk-real-estate/rvd_price_card
-- new_observation: hk-real-estate/rvd_rent_card
-- new_observation: hk-transport/mtr_card
 
 ## Excluded coverage
 
