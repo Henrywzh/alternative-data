@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-28T17:52:35.303258Z · Status: **degraded**
+Generated: 2026-12-29T15:49:09.233708Z · Status: **degraded**
 
-Source commit: `18b90d4379caf4eb0ed30d4f784b2f85c370a9d5`
+Source commit: `9b5d8ab4ad95237654b37c6eaae4dbf80de2e63e`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -10,12 +10,12 @@ Observation dates differ by record. Generated time is not a market-data timestam
 |---|---|---|---|---|
 | Hong Kong Labour Market & Talent Policy | Labour Force | 2026-11-30 | current | labour_force_thousands: 3799.5 thousand_people; employed_thousands: 3653.6 thousand_people; unemployment_rate: 0.038 fraction; underemployment_rate: 0.019 fraction |
 | Hong Kong Labour Market & Talent Policy | Labour Demand | 2026-09-30 | current | vacancies: 45347.0 jobs; persons_engaged: 2710137.0 people; vacancy_rate: 0.016 fraction |
-| Hong Kong Labour Market & Talent Policy | Wage | 2026-06-30 | stale | nominal_wage_yoy: 0.034 fraction; real_wage_yoy: 0.016 fraction; nominal_payroll_yoy: 0.035 fraction |
+| Hong Kong Labour Market & Talent Policy | Wage | 2026-09-30 | current | nominal_wage_yoy: 0.033 fraction; real_wage_yoy: 0.02 fraction; nominal_payroll_yoy: 0.034 fraction |
 | Hong Kong Labour Market & Talent Policy | Income | 2026-10-31 | current | median_monthly_earnings: 20600.0 HKD_per_month |
 | Hong Kong Labour Market & Talent Policy | Talent Policy | 2025-12-31 | current | applications_received: 147454.0 applications; applications_approved: 124460.0 applications; qmas_quota: 7101.0 cases |
-| Hong Kong Real Estate Monitor | Rvd Price | 2026-10-01 | current (source_provisional) | latest: 319.0 index_points; period_change: -0.005921 fraction; year_change: 0.081723 fraction |
-| Hong Kong Real Estate Monitor | Rvd Rent | 2026-10-01 | current (source_provisional) | latest: 213.2 index_points; period_change: 0.004713 fraction; year_change: 0.066533 fraction |
-| HK Transport & Aviation Sector Monitor | Mtr | 2026-10-01 | current | latest: 173819.0 thousand_journeys; domestic_thousands: 140519.0 thousand_journeys; cross_boundary_thousands: 9963.0 thousand_journeys; hsr_thousands: 2938.0 thousand_journeys; recovery_vs_2019_pct: 0.089597 fraction |
+| Hong Kong Real Estate Monitor | Rvd Price | 2026-11-01 | current (source_provisional) | latest: 315.9 index_points; period_change: -0.007228 fraction; year_change: 0.057583 fraction |
+| Hong Kong Real Estate Monitor | Rvd Rent | 2026-11-01 | current (source_provisional) | latest: 213.8 index_points; period_change: 0.000936 fraction; year_change: 0.066866 fraction |
+| HK Transport & Aviation Sector Monitor | Mtr | 2026-11-01 | current | latest: 169276.0 thousand_journeys; domestic_thousands: 137814.0 thousand_journeys; cross_boundary_thousands: 9006.0 thousand_journeys; hsr_thousands: 2711.0 thousand_journeys; recovery_vs_2019_pct: 0.061119 fraction |
 | HK Transport & Aviation Sector Monitor | Cathay | 2026-11-01 | current | latest: 2606640.0 passengers; load_factor_pct: 87.5 percent; hkia_passengers: 5323000.0 passengers; period_change: -0.041745 fraction; recovery_vs_2019_pct: -0.107283 fraction |
 | HK Transport & Aviation Sector Monitor | Journeys | 2026-09-01 | stale | kmb_k: 80439.675 thousand_journeys; total_k: 371720.02599999995 thousand_journeys; period_change: 0.028545 fraction |
 | HK Transport & Aviation Sector Monitor | Fleet | 2026-10-01 | current | total_registered: 651368.0 vehicles; ev_share_pct: 27.8044 percent; ev_share_change_pp: 0.1803 percentage_points |
@@ -39,7 +39,10 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
-- quality_change: hk-labour-market/wage_card
+- new_observation: hk-labour-market/wage_card
+- new_observation: hk-real-estate/rvd_price_card
+- new_observation: hk-real-estate/rvd_rent_card
+- new_observation: hk-transport/mtr_card
 
 ## Excluded coverage
 

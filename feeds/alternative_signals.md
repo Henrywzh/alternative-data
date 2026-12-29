@@ -1,28 +1,28 @@
 # alternative_signals research feed
 
-Generated: 2026-12-28T17:52:35.303258Z · Status: **degraded**
+Generated: 2026-12-29T15:49:09.233708Z · Status: **degraded**
 
-Source commit: `18b90d4379caf4eb0ed30d4f784b2f85c370a9d5`
+Source commit: `9b5d8ab4ad95237654b37c6eaae4dbf80de2e63e`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
 | Section | Record | Observation | Quality | Values |
 |---|---|---|---|---|
-| OpenRouter usage economics | completion_tokens_per_request/all_models (1d window) | 2026-12-26 | current | value: 656.6999015901836 tokens_per_request |
-| OpenRouter usage economics | completion_tokens_per_request/all_models (7d window) | 2026-12-26 | current | value: 660.8738533690374 tokens_per_request |
-| OpenRouter usage economics | prompt_tokens_per_request/all_models (1d window) | 2026-12-26 | current | value: 40044.6630381964 tokens_per_request |
-| OpenRouter usage economics | prompt_tokens_per_request/all_models (7d window) | 2026-12-26 | current | value: 39315.971181222885 tokens_per_request |
-| OpenRouter usage economics | realized_market_average/all_models (7d window) | 2026-12-26 | degraded (partial_pricing_coverage) | value: 0.3847434759667202 USD_per_million_tokens |
-| OpenRouter usage economics | realized_sota_price/sota (7d window) | 2026-12-26 | degraded (partial_pricing_coverage) | value: 3.4390655766840545 USD_per_million_tokens |
-| OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-12-26 | current | value: 3.276 USD_per_million_tokens |
-| OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-12-26 | current | value: 40701.36293978658 tokens_per_request |
-| OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-12-26 | current | value: 39976.84503459192 tokens_per_request |
-| PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-27 | current | downloads: 5168029 downloads |
-| PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-12-27 | current | downloads: 4136142 downloads |
-| PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-12-27 | current | downloads: 190370 downloads |
-| PyPI core SDK downloads (without mirrors) | mistral/mistralai | 2026-12-27 | current | downloads: 251365 downloads |
-| PyPI core SDK downloads (without mirrors) | openai/openai | 2026-12-27 | current | downloads: 11075049 downloads |
-| PyPI core SDK downloads (without mirrors) | qwen/dashscope | 2026-12-27 | current | downloads: 42395 downloads |
+| OpenRouter usage economics | completion_tokens_per_request/all_models (1d window) | 2026-12-27 | current | value: 637.5426749423116 tokens_per_request |
+| OpenRouter usage economics | completion_tokens_per_request/all_models (7d window) | 2026-12-27 | current | value: 656.2667822214476 tokens_per_request |
+| OpenRouter usage economics | prompt_tokens_per_request/all_models (1d window) | 2026-12-27 | current | value: 41914.98107464865 tokens_per_request |
+| OpenRouter usage economics | prompt_tokens_per_request/all_models (7d window) | 2026-12-27 | current | value: 39595.40417424994 tokens_per_request |
+| OpenRouter usage economics | realized_market_average/all_models (7d window) | 2026-12-27 | degraded (partial_pricing_coverage) | value: 0.3674838930211586 USD_per_million_tokens |
+| OpenRouter usage economics | realized_sota_price/sota (7d window) | 2026-12-27 | degraded (partial_pricing_coverage) | value: 3.4627343162582602 USD_per_million_tokens |
+| OpenRouter usage economics | sota_median_list_price/sota (1d window) | 2026-12-27 | current | value: 3.276 USD_per_million_tokens |
+| OpenRouter usage economics | total_tokens_per_request/all_models (1d window) | 2026-12-27 | current | value: 42552.52374959096 tokens_per_request |
+| OpenRouter usage economics | total_tokens_per_request/all_models (7d window) | 2026-12-27 | current | value: 40251.67095647138 tokens_per_request |
+| PyPI core SDK downloads (without mirrors) | anthropic/anthropic | 2026-12-28 | current | downloads: 7460538 downloads |
+| PyPI core SDK downloads (without mirrors) | google/google-genai | 2026-12-28 | current | downloads: 5542173 downloads |
+| PyPI core SDK downloads (without mirrors) | google/google-generativeai | 2026-12-28 | current | downloads: 245399 downloads |
+| PyPI core SDK downloads (without mirrors) | mistral/mistralai | 2026-12-28 | current | downloads: 464544 downloads |
+| PyPI core SDK downloads (without mirrors) | openai/openai | 2026-12-28 | current | downloads: 15164501 downloads |
+| PyPI core SDK downloads (without mirrors) | qwen/dashscope | 2026-12-28 | current | downloads: 49145 downloads |
 | Taiwan semiconductor / AI supply-chain monthly revenue | 聯電 | 2026-11 | stale | monthly_revenue_ntd: 24949570.0 TWD_thousand; yoy_pct: 17.5 percent; mom_pct: -0.9840725671 percent; ytd_revenue_ntd: 254156783.0 TWD_thousand |
 | Taiwan semiconductor / AI supply-chain monthly revenue | 鴻海 | 2026-11 | stale | monthly_revenue_ntd: 1260797140.0 TWD_thousand; yoy_pct: 49.33 percent; mom_pct: -3.4108483157 percent; ytd_revenue_ntd: 10235889261.0 TWD_thousand |
 | Taiwan semiconductor / AI supply-chain monthly revenue | 台積電 | 2026-11 | stale | monthly_revenue_ntd: 561906541.0 TWD_thousand; yoy_pct: 63.53 percent; mom_pct: -4.2569756548 percent; ytd_revenue_ntd: 5047523834.0 TWD_thousand |
@@ -56,6 +56,15 @@ Observation dates differ by record. Generated time is not a market-data timestam
 - new_observation: developer_adoption/mistral/mistralai
 - new_observation: developer_adoption/openai/openai
 - new_observation: developer_adoption/qwen/dashscope
+- new_observation: openrouter_economics/completion_tokens_per_request/all_models/1
+- new_observation: openrouter_economics/completion_tokens_per_request/all_models/7
+- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/1
+- new_observation: openrouter_economics/prompt_tokens_per_request/all_models/7
+- new_observation: openrouter_economics/realized_market_average/all_models/7
+- new_observation: openrouter_economics/realized_sota_price/sota/7
+- new_observation: openrouter_economics/sota_median_list_price/sota/1
+- new_observation: openrouter_economics/total_tokens_per_request/all_models/1
+- new_observation: openrouter_economics/total_tokens_per_request/all_models/7
 
 ## Excluded coverage
 
