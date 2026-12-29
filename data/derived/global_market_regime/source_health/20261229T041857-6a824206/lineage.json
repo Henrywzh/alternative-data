@@ -1,0 +1,17 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-29T04:18:57.885141Z",
+  "dataset_name": "source_health",
+  "run_id": "20261229T041857-6a824206",
+  "created_at": "2026-12-29T04:19:17.961140Z",
+  "records": 23,
+  "columns": [
+    "source",
+    "series_id",
+    "status",
+    "latest_observation",
+    "records",
+    "notes"
+  ],
+  "sha256": "52d041ad1e7db0f7bdbc76ee5ce88a8a221a873e5611d9e034f30e6eed92678f"
+}

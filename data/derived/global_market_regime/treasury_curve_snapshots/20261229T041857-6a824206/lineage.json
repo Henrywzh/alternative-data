@@ -1,0 +1,22 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-29T04:18:57.885141Z",
+  "dataset_name": "treasury_curve_snapshots",
+  "run_id": "20261229T041857-6a824206",
+  "created_at": "2026-12-29T04:19:17.963861Z",
+  "records": 44,
+  "columns": [
+    "snapshot_id",
+    "label_en",
+    "label_zh",
+    "as_of",
+    "indicator_id",
+    "maturity",
+    "tenor_months",
+    "maturity_en",
+    "maturity_zh",
+    "yield_pct",
+    "observation_date"
+  ],
+  "sha256": "f83614e0b57546fa02c35f0214ec044f0e18c8b6522a1bad7ed494bc14964a6e"
+}
