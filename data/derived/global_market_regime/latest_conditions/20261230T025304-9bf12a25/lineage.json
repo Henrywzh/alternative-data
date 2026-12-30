@@ -1,0 +1,25 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2026-12-30T02:53:04.659263Z",
+  "dataset_name": "latest_conditions",
+  "run_id": "20261230T025304-9bf12a25",
+  "created_at": "2026-12-30T02:53:19.501388Z",
+  "records": 4,
+  "columns": [
+    "indicator_id",
+    "label_en",
+    "label_zh",
+    "state",
+    "value",
+    "observation_date",
+    "freshness",
+    "reference_start",
+    "target_range",
+    "cut_prob",
+    "hold_prob",
+    "hy_z",
+    "vix_z",
+    "consecutive_breach"
+  ],
+  "sha256": "a5135e538d19431e7ff1b75b2fb796d740ef88356da2781fe0044b01a64f0257"
+}
