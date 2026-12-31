@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2026-12-31T15:19:16.433724Z · Status: **degraded**
+Generated: 2026-12-31T21:52:47.797026Z · Status: **degraded**
 
-Source commit: `8c65f05711a1d30fdb838a0be66102d75256ecdf`
+Source commit: `84ee6845e04edfdc6607fe7d559c2b43f5134bdc`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,8 +39,6 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
-- revision: hk-local-consumer/restaurant_card
-- new_observation: hk-utilities/towngas_card
 
 ## Excluded coverage
 
