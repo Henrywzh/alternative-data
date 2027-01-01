@@ -1,0 +1,25 @@
+{
+  "run_id": "20270101T200204Z-f55b5995",
+  "mode": "filter-mode",
+  "scraped_at": "2027-01-01T20:02:04.481919Z",
+  "status": "success",
+  "datasets": [
+    {
+      "dataset_id": "ramp_ai_filter_spend_share",
+      "status": "retired",
+      "rows": 0,
+      "note": "2026-09-08: Ramp removed the filter-mode spendShare endpoint"
+    },
+    {
+      "dataset_id": "ramp_ai_filter_model_share",
+      "status": "retired",
+      "rows": 0,
+      "note": "2026-10-22: Ramp removed the filter-mode modelShare endpoint"
+    },
+    {
+      "dataset_id": "ramp_ai_filter_pepm",
+      "status": "ok",
+      "rows": 8759
+    }
+  ]
+}

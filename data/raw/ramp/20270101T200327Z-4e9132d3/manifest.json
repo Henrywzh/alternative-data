@@ -1,0 +1,47 @@
+{
+  "run_id": "20270101T200327Z-4e9132d3",
+  "mode": "tokenomics",
+  "scraped_at": "2027-01-01T20:03:27.249506Z",
+  "status": "success",
+  "datasets": [
+    {
+      "dataset_id": "ramp_ai_token_activity",
+      "status": "ok",
+      "rows": 11290
+    },
+    {
+      "dataset_id": "ramp_ai_token_prices",
+      "status": "ok",
+      "rows": 6462
+    }
+  ],
+  "quality": {
+    "ramp_ai_token_activity": {
+      "rows": 11290,
+      "latest_observation": "2026-12-25",
+      "latest_by_breakdown": {
+        "token_spend": "2026-12-25",
+        "token_volume": "2026-12-25"
+      },
+      "value_unit_by_metric": {
+        "token_volume": "ramp_index_peak_100",
+        "token_spend": "ramp_index_peak_100"
+      }
+    },
+    "ramp_ai_token_prices": {
+      "rows": 6462,
+      "latest_observation": "2026-12-25",
+      "latest_by_breakdown": {
+        "anthropic/all_tokens": "2026-12-25",
+        "anthropic/output": "2026-12-25",
+        "anthropic/uncached_input": "2026-12-25",
+        "blend/all_tokens": "2026-12-25",
+        "blend/output": "2026-12-25",
+        "blend/uncached_input": "2026-12-25",
+        "openai/all_tokens": "2026-12-25",
+        "openai/output": "2026-12-25",
+        "openai/uncached_input": "2026-12-25"
+      }
+    }
+  }
+}
