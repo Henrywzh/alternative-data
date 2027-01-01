@@ -1,8 +1,8 @@
 # asia_markets research feed
 
-Generated: 2027-01-01T15:51:14.685815Z · Status: **degraded**
+Generated: 2027-01-01T22:16:59.076567Z · Status: **degraded**
 
-Source commit: `db24f9e9733eab77bc690f0956da462875beebba`
+Source commit: `12cdb6c1aada73371e8e78e5c3fc146a169a5efc`
 
 Observation dates differ by record. Generated time is not a market-data timestamp.
 
@@ -39,7 +39,6 @@ No confirmed rule candidates. Check coverage and quality before interpreting thi
 
 ## Changes
 
-- revision: hk-local-consumer/retail_card
 
 ## Excluded coverage
 
