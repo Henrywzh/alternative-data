@@ -4,9 +4,9 @@ Each breakdown chart on ramp.com/data/ai-index has a "Filter mode" option that,
 when selected, loads the full monthly timeseries for every cohort from dedicated
 JSON endpoints (NOT the page's hydration payload):
 
-    https://ramp.com/data/ai-index/filter-mode/spendShare?version=<token>
-    https://ramp.com/data/ai-index/filter-mode/modelShare?version=<token>
-    https://ramp.com/data/ai-index/filter-mode/spendPerEmployee?version=<token>
+    https://ramp.com/data/ai-index/filter-mode-data/spendShare?version=<token>
+    https://ramp.com/data/ai-index/filter-mode-data/modelShare?version=<token>
+    https://ramp.com/data/ai-index/filter-mode-data/spendPerEmployee?version=<token>
 
 Each row is one month for one combination of the four cohort dimensions
 (business_office_state, fte_segment, naics_sector, company_financing_status),

@@ -24,7 +24,10 @@ CORE_COLUMNS = ["dataset_id", "source_url", "source_run_id", "scraped_at"]
 # so ramp_ai_token_activity is a REPLACE dataset (storage.py): the current table
 # is the latest publication in one week convention, and the earlier Monday-
 # Sunday prints stay in ramp_ai_token_activity_vintages.
-TOKENOMICS_ENDPOINT_BASE = "https://ramp.com/data/ai-index/chart-data"
+#
+# Between the 2026-12-04 and 2026-12-07 runs Ramp renamed both endpoint folders
+# (chart-data -> token-data, filter-mode -> filter-mode-data); the old ones 404.
+TOKENOMICS_ENDPOINT_BASE = "https://ramp.com/data/ai-index/token-data"
 TOKENOMICS_DATASETS: dict[str, dict] = {
     "ramp_ai_token_activity": {
         "endpoint": "tokenVolumes",
@@ -297,7 +300,7 @@ for _dataset_id, _cfg in TOKENOMICS_DATASETS.items():
 #
 # The endpoints require a version token found in the page payload as
 # ``filterModeBundleVersion``, so the source scrapes the page first to resolve it.
-FILTER_MODE_ENDPOINT_BASE = "https://ramp.com/data/ai-index/filter-mode"
+FILTER_MODE_ENDPOINT_BASE = "https://ramp.com/data/ai-index/filter-mode-data"
 # The page publishes the endpoints' version token under this key; it was
 # ``filterModeBundleVersion`` until Ramp renamed it on 2026-10-22.
 FILTER_MODE_VERSION_KEYS = ("dataVersion", "filterModeBundleVersion")

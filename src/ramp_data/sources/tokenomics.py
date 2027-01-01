@@ -1,7 +1,7 @@
 """Weekly token activity and daily rolling-seven-day costs from Ramp's TSM sample.
 
 The AI Index page loads both series as JSON arrays from
-``https://ramp.com/data/ai-index/chart-data/<endpoint>`` (tokenVolumes,
+``https://ramp.com/data/ai-index/token-data/<endpoint>`` (tokenVolumes,
 tokenPrices), whose object fields are the dataset columns. The page passes the
 same version token as the filter-mode endpoints; it is optional, so a page
 that no longer publishes it does not stop the fetch.
@@ -48,6 +48,12 @@ class RampTokenomicsSource(RampFilterModeSource):
             if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
                 continue
             for row in rows:
+                if snapshot.name == "ramp_ai_token_activity" and row.get("dimension_type") == "maker":
+                    # Maker totals, published beside the model rows since December
+                    # 2026 on their own 100-peak scale. The model rows (with a
+                    # "<maker>:other" tail) sum to them, so keeping both would
+                    # double count and mix two scales.
+                    continue
                 payload = {field: row.get(field) for field in cfg["fields"]}
                 if snapshot.name == "ramp_ai_token_prices" and "series_key" in row:
                     # Ramp now returns published prices keyed by series, including

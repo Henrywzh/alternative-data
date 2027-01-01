@@ -306,7 +306,7 @@ def test_retired_filter_mode_dataset_does_not_block_its_healthy_siblings():
         extracted[dsid] = [
             GenericRecord(
                 dataset_id=dsid,
-                source_url="https://ramp.com/data/ai-index/filter-mode",
+                source_url="https://ramp.com/data/ai-index/filter-mode-data",
                 source_run_id="test",
                 scraped_at="2026-09-08T00:00:00Z",
                 payload=payload,
@@ -405,7 +405,7 @@ def test_filter_mode_extract_aliases_date_and_upserts(tmp_path: Path):
          "is_latest_complete_month": False, "pepm_spend_type": "other_ai", "spend_share": 0.58},
     ]
     snap = [Snapshot("ramp_ai_filter_spend_share",
-                     "https://ramp.com/data/ai-index/filter-mode/spendShare?version=x",
+                     "https://ramp.com/data/ai-index/filter-mode-data/spendShare?version=x",
                      json.dumps(rows))]
     records = RampFilterModeSource().extract(snap, _context())["ramp_ai_filter_spend_share"]
     assert len(records) == 2
@@ -689,7 +689,7 @@ def _price_rows(end: str, days: int) -> list[dict]:
 
 
 def _token_snapshots(activity: list[dict], prices: list[dict]) -> list[Snapshot]:
-    base = "https://ramp.com/data/ai-index/chart-data"
+    base = "https://ramp.com/data/ai-index/token-data"
     return [Snapshot("ramp_ai_token_activity", f"{base}/tokenVolumes", json.dumps(activity)),
             Snapshot("ramp_ai_token_prices", f"{base}/tokenPrices", json.dumps(prices))]
 
@@ -713,6 +713,36 @@ def test_tokenomics_extracts_chart_data_json_and_passes_the_gate():
     assert extracted["ramp_ai_token_activity"][0].payload["period_start"] == activity[0]["period_start"]
     report = RampPipeline._assert_tokenomics_quality([], extracted)
     assert report["ramp_ai_token_activity"]["latest_observation"] == (last_start + timedelta(days=6)).isoformat()
+
+
+def test_tokenomics_fetches_the_folders_the_page_uses(monkeypatch):
+    """Ramp renamed both endpoint folders in December 2026; the old ones 404."""
+    from types import SimpleNamespace
+    from ramp_data.sources.filter_mode import RampFilterModeSource
+    from ramp_data.sources.tokenomics import RampTokenomicsSource
+    page = 'self.__next_f.push([1,"{\\"dataVersion\\":\\"v1\\"}"])'
+    for source, expected in (
+        (RampTokenomicsSource(), {"token-data/tokenVolumes?version=v1", "token-data/tokenPrices?version=v1"}),
+        (RampFilterModeSource(), {"filter-mode-data/spendPerEmployee?version=v1"}),
+    ):
+        monkeypatch.setattr(source, "_get", lambda url: SimpleNamespace(
+            text=f"<script>{page}</script>" if url.endswith("/ai-index") else "[]"))
+        urls = {s.source_url.removeprefix("https://ramp.com/data/ai-index/") for s in source.fetch_snapshots()}
+        assert urls == expected
+
+
+def test_tokenomics_drops_maker_totals_and_keeps_model_rows():
+    from datetime import date, timedelta
+    from ramp_data.sources.tokenomics import RampTokenomicsSource
+    start = (date.fromisoformat(_recent_saturday()) - timedelta(weeks=39)).isoformat()
+    models = _indexed(_token_rows(start, 40, models=40))
+    makers = [{**r, "dimension_type": "maker", "series_key": r["model_maker"]}
+              for r in _indexed(_token_rows(start, 40))]
+    extracted = RampTokenomicsSource().extract(
+        _token_snapshots(makers + models, _price_rows(_recent_saturday(), 30)), _context())
+    rows = [r.payload for r in extracted["ramp_ai_token_activity"]]
+    assert len(rows) == len(models) and {r["dimension_type"] for r in rows} == {"model"}
+    RampPipeline._assert_tokenomics_quality([], extracted)
 
 
 def test_tokenomics_gate_rejects_mixed_week_conventions():

@@ -11,7 +11,7 @@ python -m ramp_data.cli --base-dir . tokenomics
 ```
 
 The collector reads `tokenVolumes` and `tokenPrices` as JSON from
-`https://ramp.com/data/ai-index/chart-data/<name>`, the endpoints the public
+`https://ramp.com/data/ai-index/token-data/<name>`, the endpoints the public
 AI Index page loads them from, passing the page's `dataVersion` token when it
 is published. It does not need a browser or API key. (Until 2026-10-22 both
 arrays were embedded in the page's server-rendered payload; that change broke
@@ -118,6 +118,25 @@ Charts preserve missing values as gaps and reported zeros as zero. Shares
 use the full reported sample before chart-series selection. Latest tables
 show missing latest-period values rather than carrying older numbers
 forward. Capture time is labelled separately from observation date.
+
+## December 2026 source change
+
+Between the 2026-12-04 and 2026-12-07 runs Ramp renamed the endpoint folders
+(`chart-data` to `token-data`, `filter-mode` to `filter-mode-data`). The old
+paths return 404, so every run from 2026-12-07 to 2026-12-31 failed for
+Tokenomics and filter mode and the tables stayed at the 2026-11-30 capture.
+Each payload carries full history, so the first run after the fix backfills it.
+
+The payload seen on 2027-01-01 also differs in content:
+
+- Weeks are Saturday-Friday again, ending 2025-01-10 through 2026-12-25.
+- Activity carries `dimension_type = maker` totals beside the `model` rows, each
+  scaled to its own peak of 100. In every week the model rows sum to the maker
+  totals times one constant (1.669 volume, 1.687 spend), so the collector drops
+  the maker rows: keeping both would double count.
+- Small models are folded into one `<maker>:other` series per maker, so raw
+  model identifiers fall from about 1,840 to 175. Maker totals are unaffected;
+  the earlier long tail stays in the vintages.
 
 ## 2026-11-24 source change: volume and spend become an index
 
