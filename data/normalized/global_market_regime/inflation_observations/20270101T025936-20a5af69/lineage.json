@@ -1,0 +1,21 @@
+{
+  "run_scope": "full",
+  "retrieved_at": "2027-01-01T02:59:36.944963Z",
+  "dataset_name": "inflation_observations",
+  "run_id": "20270101T025936-20a5af69",
+  "created_at": "2027-01-01T02:59:51.905795Z",
+  "records": 1001,
+  "columns": [
+    "date",
+    "series_id",
+    "indicator_id",
+    "label_en",
+    "label_zh",
+    "unit",
+    "display",
+    "value",
+    "source",
+    "retrieved_at"
+  ],
+  "sha256": "a8c98886b61ca687f5ab9ed742e005dda0d7987082abaade6b64190a171a2d48"
+}
