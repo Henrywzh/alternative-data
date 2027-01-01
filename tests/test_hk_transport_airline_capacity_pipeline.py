@@ -9,16 +9,21 @@ from src.hk_transport.sources.airline_capacity_pipeline import (
 )
 
 
+def _months_ago(months: int) -> str:
+    """A month label inside (or outside) the trailing window on any run date."""
+    return (pd.Timestamp.now().normalize().replace(day=1) - pd.DateOffset(months=months)).strftime("%Y-%m-%d")
+
+
 def test_trailing_net_fleet_add_calculates_added_minus_retired() -> None:
     events = pd.DataFrame(
         [
-            {"airline_code": "601021", "month": "2026-01-01",
+            {"airline_code": "601021", "month": _months_ago(4),
              "event_type": "fleet_added_aircraft", "value": 3},
-            {"airline_code": "601021", "month": "2026-03-01",
+            {"airline_code": "601021", "month": _months_ago(2),
              "event_type": "fleet_added_aircraft", "value": 2},
-            {"airline_code": "601021", "month": "2026-02-01",
+            {"airline_code": "601021", "month": _months_ago(3),
              "event_type": "fleet_retired_aircraft", "value": 1},
-            {"airline_code": "601021", "month": "2020-01-01",  # outside window
+            {"airline_code": "601021", "month": _months_ago(72),  # outside window
              "event_type": "fleet_added_aircraft", "value": 10},
         ]
     )
@@ -33,9 +38,9 @@ def test_fleet_delivery_events_use_pace_anchor_and_cap_at_book() -> None:
     )
     events = pd.DataFrame(
         [
-            {"airline_code": "601021", "month": "2026-01-01",
+            {"airline_code": "601021", "month": _months_ago(4),
              "event_type": "fleet_added_aircraft", "value": 2},
-            {"airline_code": "601021", "month": "2026-02-01",
+            {"airline_code": "601021", "month": _months_ago(3),
              "event_type": "fleet_added_aircraft", "value": 2},
         ]
     )
@@ -71,12 +76,13 @@ def test_route_launch_events_count_frequency() -> None:
     assert rows[0]["confidence"] == "high_licence_issued"
 
 
-def test_build_capacity_pipeline_covers_all_carriers() -> None:
-    from src.hk_transport.sources.airline_capacity_pipeline import (
-        build_airline_capacity_pipeline,
-    )
+def test_build_capacity_pipeline_covers_all_carriers(tmp_path, monkeypatch) -> None:
+    from src.hk_transport.sources import airline_capacity_pipeline as module
 
-    df = build_airline_capacity_pipeline()
+    # The trade card reads this builder's output file, so writing the shared
+    # copy changed the numbers another test saw, depending on run order.
+    monkeypatch.setattr(module, "OUTPUT_PATH", tmp_path / "airline_capacity_pipeline.csv")
+    df = module.build_airline_capacity_pipeline()
     assert not df.empty
     assert df["company"].nunique() >= 6
     assert set(df["event_category"]) >= {
