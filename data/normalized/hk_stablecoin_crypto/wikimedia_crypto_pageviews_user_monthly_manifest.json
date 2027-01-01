@@ -15,11 +15,11 @@
   ],
   "agent": "user",
   "grain": "Curated crypto Wikipedia page × complete calendar month",
-  "history_start": "2016-12",
-  "history_end": "2026-11",
+  "history_start": "2017-01",
+  "history_end": "2026-12",
   "records": 960,
   "source_status": "live",
   "source_granularity": "daily",
   "caveat": "Monthly user totals are Wikipedia page loads, not unique people, trading activity, or Hong Kong adoption.",
-  "fetched_at": "2026-12-31T14:34:58.147661+00:00"
+  "fetched_at": "2027-01-01T15:01:53.019060+00:00"
 }
