@@ -8,6 +8,7 @@ on:
 permissions:
   actions: write
   contents: read
+  issues: write
 
 concurrency:
   group: ops-reconcile
@@ -39,6 +40,14 @@ jobs:
         run: |
           python scripts/ops/reconcile_all.py \
             --output artifacts/ops/reconciliation.json
+
+      # Covers every workflow, registered above or not: Ramp failed eight runs in
+      # a row in December 2026 and nothing but the Actions tab said so.
+      - name: Alert on repeatedly failing workflows
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/ops/alert_failure_streaks.py
 
       - name: Upload reconciliation snapshot
         if: always()
