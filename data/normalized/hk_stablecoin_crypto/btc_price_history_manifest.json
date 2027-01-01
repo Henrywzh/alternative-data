@@ -1,9 +1,9 @@
 {
   "dataset": "btc_price_history",
   "source": "live",
-  "fetched_at": "2026-12-31T13:53:08.268600+00:00",
-  "rows": 3424,
-  "latest_date": "2026-12-31",
+  "fetched_at": "2027-01-01T09:50:50.650638+00:00",
+  "rows": 3425,
+  "latest_date": "2027-01-01",
   "provider": "binance",
   "symbol": "BTCUSDT"
 }
